@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
+type: dataset
+title: "diretorios-seo-local: diretórios brasileiros para SEO local, NAP, AEO e GEO"
+abstract: "Brazilian business directories for local SEO and NAP citations, split into general and niche (law, health, accounting, real estate, restaurants and more), with pricing, listing type, priority and a US section. Curated by Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-17
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/diretorios-seo-local"
+url: "https://lucasferrazseo.com/glossario/seo-local/"
+keywords:
+  - local-seo
+  - seo-local
+  - citations
+  - nap
+  - business-directories
+  - diretorios
+  - brazil
+  - generative-engine-optimization
+  - geo
+  - aeo
+  - google-business-profile
+  - awesome-list

@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/): patch for note, pricing or URL
+fixes, minor for new directories or categories, major for changed ids or
+file formats.
+
+## [1.0.0] - 2026-12-17
+
+### Added
+
+- 119 directories (91 in Brazil, 28 in the US) in 14 categories, split into
+  general and niche, each with a stable id, pricing model, listing type,
+  priority and a note in Portuguese, English and Spanish.
+- A list of sites evaluated and left out, with the reason.
+- `data/diretorios.json` as the single source, `data/diretorios.csv`
+  generated from it, and `scripts/build.py`, which validates the data and
+  writes the tables of the three READMEs.
+- A GitHub Actions workflow that runs `python scripts/build.py --check` on
+  every push and pull request.
