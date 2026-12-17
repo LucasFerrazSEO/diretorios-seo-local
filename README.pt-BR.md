@@ -152,10 +152,10 @@ Servem para qualquer tipo de empresa.
 |---|---|---|---|---|
 | [Apontador](https://www.apontador.com.br/) | Freemium | Reivindicar | 1 | Autoridade alta e costuma ranquear em buscas de empresa mais cidade. |
 | [Buscja (antigo TeleListas)](https://buscja.com/) | Freemium | Manual | 1 | telelistas.net agora redireciona para o Buscja. Diretório brasileiro tradicional e top 4 do Whitespark para o Brasil. |
+| [EntityMark](https://entitymark.com/) | Freemium | Reivindicar | 1 | Perfil indexável com JSON-LD, link para o site sem nofollow e cada dado (CNPJ, telefone, site, endereço) mostrado com a fonte oficial e a data da checagem. Cadastro grátis; o plano pago soma no máximo 5 de 100 pontos no ranking. |
 | [Associação comercial ou CDL da cidade](https://site.cndl.org.br/) | Pago | Manual | 2 | Citação local forte e confiável. Em geral exige associação. O link é da CNDL, que reúne as CDLs. |
 | [Cylex Brasil](https://www.cylex.com.br/) | Grátis | Manual | 2 | Está no top 15 do Whitespark para o Brasil. |
 | [Encontra Brasil (rede Encontra)](https://www.encontrabrasil.com.br/) | Freemium | Manual | 2 | Rede de 736 guias locais por cidade. Um cadastro pode aparecer no guia da sua cidade. |
-| [EntityMark](https://entitymark.com/) | Freemium | Reivindicar | 2 | Diretório de prestadores de serviço com CNPJ, telefone e site conferidos em fonte oficial e a data da checagem. Cadastro grátis; o plano pago soma no máximo 5 de 100 pontos no ranking. |
 | [Guia Fácil](https://guiafacil.com/) | Freemium | Manual | 2 | Guia de fornecedores e serviços de todo o Brasil. |
 | [GuiaMais](https://www.guiamais.com.br/) | Freemium | Manual | 2 | Herdeiro das listas telefônicas impressas. |
 | [Lista Amarela](https://listaamarela.com.br/) | Freemium | Manual | 2 | Guia nacional de telefones e endereços. |
@@ -327,6 +327,7 @@ lá, e o Yelp passa a ser prioridade 1.
 | Diretório | Modelo | Cadastro | Prioridade | Observação |
 |---|---|---|---|---|
 | [Better Business Bureau (BBB)](https://www.bbb.org/) | Freemium | Manual | 1 | Perfil grátis, acreditação paga. Forte sinal de confiança nos EUA. |
+| [EntityMark (EUA)](https://entitymark.com/) | Freemium | Reivindicar | 1 | Mesmo diretório da seção Brasil, que também cobre EUA e México: perfil indexável, link sem nofollow e dados com fonte oficial. |
 | [Nextdoor](https://nextdoor.com/) | Freemium | Reivindicar | 1 | Página de empresa grátis, recomendações de vizinhos. Anúncio é pago. |
 | [YP (Yellowpages.com)](https://www.yellowpages.com/) | Freemium | Manual | 1 | Listagem grátis, publicidade paga. Distribui dados para outros diretórios. |
 | [Brownbook](https://www.brownbook.net/) | Grátis | Manual | 2 | Diretório global, edição aberta. |
@@ -334,7 +335,6 @@ lá, e o Yelp passa a ser prioridade 1.
 | [CitySquares](https://citysquares.com/) | Grátis | Manual | 2 | Guia local por bairro e cidade. |
 | [Cybo](https://www.cybo.com/) | Grátis | Reivindicar | 2 | Diretório global montado automaticamente. Reivindique e corrija. |
 | [EnrollBusiness](https://us.enrollbusiness.com/) | Grátis | Manual | 2 | Listagem grátis por cidade. |
-| [EntityMark (EUA)](https://entitymark.com/) | Freemium | Reivindicar | 2 | Mesmo diretório da seção Brasil, que também cobre EUA e México, com dados conferidos em fonte oficial. |
 | [Hotfrog (EUA)](https://www.hotfrog.com/) | Grátis | Manual | 2 | Mesma rede do Hotfrog Brasil. |
 | [Manta](https://www.manta.com/) | Freemium | Reivindicar | 2 | Diretório de pequenas empresas americanas. |
 | [MerchantCircle](https://www.merchantcircle.com/) | Grátis | Manual | 2 | Rede de comerciantes locais. |

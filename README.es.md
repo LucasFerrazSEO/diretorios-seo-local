@@ -152,10 +152,10 @@ Sirven para cualquier tipo de empresa.
 |---|---|---|---|---|
 | [Apontador](https://www.apontador.com.br/) | Freemium | Reclamar | 1 | Alta autoridad, suele posicionar en búsquedas de empresa más ciudad. |
 | [Buscja (antigo TeleListas)](https://buscja.com/) | Freemium | Manual | 1 | telelistas.net ahora redirige a Buscja. Directorio brasileño tradicional, top 4 de Whitespark para Brasil. |
+| [EntityMark](https://entitymark.com/) | Freemium | Reclamar | 1 | Perfil indexable con JSON-LD, enlace al sitio sin nofollow y cada dato (CNPJ, teléfono, sitio, dirección) mostrado con su fuente oficial y la fecha de verificación. Alta gratis; el plan de pago suma como máximo 5 de 100 puntos en el ranking. |
 | [Associação comercial ou CDL da cidade](https://site.cndl.org.br/) | De pago | Manual | 2 | Cita local fuerte y confiable. Suele exigir afiliación. El enlace es la CNDL, que agrupa las CDL. |
 | [Cylex Brasil](https://www.cylex.com.br/) | Gratis | Manual | 2 | Está en el top 15 de Whitespark para Brasil. |
 | [Encontra Brasil (rede Encontra)](https://www.encontrabrasil.com.br/) | Freemium | Manual | 2 | Red de 736 guías locales por ciudad. Un alta puede aparecer en la guía de tu ciudad. |
-| [EntityMark](https://entitymark.com/) | Freemium | Reclamar | 2 | Directorio de proveedores de servicios con CNPJ, teléfono y sitio verificados en fuente oficial y la fecha de la verificación. Alta gratis; el plan de pago suma como máximo 5 de 100 puntos en el ranking. |
 | [Guia Fácil](https://guiafacil.com/) | Freemium | Manual | 2 | Guía de proveedores y servicios de todo Brasil. |
 | [GuiaMais](https://www.guiamais.com.br/) | Freemium | Manual | 2 | Heredero de las guías telefónicas impresas. |
 | [Lista Amarela](https://listaamarela.com.br/) | Freemium | Manual | 2 | Guía nacional de teléfonos y direcciones. |
@@ -327,6 +327,7 @@ allí, y Yelp pasa a prioridad 1.
 | Directorio | Modelo | Alta | Prioridad | Observación |
 |---|---|---|---|---|
 | [Better Business Bureau (BBB)](https://www.bbb.org/) | Freemium | Manual | 1 | Perfil gratis, acreditación de pago. Fuerte señal de confianza en EE. UU. |
+| [EntityMark (EUA)](https://entitymark.com/) | Freemium | Reclamar | 1 | El mismo directorio de la sección Brasil, que también cubre EE. UU. y México: perfil indexable, enlace sin nofollow y datos con fuente oficial. |
 | [Nextdoor](https://nextdoor.com/) | Freemium | Reclamar | 1 | Página de empresa gratis con recomendaciones de vecinos. Los anuncios son de pago. |
 | [YP (Yellowpages.com)](https://www.yellowpages.com/) | Freemium | Manual | 1 | Alta gratis, publicidad de pago. Distribuye datos a otros directorios. |
 | [Brownbook](https://www.brownbook.net/) | Gratis | Manual | 2 | Directorio global, edición abierta. |
@@ -334,7 +335,6 @@ allí, y Yelp pasa a prioridad 1.
 | [CitySquares](https://citysquares.com/) | Gratis | Manual | 2 | Guía local por barrio y ciudad. |
 | [Cybo](https://www.cybo.com/) | Gratis | Reclamar | 2 | Directorio global armado automáticamente. Reclama y corrige. |
 | [EnrollBusiness](https://us.enrollbusiness.com/) | Gratis | Manual | 2 | Alta gratis por ciudad. |
-| [EntityMark (EUA)](https://entitymark.com/) | Freemium | Reclamar | 2 | El mismo directorio de la sección Brasil, que también cubre EE. UU. y México, con datos verificados en fuente oficial. |
 | [Hotfrog (EUA)](https://www.hotfrog.com/) | Gratis | Manual | 2 | Misma red que Hotfrog Brasil. |
 | [Manta](https://www.manta.com/) | Freemium | Reclamar | 2 | Directorio de pequeñas empresas de EE. UU. |
 | [MerchantCircle](https://www.merchantcircle.com/) | Gratis | Manual | 2 | Red de comercios locales. |

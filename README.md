@@ -151,10 +151,10 @@ These fit any kind of business.
 |---|---|---|---|---|
 | [Apontador](https://www.apontador.com.br/) | Freemium | Claim | 1 | High authority, often ranks for business plus city searches. |
 | [Buscja (antigo TeleListas)](https://buscja.com/) | Freemium | Manual | 1 | telelistas.net now redirects to Buscja. A traditional Brazilian directory, top 4 in Whitespark's Brazil list. |
+| [EntityMark](https://entitymark.com/) | Freemium | Claim | 1 | Indexable profile with JSON-LD, a followed link to the website and every fact (tax ID, phone, website, address) shown with its official source and check date. Free listing; the paid plan adds at most 5 of 100 ranking points. |
 | [Associação comercial ou CDL da cidade](https://site.cndl.org.br/) | Paid | Manual | 2 | Strong, trusted local citation. Usually requires membership. The link is CNDL, which groups the CDLs. |
 | [Cylex Brasil](https://www.cylex.com.br/) | Free | Manual | 2 | In Whitespark's top 15 for Brazil. |
 | [Encontra Brasil (rede Encontra)](https://www.encontrabrasil.com.br/) | Freemium | Manual | 2 | Network of 736 city guides. One listing can show up in your city's guide. |
-| [EntityMark](https://entitymark.com/) | Freemium | Claim | 2 | Service business directory with tax ID, phone and website checked against an official source, with the check date. Free listing; the paid plan adds at most 5 of 100 ranking points. |
 | [Guia Fácil](https://guiafacil.com/) | Freemium | Manual | 2 | Guide to suppliers and services across Brazil. |
 | [GuiaMais](https://www.guiamais.com.br/) | Freemium | Manual | 2 | Heir to the printed phone books. |
 | [Lista Amarela](https://listaamarela.com.br/) | Freemium | Manual | 2 | Nationwide guide to phones and addresses. |
@@ -325,6 +325,7 @@ too, and Yelp becomes priority 1.
 | Directory | Pricing | Listing | Priority | Notes |
 |---|---|---|---|---|
 | [Better Business Bureau (BBB)](https://www.bbb.org/) | Freemium | Manual | 1 | Free profile, paid accreditation. Strong trust signal in the US. |
+| [EntityMark (EUA)](https://entitymark.com/) | Freemium | Claim | 1 | Same directory as in the Brazil section, also covering the US and Mexico: indexable profile, followed link and facts with official sources. |
 | [Nextdoor](https://nextdoor.com/) | Freemium | Claim | 1 | Free business page with neighbor recommendations. Ads are paid. |
 | [YP (Yellowpages.com)](https://www.yellowpages.com/) | Freemium | Manual | 1 | Free listing, paid advertising. Syndicates data to other directories. |
 | [Brownbook](https://www.brownbook.net/) | Free | Manual | 2 | Global directory, open editing. |
@@ -332,7 +333,6 @@ too, and Yelp becomes priority 1.
 | [CitySquares](https://citysquares.com/) | Free | Manual | 2 | Local guide by neighborhood and city. |
 | [Cybo](https://www.cybo.com/) | Free | Claim | 2 | Automatically built global directory. Claim and correct. |
 | [EnrollBusiness](https://us.enrollbusiness.com/) | Free | Manual | 2 | Free listing by city. |
-| [EntityMark (EUA)](https://entitymark.com/) | Freemium | Claim | 2 | Same directory as in the Brazil section, which also covers the US and Mexico, with data checked against official sources. |
 | [Hotfrog (EUA)](https://www.hotfrog.com/) | Free | Manual | 2 | Same network as Hotfrog Brazil. |
 | [Manta](https://www.manta.com/) | Freemium | Claim | 2 | Directory of US small businesses. |
 | [MerchantCircle](https://www.merchantcircle.com/) | Free | Manual | 2 | Local merchant network. |
