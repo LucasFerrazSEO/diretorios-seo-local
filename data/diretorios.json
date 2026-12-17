@@ -1,290 +1,2159 @@
 {
   "checked": "2026-12-17",
   "categories": {
-    "platforms": {"en": "Maps, search and AI platforms", "pt": "Plataformas de mapa, busca e IA", "es": "Plataformas de mapas, búsqueda e IA"},
-    "reputation": {"en": "Reputation and reviews", "pt": "Reputação e avaliações", "es": "Reputación y reseñas"},
-    "br-guides": {"en": "Brazilian business guides", "pt": "Guias de empresas brasileiros", "es": "Guías de empresas brasileñas"},
-    "cnpj-data": {"en": "CNPJ data sites (automatic)", "pt": "Sites de dados de CNPJ (automáticos)", "es": "Sitios de datos de CNPJ (automáticos)"},
-    "law": {"en": "Law", "pt": "Direito", "es": "Derecho"},
-    "health": {"en": "Health", "pt": "Saúde", "es": "Salud"},
-    "accounting": {"en": "Accounting", "pt": "Contabilidade", "es": "Contabilidad"},
-    "agencies-b2b": {"en": "Agencies, B2B and freelancers", "pt": "Agências, B2B e freelancers", "es": "Agencias, B2B y freelancers"},
-    "real-estate": {"en": "Real estate", "pt": "Imóveis", "es": "Inmuebles"},
-    "food-travel": {"en": "Restaurants and travel", "pt": "Restaurantes e turismo", "es": "Restaurantes y turismo"},
-    "home-services": {"en": "Home services and renovation", "pt": "Serviços para casa e reformas", "es": "Servicios para el hogar y reformas"},
-    "other-niches": {"en": "Events, beauty, education, cars and pets", "pt": "Eventos, beleza, educação, veículos e pets", "es": "Eventos, belleza, educación, vehículos y mascotas"},
-    "us-general": {"en": "United States: general", "pt": "Estados Unidos: gerais", "es": "Estados Unidos: generales"},
-    "us-niche": {"en": "United States: niche", "pt": "Estados Unidos: nicho", "es": "Estados Unidos: nicho"}
+    "platforms": {
+      "en": "Maps, search and AI platforms",
+      "pt": "Plataformas de mapa, busca e IA",
+      "es": "Plataformas de mapas, búsqueda e IA"
+    },
+    "reputation": {
+      "en": "Reputation and reviews",
+      "pt": "Reputação e avaliações",
+      "es": "Reputación y reseñas"
+    },
+    "br-guides": {
+      "en": "Brazilian business guides",
+      "pt": "Guias de empresas brasileiros",
+      "es": "Guías de empresas brasileñas"
+    },
+    "cnpj-data": {
+      "en": "CNPJ data sites (automatic)",
+      "pt": "Sites de dados de CNPJ (automáticos)",
+      "es": "Sitios de datos de CNPJ (automáticos)"
+    },
+    "law": {
+      "en": "Law",
+      "pt": "Direito",
+      "es": "Derecho"
+    },
+    "health": {
+      "en": "Health",
+      "pt": "Saúde",
+      "es": "Salud"
+    },
+    "accounting": {
+      "en": "Accounting",
+      "pt": "Contabilidade",
+      "es": "Contabilidad"
+    },
+    "agencies-b2b": {
+      "en": "Agencies, B2B and freelancers",
+      "pt": "Agências, B2B e freelancers",
+      "es": "Agencias, B2B y freelancers"
+    },
+    "real-estate": {
+      "en": "Real estate",
+      "pt": "Imóveis",
+      "es": "Inmuebles"
+    },
+    "food-travel": {
+      "en": "Restaurants and travel",
+      "pt": "Restaurantes e turismo",
+      "es": "Restaurantes y turismo"
+    },
+    "home-services": {
+      "en": "Home services and renovation",
+      "pt": "Serviços para casa e reformas",
+      "es": "Servicios para el hogar y reformas"
+    },
+    "other-niches": {
+      "en": "Events, beauty, education, cars and pets",
+      "pt": "Eventos, beleza, educação, veículos e pets",
+      "es": "Eventos, belleza, educación, vehículos y mascotas"
+    },
+    "us-general": {
+      "en": "United States: general",
+      "pt": "Estados Unidos: gerais",
+      "es": "Estados Unidos: generales"
+    },
+    "us-niche": {
+      "en": "United States: niche",
+      "pt": "Estados Unidos: nicho",
+      "es": "Estados Unidos: nicho"
+    }
   },
   "directories": [
-    {"id": "google-business-profile", "name": "Perfil da Empresa no Google", "url": "https://business.google.com/br/business-profile/", "country": "BR", "group": "general", "category": "platforms", "pricing": "free", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Fonte principal do Maps e do Local Pack. Alimenta o AI Overview, o AI Mode e o Gemini.", "en": "Main source for Maps and the Local Pack. Feeds AI Overviews, AI Mode and Gemini.", "es": "Fuente principal de Maps y del Local Pack. Alimenta AI Overviews, AI Mode y Gemini."}},
-    {"id": "bing-places", "name": "Bing Places for Business", "url": "https://www.bingplaces.com/", "country": "BR", "group": "general", "category": "platforms", "pricing": "free", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Alimenta o Bing e o Copilot. O Bing está entre as fontes da busca do ChatGPT. Importa os dados do Google.", "en": "Feeds Bing and Copilot. Bing is among the sources of ChatGPT search. Can import from Google.", "es": "Alimenta Bing y Copilot. Bing está entre las fuentes de la búsqueda de ChatGPT. Importa los datos de Google."}},
-    {"id": "apple-business-connect", "name": "Apple Business Connect", "url": "https://businessconnect.apple.com/", "country": "BR", "group": "general", "category": "platforms", "pricing": "free", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Apple Maps, Siri e Spotlight. Substituiu o antigo Apple Maps Connect (register.apple.com).", "en": "Apple Maps, Siri and Spotlight. Replaced the old Apple Maps Connect (register.apple.com).", "es": "Apple Maps, Siri y Spotlight. Sustituyó al antiguo Apple Maps Connect (register.apple.com)."}},
-    {"id": "facebook-page", "name": "Página do Facebook", "url": "https://www.facebook.com/pages/create", "country": "BR", "group": "general", "category": "platforms", "pricing": "free", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Citação de NAP com autoridade alta e muito rastreada.", "en": "High-authority NAP citation, crawled often.", "es": "Cita NAP de alta autoridad y muy rastreada."}},
-    {"id": "linkedin-company", "name": "Página de empresa no LinkedIn", "url": "https://www.linkedin.com/company/setup/new/", "country": "BR", "group": "general", "category": "platforms", "pricing": "free", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Confirma a entidade, o setor e as pessoas ligadas à empresa. Útil no sameAs do JSON-LD.", "en": "Confirms the entity, industry and people tied to the business. Useful in JSON-LD sameAs.", "es": "Confirma la entidad, el sector y las personas vinculadas. Útil en el sameAs del JSON-LD."}},
-    {"id": "foursquare", "name": "Foursquare", "url": "https://foursquare.com/", "country": "BR", "group": "general", "category": "platforms", "pricing": "free", "listing": "claim", "priority": 2,
-     "notes": {"pt": "A base de locais (que absorveu a Factual) abastece vários apps e mapas.", "en": "Its places database (which absorbed Factual) feeds many apps and maps.", "es": "Su base de lugares (que absorbió Factual) alimenta muchas apps y mapas."}},
-    {"id": "yelp", "name": "Yelp", "url": "https://biz.yelp.com/", "country": "BR", "group": "general", "category": "platforms", "pricing": "freemium", "listing": "claim", "priority": 3,
-     "notes": {"pt": "Pouco usado no Brasil, mas abastece bases de dados de terceiros. Vale mais para quem atua nos EUA.", "en": "Little used in Brazil, but feeds third-party data. Worth more for businesses in the US.", "es": "Poco usado en Brasil, pero alimenta bases de terceros. Vale más para quien opera en EE. UU."}},
-    {"id": "waze", "name": "Waze", "url": "https://www.waze.com/business", "country": "BR", "group": "general", "category": "platforms", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "O local entra pelo editor do mapa sem custo. Destaque no mapa é anúncio pago (Waze Ads).", "en": "The place is added free through the map editor. Map promotion is a paid ad (Waze Ads).", "es": "El lugar se agrega gratis en el editor del mapa. El destacado es anuncio pago (Waze Ads)."}},
-
-    {"id": "reclame-aqui", "name": "Reclame Aqui", "url": "https://www.reclameaqui.com.br/", "country": "BR", "group": "general", "category": "reputation", "pricing": "freemium", "listing": "claim", "priority": 1,
-     "notes": {"pt": "Página que aparece em buscas como \"empresa é confiável?\" e \"reclamações\". O selo RA Verificada é pago.", "en": "Shows up for searches like \"is the company trustworthy?\" and \"complaints\". The RA Verificada seal is paid.", "es": "Aparece en búsquedas como \"¿la empresa es confiable?\" y \"reclamos\". El sello RA Verificada es de pago."}},
-
-    {"id": "buscja-telelistas", "name": "Buscja (antigo TeleListas)", "url": "https://buscja.com/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 1,
-     "notes": {"pt": "telelistas.net agora redireciona para o Buscja. Diretório brasileiro tradicional e top 4 do Whitespark para o Brasil.", "en": "telelistas.net now redirects to Buscja. A traditional Brazilian directory, top 4 in Whitespark's Brazil list.", "es": "telelistas.net ahora redirige a Buscja. Directorio brasileño tradicional, top 4 de Whitespark para Brasil."}},
-    {"id": "apontador", "name": "Apontador", "url": "https://www.apontador.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "claim", "priority": 1,
-     "notes": {"pt": "Autoridade alta e costuma ranquear em buscas de empresa mais cidade.", "en": "High authority, often ranks for business plus city searches.", "es": "Alta autoridad, suele posicionar en búsquedas de empresa más ciudad."}},
-    {"id": "guiamais", "name": "GuiaMais", "url": "https://www.guiamais.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Herdeiro das listas telefônicas impressas.", "en": "Heir to the printed phone books.", "es": "Heredero de las guías telefónicas impresas."}},
-    {"id": "solutudo", "name": "Solutudo", "url": "https://www.solutudo.com.br/cadastrar", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Página grátis num subdomínio próprio, editável a qualquer hora. Tem planos pagos de destaque.", "en": "Free page on its own subdomain, editable any time. Paid promotion plans exist.", "es": "Página gratis en un subdominio propio, editable cuando quieras. Tiene planes de pago."}},
-    {"id": "lista-amarela", "name": "Lista Amarela", "url": "https://listaamarela.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Guia nacional de telefones e endereços.", "en": "Nationwide guide to phones and addresses.", "es": "Guía nacional de teléfonos y direcciones."}},
-    {"id": "cylex-brasil", "name": "Cylex Brasil", "url": "https://www.cylex.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Está no top 15 do Whitespark para o Brasil.", "en": "In Whitespark's top 15 for Brazil.", "es": "Está en el top 15 de Whitespark para Brasil."}},
-    {"id": "guia-facil", "name": "Guia Fácil", "url": "https://guiafacil.com/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Guia de fornecedores e serviços de todo o Brasil.", "en": "Guide to suppliers and services across Brazil.", "es": "Guía de proveedores y servicios de todo Brasil."}},
-    {"id": "encontra-brasil", "name": "Encontra Brasil (rede Encontra)", "url": "https://www.encontrabrasil.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Rede de 736 guias locais por cidade. Um cadastro pode aparecer no guia da sua cidade.", "en": "Network of 736 city guides. One listing can show up in your city's guide.", "es": "Red de 736 guías locales por ciudad. Un alta puede aparecer en la guía de tu ciudad."}},
-    {"id": "hotfrog-brasil", "name": "Hotfrog Brasil", "url": "https://www.hotfrog.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Está no top 15 do Whitespark para o Brasil.", "en": "In Whitespark's top 15 for Brazil.", "es": "Está en el top 15 de Whitespark para Brasil."}},
-    {"id": "opendi-brasil", "name": "Opendi Brasil", "url": "https://www.opendi.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Está no top 15 do Whitespark para o Brasil.", "en": "In Whitespark's top 15 for Brazil.", "es": "Está en el top 15 de Whitespark para Brasil."}},
-    {"id": "misterwhat-brasil", "name": "MisterWhat Brasil", "url": "https://www.misterwhat.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "automatic", "priority": 3,
-     "notes": {"pt": "Puxa dados da Receita e é comum ter NAP desatualizado. Vale corrigir.", "en": "Pulls data from the tax registry and often has outdated NAP. Worth correcting.", "es": "Toma datos de la Receita Federal y suele tener NAP desactualizado. Conviene corregir."}},
-    {"id": "pagina-amarela", "name": "Página Amarela", "url": "https://paginaamarela.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Cadastro grátis. Pede o endereço, mas deixa escondê-lo, o que serve a quem atende sem endereço público.", "en": "Free listing. Asks for the address but lets you hide it, useful for service-area businesses.", "es": "Alta gratis. Pide la dirección pero permite ocultarla, útil para negocios sin local público."}},
-    {"id": "applocal", "name": "AppLocal", "url": "https://applocal.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "claim", "priority": 3,
-     "notes": {"pt": "Fichas já criadas que o dono pode editar: horário, pagamento, site e redes.", "en": "Pre-built listings the owner can edit: hours, payment, website and social links.", "es": "Fichas ya creadas que el dueño puede editar: horario, pago, sitio y redes."}},
-    {"id": "cuiket", "name": "Cuiket", "url": "https://www.cuiket.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Buscador de empresas e profissionais.", "en": "Search engine for businesses and professionals.", "es": "Buscador de empresas y profesionales."}},
-    {"id": "lista-mais", "name": "Lista Mais", "url": "https://www.listamais.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Conecta usuários a empresas e profissionais locais.", "en": "Connects users with local businesses and professionals.", "es": "Conecta usuarios con empresas y profesionales locales."}},
-    {"id": "listatudo", "name": "ListaTudo", "url": "https://listatudo.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Telefones e empresas de todo o Brasil. Responde sem o www.", "en": "Phones and businesses across Brazil. Answers without www.", "es": "Teléfonos y empresas de todo Brasil. Responde sin www."}},
-    {"id": "guis", "name": "Guis", "url": "https://www.guis.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Anúncio grátis de empresas e serviços.", "en": "Free business and service listings.", "es": "Anuncio gratis de empresas y servicios."}},
-    {"id": "empresas-do-brasil", "name": "Empresas do Brasil", "url": "https://empresasdobrasil.com/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Cadastro nacional de empresas.", "en": "National business register.", "es": "Registro nacional de empresas."}},
-    {"id": "planeta-brasileiro", "name": "PlanetaBrasileiro", "url": "https://www.planetabrasileiro.com/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Publicação grátis de negócios.", "en": "Free business listings.", "es": "Publicación gratis de negocios."}},
-    {"id": "brasil-locais", "name": "Brasil Locais", "url": "https://brasillocais.com/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem de empresas com comentários.", "en": "Business listings with reviews.", "es": "Listado de empresas con comentarios."}},
-    {"id": "guia-telefone", "name": "Guia Telefone", "url": "https://www.guiatelefone.com/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Telefones e endereços por cidade.", "en": "Phones and addresses by city.", "es": "Teléfonos y direcciones por ciudad."}},
-    {"id": "eguias", "name": "eGuias.net", "url": "https://eguias.net/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Lista telefônica online.", "en": "Online phone book.", "es": "Guía telefónica en línea."}},
-    {"id": "guiaja", "name": "GuiaJá", "url": "https://guiaja.net/pt/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Lista telefônica com foco em São Paulo.", "en": "Phone book focused on São Paulo.", "es": "Guía telefónica centrada en São Paulo."}},
-    {"id": "showmelocal-brasil", "name": "ShowMeLocal (Brasil)", "url": "https://global.showmelocal.com/country-br", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Diretório internacional com seção para o Brasil.", "en": "International directory with a Brazil section.", "es": "Directorio internacional con sección para Brasil."}},
-    {"id": "local-cidade", "name": "Local Cidade", "url": "https://localcidade.com.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Mais classificado do que diretório. Citação fraca.", "en": "More classifieds than directory. Weak citation.", "es": "Más clasificados que directorio. Cita débil."}},
-    {"id": "associacao-comercial-cdl", "name": "Associação comercial ou CDL da cidade", "url": "https://site.cndl.org.br/", "country": "BR", "group": "general", "category": "br-guides", "pricing": "paid", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Citação local forte e confiável. Em geral exige associação. O link é da CNDL, que reúne as CDLs.", "en": "Strong, trusted local citation. Usually requires membership. The link is CNDL, which groups the CDLs.", "es": "Cita local fuerte y confiable. Suele exigir afiliación. El enlace es la CNDL, que agrupa las CDL."}},
-
-    {"id": "cnpj-biz", "name": "CNPJ.biz", "url": "https://cnpj.biz/", "country": "BR", "group": "general", "category": "cnpj-data", "pricing": "free", "listing": "automatic", "priority": 2,
-     "notes": {"pt": "Não aceita cadastro. Mostra o endereço e o telefone do CNPJ, então o cadastro na Receita precisa bater com o NAP.", "en": "No sign-up. Shows the CNPJ address and phone, so the tax record must match your NAP.", "es": "Sin alta. Muestra la dirección y el teléfono del CNPJ, así que el registro fiscal debe coincidir con el NAP."}},
-    {"id": "casa-dos-dados", "name": "Casa dos Dados", "url": "https://casadosdados.com.br/", "country": "BR", "group": "general", "category": "cnpj-data", "pricing": "free", "listing": "automatic", "priority": 2,
-     "notes": {"pt": "Dados públicos do CNPJ. Corrija na Receita, não no site.", "en": "Public CNPJ data. Fix it at the tax registry, not on the site.", "es": "Datos públicos del CNPJ. Se corrige en la Receita, no en el sitio."}},
-    {"id": "econodata", "name": "Econodata", "url": "https://www.econodata.com.br/", "country": "BR", "group": "general", "category": "cnpj-data", "pricing": "freemium", "listing": "automatic", "priority": 3,
-     "notes": {"pt": "Base B2B montada a partir do CNPJ. É paga para quem consulta, não para a empresa listada.", "en": "B2B database built from CNPJ data. Paid for whoever searches, not for the listed business.", "es": "Base B2B armada con datos del CNPJ. De pago para quien consulta, no para la empresa listada."}},
-
-    {"id": "jusbrasil", "name": "Jusbrasil (Encontre um Advogado)", "url": "https://www.jusbrasil.com.br/advogados/", "country": "BR", "group": "niche", "category": "law", "pricing": "freemium", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Cadastro grátis com avaliações. Domínio muito forte no nicho jurídico brasileiro.", "en": "Free profile with reviews. Very strong domain in Brazilian legal search.", "es": "Alta gratis con reseñas. Dominio muy fuerte en el nicho jurídico brasileño."}},
-    {"id": "cna-oab", "name": "CNA, Cadastro Nacional dos Advogados (OAB)", "url": "https://cna.oab.org.br/", "country": "BR", "group": "niche", "category": "law", "pricing": "official", "listing": "official", "priority": 1,
-     "notes": {"pt": "Confirma o registro na OAB. Mantenha o endereço atualizado na seccional.", "en": "Confirms bar registration. Keep the address current with the state section.", "es": "Confirma el registro en la OAB. Mantén la dirección al día en la seccional."}},
-    {"id": "escavador", "name": "Escavador", "url": "https://www.escavador.com/", "country": "BR", "group": "niche", "category": "law", "pricing": "freemium", "listing": "automatic", "priority": 2,
-     "notes": {"pt": "Cria o perfil a partir de diários oficiais e processos. Reivindique e corrija.", "en": "Builds profiles from official gazettes and lawsuits. Claim and correct it.", "es": "Crea el perfil con diarios oficiales y procesos. Reclámalo y corrígelo."}},
-    {"id": "ambito-juridico", "name": "Âmbito Jurídico (diretório)", "url": "https://ambitojuridico.com.br/advogados/", "country": "BR", "group": "niche", "category": "law", "pricing": "free", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Organizado por estado e cidade. Edição exige comprovar vínculo.", "en": "Organized by state and city. Editing requires proof of affiliation.", "es": "Organizado por estado y ciudad. Editar exige probar el vínculo."}},
-    {"id": "analise-editorial", "name": "Análise Editorial (DNA e Advocacia)", "url": "https://analise.com/", "country": "BR", "group": "niche", "category": "law", "pricing": "paid", "listing": "editorial", "priority": 2,
-     "notes": {"pt": "O DNA é pago e só aceita sociedades registradas na OAB. O ranking Análise Advocacia é por votação.", "en": "DNA is paid and only lists firms registered with the OAB. The Análise Advocacia ranking is by vote.", "es": "El DNA es de pago y solo acepta sociedades registradas en la OAB. El ranking Análise Advocacia es por votación."}},
-    {"id": "previdenciarista", "name": "Previdenciarista (diretório)", "url": "https://previdenciarista.com/", "country": "BR", "group": "niche", "category": "law", "pricing": "paid", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Só para assinantes, nicho previdenciário. O texto segue o art. 28 do Código de Ética da OAB.", "en": "Subscribers only, social security law. Copy follows article 28 of the OAB ethics code.", "es": "Solo suscriptores, derecho previsional. El texto sigue el art. 28 del Código de Ética de la OAB."}},
-    {"id": "chambers", "name": "Chambers and Partners (Brasil)", "url": "https://chambers.com/", "country": "BR", "group": "niche", "category": "law", "pricing": "free", "listing": "editorial", "priority": 3,
-     "notes": {"pt": "Ranking internacional por pesquisa. Seletivo, sinal de autoridade para escritórios médios e grandes.", "en": "International research-based ranking. Selective, an authority signal for mid and large firms.", "es": "Ranking internacional por investigación. Selectivo, señal de autoridad para despachos medianos y grandes."}},
-    {"id": "legal-500", "name": "The Legal 500 (Brasil)", "url": "https://www.legal500.com/", "country": "BR", "group": "niche", "category": "law", "pricing": "free", "listing": "editorial", "priority": 3,
-     "notes": {"pt": "Ranking internacional com seção Brasil. Submissão grátis e seletiva.", "en": "International ranking with a Brazil section. Free, selective submission.", "es": "Ranking internacional con sección Brasil. Envío gratis y selectivo."}},
-    {"id": "leaders-league", "name": "Leaders League", "url": "https://www.leadersleague.com/", "country": "BR", "group": "niche", "category": "law", "pricing": "free", "listing": "editorial", "priority": 3,
-     "notes": {"pt": "Ranking por área de atuação, com edição brasileira.", "en": "Rankings by practice area, with a Brazilian edition.", "es": "Ranking por área de práctica, con edición brasileña."}},
-    {"id": "latin-lawyer", "name": "Latin Lawyer 250", "url": "https://latinlawyer.com/", "country": "BR", "group": "niche", "category": "law", "pricing": "free", "listing": "editorial", "priority": 3,
-     "notes": {"pt": "Guia editorial dos principais escritórios da América Latina.", "en": "Editorial guide to leading Latin American firms.", "es": "Guía editorial de los principales despachos de América Latina."}},
-
-    {"id": "doctoralia", "name": "Doctoralia", "url": "https://www.doctoralia.com.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "freemium", "listing": "claim", "priority": 1,
-     "notes": {"pt": "Perfil grátis, agenda e destaque pagos. Tem avaliações e ranqueia em especialidade mais cidade. Inclui o Doctoralia Terapia.", "en": "Free profile, paid booking and promotion. Has reviews and ranks for specialty plus city. Includes Doctoralia Terapia.", "es": "Perfil gratis, agenda y destacado de pago. Tiene reseñas y posiciona en especialidad más ciudad. Incluye Doctoralia Terapia."}},
-    {"id": "cfm-busca-medicos", "name": "CFM, Busca Médicos", "url": "https://portal.cfm.org.br/busca-medicos/", "country": "BR", "group": "niche", "category": "health", "pricing": "official", "listing": "official", "priority": 1,
-     "notes": {"pt": "Confirma CRM e RQE. Sinal de E-E-A-T em conteúdo de saúde.", "en": "Confirms CRM and RQE. An E-E-A-T signal for health content.", "es": "Confirma CRM y RQE. Señal de E-E-A-T en contenido de salud."}},
-    {"id": "cfp-cadastro", "name": "CFP, Cadastro Nacional de Psicólogos", "url": "https://cadastro.cfp.org.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "official", "listing": "official", "priority": 1,
-     "notes": {"pt": "Confirma o registro do psicólogo.", "en": "Confirms a psychologist's registration.", "es": "Confirma el registro del psicólogo."}},
-    {"id": "cfo-consulta", "name": "CFO, consulta de dentistas", "url": "https://website.cfo.org.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "official", "listing": "official", "priority": 1,
-     "notes": {"pt": "Confirma o registro do dentista no CRO.", "en": "Confirms a dentist's CRO registration.", "es": "Confirma el registro del dentista en el CRO."}},
-    {"id": "cfn", "name": "CFN, nutricionistas", "url": "https://cfn.org.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "official", "listing": "official", "priority": 2,
-     "notes": {"pt": "Conselho federal. A consulta de registro fica no CRN de cada região.", "en": "Federal council. Registration lookup is at each regional CRN.", "es": "Consejo federal. La consulta de registro está en cada CRN regional."}},
-    {"id": "coffito", "name": "COFFITO, fisioterapeutas e terapeutas ocupacionais", "url": "https://www.coffito.gov.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "official", "listing": "official", "priority": 2,
-     "notes": {"pt": "Conselho federal. A consulta de registro fica no CREFITO de cada região.", "en": "Federal council. Registration lookup is at each regional CREFITO.", "es": "Consejo federal. La consulta de registro está en cada CREFITO regional."}},
-    {"id": "cffa", "name": "CFFa, fonoaudiólogos", "url": "https://fonoaudiologia.org.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "official", "listing": "official", "priority": 2,
-     "notes": {"pt": "Conselho federal. A consulta de registro fica no CRFa de cada região.", "en": "Federal council. Registration lookup is at each regional CRFa.", "es": "Consejo federal. La consulta de registro está en cada CRFa regional."}},
-    {"id": "cnes", "name": "CNES (DataSUS)", "url": "https://cnes.datasus.gov.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "official", "listing": "official", "priority": 2,
-     "notes": {"pt": "Cadastro de estabelecimentos e profissionais de saúde. Desde 2024 aceita quem atende só por telessaúde ou em domicílio.", "en": "Register of health facilities and professionals. Since 2024 it accepts telehealth-only and home-care work.", "es": "Registro de establecimientos y profesionales de salud. Desde 2024 acepta telesalud y atención a domicilio."}},
-    {"id": "boaconsulta", "name": "BoaConsulta", "url": "https://www.boaconsulta.com/", "country": "BR", "group": "niche", "category": "health", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Agendamento online e perfil público.", "en": "Online booking and public profile.", "es": "Agenda en línea y perfil público."}},
-    {"id": "vittude", "name": "Vittude", "url": "https://vittude.com/", "country": "BR", "group": "niche", "category": "health", "pricing": "commission", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Psicólogos, com filtros por especialidade e abordagem.", "en": "Psychologists, with filters by specialty and approach.", "es": "Psicólogos, con filtros por especialidad y enfoque."}},
-    {"id": "zenklub", "name": "Zenklub", "url": "https://zenklub.com.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "commission", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Psicólogos e terapeutas, com perfil público.", "en": "Psychologists and therapists, with public profiles.", "es": "Psicólogos y terapeutas, con perfil público."}},
-    {"id": "psicologia-viva", "name": "Psicologia Viva", "url": "https://www.psicologiaviva.com.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "paid", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Terapia online, perfil do psicólogo.", "en": "Online therapy, psychologist profile.", "es": "Terapia en línea, perfil del psicólogo."}},
-    {"id": "catalogo-med", "name": "Catálogo.med.br", "url": "https://www.catalogo.med.br/", "country": "BR", "group": "niche", "category": "health", "pricing": "free", "listing": "automatic", "priority": 3,
-     "notes": {"pt": "Organizado por cidade e por doença.", "en": "Organized by city and by condition.", "es": "Organizado por ciudad y por enfermedad."}},
-
-    {"id": "cfc", "name": "CFC e CRCs (consulta cadastral)", "url": "https://cfc.org.br/", "country": "BR", "group": "niche", "category": "accounting", "pricing": "official", "listing": "official", "priority": 1,
-     "notes": {"pt": "O registro vale para o contador e para o CNPJ do escritório.", "en": "Registration covers both the accountant and the firm's CNPJ.", "es": "El registro vale para el contador y para el CNPJ del despacho."}},
-    {"id": "conta-azul", "name": "Conta Azul (Encontre um contador)", "url": "https://contaazul.com/encontre-contador/", "country": "BR", "group": "niche", "category": "accounting", "pricing": "partner", "listing": "editorial", "priority": 2,
-     "notes": {"pt": "Só para escritórios do programa de parceria. Tem páginas por região.", "en": "Only for firms in the partner program. Has pages by region.", "es": "Solo para despachos del programa de socios. Tiene páginas por región."}},
-    {"id": "ohub", "name": "oHub", "url": "https://www.ohub.com.br/", "country": "BR", "group": "niche", "category": "accounting", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Marketplace B2B com mais de 50 mil fornecedores, 2.344 deles de contabilidade. Serve para outros serviços B2B.", "en": "B2B marketplace with 50,000+ suppliers, 2,344 in accounting. Also fits other B2B services.", "es": "Marketplace B2B con más de 50 mil proveedores, 2.344 de contabilidad. Sirve para otros servicios B2B."}},
-
-    {"id": "clutch", "name": "Clutch (Brasil)", "url": "https://clutch.co/br/agencies", "country": "BR", "group": "niche", "category": "agencies-b2b", "pricing": "freemium", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Avaliações verificadas e cerca de 1.185 agências de marketing no Brasil. Ranqueia em buscas de melhor agência.", "en": "Verified reviews and about 1,185 marketing agencies in Brazil. Ranks for best agency searches.", "es": "Reseñas verificadas y cerca de 1.185 agencias de marketing en Brasil. Posiciona en búsquedas de mejor agencia."}},
-    {"id": "goodfirms", "name": "GoodFirms", "url": "https://www.goodfirms.co/", "country": "BR", "group": "niche", "category": "agencies-b2b", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Avaliações verificadas e prêmios por categoria.", "en": "Verified reviews and category awards.", "es": "Reseñas verificadas y premios por categoría."}},
-    {"id": "sortlist", "name": "Sortlist", "url": "https://www.sortlist.com/", "country": "BR", "group": "niche", "category": "agencies-b2b", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Marketplace de agências com briefing. O domínio .com.br não respondeu, use o .com.", "en": "Agency marketplace with briefs. The .com.br domain did not respond, use .com.", "es": "Marketplace de agencias con briefing. El .com.br no respondió, usa el .com."}},
-    {"id": "designrush", "name": "DesignRush", "url": "https://www.designrush.com/", "country": "BR", "group": "niche", "category": "agencies-b2b", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Rankings de agências por serviço e país.", "en": "Agency rankings by service and country.", "es": "Rankings de agencias por servicio y país."}},
-    {"id": "workana", "name": "Workana", "url": "https://www.workana.com/", "country": "BR", "group": "niche", "category": "agencies-b2b", "pricing": "commission", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Para autônomos. Citação de NAP fraca, perfil de entidade útil.", "en": "For freelancers. Weak NAP citation, useful entity profile.", "es": "Para autónomos. Cita NAP débil, perfil de entidad útil."}},
-    {"id": "99freelas", "name": "99Freelas", "url": "https://www.99freelas.com.br/", "country": "BR", "group": "niche", "category": "agencies-b2b", "pricing": "commission", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Para autônomos brasileiros. Citação de NAP fraca.", "en": "For Brazilian freelancers. Weak NAP citation.", "es": "Para autónomos brasileños. Cita NAP débil."}},
-
-    {"id": "cofeci-creci", "name": "COFECI e CRECIs (consulta)", "url": "https://www.cofeci.gov.br/", "country": "BR", "group": "niche", "category": "real-estate", "pricing": "official", "listing": "official", "priority": 1,
-     "notes": {"pt": "Confirma o registro do corretor e da imobiliária.", "en": "Confirms broker and agency registration.", "es": "Confirma el registro del corredor y de la inmobiliaria."}},
-    {"id": "zap-imoveis", "name": "ZAP Imóveis", "url": "https://www.zapimoveis.com.br/", "country": "BR", "group": "niche", "category": "real-estate", "pricing": "paid", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Página da imobiliária com NAP e CRECI. Planos para anunciantes.", "en": "Agency page with NAP and CRECI. Plans for advertisers.", "es": "Página de la inmobiliaria con NAP y CRECI. Planes para anunciantes."}},
-    {"id": "vivareal", "name": "VivaReal", "url": "https://www.vivareal.com.br/", "country": "BR", "group": "niche", "category": "real-estate", "pricing": "paid", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Mesmo grupo do ZAP. Um plano costuma publicar nos dois.", "en": "Same group as ZAP. One plan usually publishes on both.", "es": "Mismo grupo que ZAP. Un plan suele publicar en los dos."}},
-    {"id": "imovelweb", "name": "Imovelweb", "url": "https://www.imovelweb.com.br/", "country": "BR", "group": "niche", "category": "real-estate", "pricing": "paid", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Portal imobiliário com página do anunciante.", "en": "Property portal with an advertiser page.", "es": "Portal inmobiliario con página del anunciante."}},
-    {"id": "chaves-na-mao", "name": "Chaves na Mão", "url": "https://www.chavesnamao.com.br/", "country": "BR", "group": "niche", "category": "real-estate", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Portal imobiliário e de veículos.", "en": "Property and vehicle portal.", "es": "Portal inmobiliario y de vehículos."}},
-    {"id": "olx", "name": "OLX", "url": "https://www.olx.com.br/", "country": "BR", "group": "niche", "category": "real-estate", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Página de anunciante profissional para imóveis e veículos. Fraca como citação de NAP.", "en": "Professional seller page for property and vehicles. Weak as a NAP citation.", "es": "Página de anunciante profesional para inmuebles y vehículos. Débil como cita NAP."}},
-
-    {"id": "tripadvisor", "name": "Tripadvisor", "url": "https://www.tripadvisor.com.br/", "country": "BR", "group": "niche", "category": "food-travel", "pricing": "freemium", "listing": "claim", "priority": 1,
-     "notes": {"pt": "Ranqueia em buscas de melhores restaurantes ou passeios em uma cidade.", "en": "Ranks for best restaurants or tours in a city.", "es": "Posiciona en búsquedas de mejores restaurantes o paseos de una ciudad."}},
-    {"id": "ifood", "name": "iFood", "url": "https://parceiros.ifood.com.br/", "country": "BR", "group": "niche", "category": "food-travel", "pricing": "commission", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Mostra endereço, horário e avaliações do restaurante.", "en": "Shows the restaurant's address, hours and ratings.", "es": "Muestra dirección, horario y reseñas del restaurante."}},
-    {"id": "booking", "name": "Booking.com", "url": "https://www.booking.com/", "country": "BR", "group": "niche", "category": "food-travel", "pricing": "commission", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Essencial para hotéis e pousadas.", "en": "Essential for hotels and inns.", "es": "Esencial para hoteles y posadas."}},
-    {"id": "restaurant-guru", "name": "Restaurant Guru", "url": "https://restaurantguru.com/", "country": "BR", "group": "niche", "category": "food-travel", "pricing": "free", "listing": "automatic", "priority": 3,
-     "notes": {"pt": "Reúne avaliações de outras fontes. Reivindique a ficha.", "en": "Aggregates reviews from other sources. Claim the listing.", "es": "Reúne reseñas de otras fuentes. Reclama la ficha."}},
-
-    {"id": "getninjas", "name": "GetNinjas", "url": "https://www.getninjas.com.br/", "country": "BR", "group": "niche", "category": "home-services", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "O profissional paga por pedido. Cadastro com validação de documentos.", "en": "Pros pay per lead. Sign-up includes document checks.", "es": "El profesional paga por pedido. Alta con validación de documentos."}},
-    {"id": "triider", "name": "Triider", "url": "https://www.triider.com.br/", "country": "BR", "group": "niche", "category": "home-services", "pricing": "commission", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Reparos e serviços para casa, com curadoria.", "en": "Curated home repairs and services.", "es": "Reparaciones y servicios para el hogar, con curaduría."}},
-    {"id": "parafuzo", "name": "Parafuzo", "url": "https://parafuzo.com/", "country": "BR", "group": "niche", "category": "home-services", "pricing": "commission", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Principalmente limpeza, também pequenos reparos.", "en": "Mainly cleaning, also small repairs.", "es": "Sobre todo limpieza, también pequeñas reparaciones."}},
-
-    {"id": "casamentos", "name": "Casamentos.com.br", "url": "https://www.casamentos.com.br/", "country": "BR", "group": "niche", "category": "other-niches", "pricing": "freemium", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Fornecedores de casamento e eventos: buffet, bar, fotógrafo, espaço.", "en": "Wedding and event vendors: catering, bar, photographer, venue.", "es": "Proveedores de bodas y eventos: buffet, bar, fotógrafo, salón."}},
-    {"id": "trinks", "name": "Trinks", "url": "https://www.trinks.com/", "country": "BR", "group": "niche", "category": "other-niches", "pricing": "paid", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Agenda para salões e estética, com perfil público e avaliações.", "en": "Booking for salons and aesthetics, with public profile and reviews.", "es": "Agenda para salones y estética, con perfil público y reseñas."}},
-    {"id": "booksy", "name": "Booksy", "url": "https://booksy.com/pt-br/", "country": "BR", "group": "niche", "category": "other-niches", "pricing": "paid", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Agenda para barbearias e beleza, com perfil público.", "en": "Booking for barbers and beauty, with public profile.", "es": "Agenda para barberías y belleza, con perfil público."}},
-    {"id": "melhor-escola", "name": "Melhor Escola", "url": "https://www.melhorescola.com.br/", "country": "BR", "group": "niche", "category": "other-niches", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Escolas e cursos com avaliações.", "en": "Schools and courses with reviews.", "es": "Escuelas y cursos con reseñas."}},
-    {"id": "quero-bolsa", "name": "Quero Bolsa", "url": "https://querobolsa.com.br/", "country": "BR", "group": "niche", "category": "other-niches", "pricing": "partner", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Faculdades e cursos, por parceria comercial.", "en": "Colleges and courses, through a commercial partnership.", "es": "Facultades y cursos, por alianza comercial."}},
-    {"id": "webmotors", "name": "Webmotors", "url": "https://www.webmotors.com.br/", "country": "BR", "group": "niche", "category": "other-niches", "pricing": "paid", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Página da loja de veículos com NAP.", "en": "Car dealer page with NAP.", "es": "Página de la tienda de vehículos con NAP."}},
-    {"id": "icarros", "name": "iCarros", "url": "https://www.icarros.com.br/", "country": "BR", "group": "niche", "category": "other-niches", "pricing": "paid", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Página da loja de veículos.", "en": "Car dealer page.", "es": "Página de la tienda de vehículos."}},
-    {"id": "petlove-servicos", "name": "Petlove Serviços (antigo DogHero)", "url": "https://servicos.petlove.com.br/", "country": "BR", "group": "niche", "category": "other-niches", "pricing": "commission", "listing": "manual", "priority": 3,
-     "notes": {"pt": "doghero.com.br agora redireciona para cá. Perfil de quem cuida de pets.", "en": "doghero.com.br now redirects here. Profiles for pet sitters.", "es": "doghero.com.br ahora redirige aquí. Perfil de cuidadores de mascotas."}},
-
-    {"id": "bbb", "name": "Better Business Bureau (BBB)", "url": "https://www.bbb.org/", "country": "US", "group": "general", "category": "us-general", "pricing": "freemium", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Perfil grátis, acreditação paga. Forte sinal de confiança nos EUA.", "en": "Free profile, paid accreditation. Strong trust signal in the US.", "es": "Perfil gratis, acreditación de pago. Fuerte señal de confianza en EE. UU."}},
-    {"id": "nextdoor", "name": "Nextdoor", "url": "https://nextdoor.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "freemium", "listing": "claim", "priority": 1,
-     "notes": {"pt": "Página de empresa grátis, recomendações de vizinhos. Anúncio é pago.", "en": "Free business page with neighbor recommendations. Ads are paid.", "es": "Página de empresa gratis con recomendaciones de vecinos. Los anuncios son de pago."}},
-    {"id": "yellowpages-us", "name": "YP (Yellowpages.com)", "url": "https://www.yellowpages.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "freemium", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Listagem grátis, publicidade paga. Distribui dados para outros diretórios.", "en": "Free listing, paid advertising. Syndicates data to other directories.", "es": "Alta gratis, publicidad de pago. Distribuye datos a otros directorios."}},
-    {"id": "manta", "name": "Manta", "url": "https://www.manta.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "freemium", "listing": "claim", "priority": 2,
-     "notes": {"pt": "Diretório de pequenas empresas americanas.", "en": "Directory of US small businesses.", "es": "Directorio de pequeñas empresas de EE. UU."}},
-    {"id": "chamberofcommerce-com", "name": "ChamberofCommerce.com", "url": "https://www.chamberofcommerce.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "freemium", "listing": "claim", "priority": 2,
-     "notes": {"pt": "Diretório comercial privado (não é câmara oficial).", "en": "Private business directory (not an official chamber).", "es": "Directorio comercial privado (no es una cámara oficial)."}},
-    {"id": "merchantcircle", "name": "MerchantCircle", "url": "https://www.merchantcircle.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Rede de comerciantes locais.", "en": "Local merchant network.", "es": "Red de comercios locales."}},
-    {"id": "brownbook", "name": "Brownbook", "url": "https://www.brownbook.net/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Diretório global, edição aberta.", "en": "Global directory, open editing.", "es": "Directorio global, edición abierta."}},
-    {"id": "hotfrog-us", "name": "Hotfrog (EUA)", "url": "https://www.hotfrog.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Mesma rede do Hotfrog Brasil.", "en": "Same network as Hotfrog Brazil.", "es": "Misma red que Hotfrog Brasil."}},
-    {"id": "enrollbusiness", "name": "EnrollBusiness", "url": "https://us.enrollbusiness.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Listagem grátis por cidade.", "en": "Free listing by city.", "es": "Alta gratis por ciudad."}},
-    {"id": "citysquares", "name": "CitySquares", "url": "https://citysquares.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Guia local por bairro e cidade.", "en": "Local guide by neighborhood and city.", "es": "Guía local por barrio y ciudad."}},
-    {"id": "cybo", "name": "Cybo", "url": "https://www.cybo.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "claim", "priority": 2,
-     "notes": {"pt": "Diretório global montado automaticamente. Reivindique e corrija.", "en": "Automatically built global directory. Claim and correct.", "es": "Directorio global armado automáticamente. Reclama y corrige."}},
-    {"id": "provenexpert", "name": "ProvenExpert", "url": "https://www.provenexpert.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Perfil de avaliações. Também atende o Brasil.", "en": "Review profile. Also serves Brazil.", "es": "Perfil de reseñas. También atiende Brasil."}},
-    {"id": "hubbiz", "name": "Hubbiz", "url": "https://hubbiz.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem grátis.", "en": "Free listing.", "es": "Alta gratis."}},
-    {"id": "fyple", "name": "Fyple", "url": "https://www.fyple.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem grátis.", "en": "Free listing.", "es": "Alta gratis."}},
-    {"id": "tupalo", "name": "Tupalo", "url": "https://www.tupalo.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Guia social de locais.", "en": "Social guide to places.", "es": "Guía social de lugares."}},
-    {"id": "n49", "name": "n49", "url": "https://www.n49.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Mais forte no Canadá, cobre os EUA.", "en": "Stronger in Canada, covers the US.", "es": "Más fuerte en Canadá, cubre EE. UU."}},
-    {"id": "storeboard", "name": "Storeboard", "url": "https://www.storeboard.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Rede de empresas com perfil e publicações.", "en": "Business network with profile and posts.", "es": "Red de empresas con perfil y publicaciones."}},
-    {"id": "showmelocal-us", "name": "ShowMeLocal (EUA)", "url": "https://www.showmelocal.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Mesma rede da seção Brasil.", "en": "Same network as the Brazil section.", "es": "Misma red que la sección Brasil."}},
-    {"id": "2findlocal", "name": "2FindLocal", "url": "https://www.2findlocal.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem grátis.", "en": "Free listing.", "es": "Alta gratis."}},
-    {"id": "freelistingusa", "name": "FreeListingUSA", "url": "https://www.freelistingusa.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem grátis.", "en": "Free listing.", "es": "Alta gratis."}},
-    {"id": "find-us-here", "name": "Find-Us-Here", "url": "https://www.find-us-here.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem grátis.", "en": "Free listing.", "es": "Alta gratis."}},
-    {"id": "where2go", "name": "Where2Go", "url": "https://www.where2go.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem grátis.", "en": "Free listing.", "es": "Alta gratis."}},
-    {"id": "callupcontact", "name": "CallUpContact", "url": "https://www.callupcontact.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem grátis.", "en": "Free listing.", "es": "Alta gratis."}},
-    {"id": "freebusinessdirectory", "name": "FreeBusinessDirectory", "url": "https://www.freebusinessdirectory.com/", "country": "US", "group": "general", "category": "us-general", "pricing": "free", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Listagem grátis.", "en": "Free listing.", "es": "Alta gratis."}},
-
-    {"id": "angi", "name": "Angi", "url": "https://www.angi.com/", "country": "US", "group": "niche", "category": "us-niche", "pricing": "paid", "listing": "manual", "priority": 1,
-     "notes": {"pt": "Serviços para casa. O profissional paga por lead.", "en": "Home services. Pros pay per lead.", "es": "Servicios para el hogar. El profesional paga por lead."}},
-    {"id": "porch", "name": "Porch", "url": "https://porch.com/", "country": "US", "group": "niche", "category": "us-niche", "pricing": "freemium", "listing": "manual", "priority": 2,
-     "notes": {"pt": "Serviços para casa e reformas.", "en": "Home services and renovation.", "es": "Servicios para el hogar y reformas."}},
-    {"id": "parkbench", "name": "Parkbench", "url": "https://www.parkbench.com/", "country": "US", "group": "niche", "category": "us-niche", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Perfis de especialistas locais por bairro.", "en": "Local expert profiles by neighborhood.", "es": "Perfiles de expertos locales por barrio."}},
-    {"id": "locable", "name": "Locable", "url": "https://www.locable.com/", "country": "US", "group": "niche", "category": "us-niche", "pricing": "freemium", "listing": "manual", "priority": 3,
-     "notes": {"pt": "Comunidades locais e câmaras de comércio.", "en": "Local communities and chambers of commerce.", "es": "Comunidades locales y cámaras de comercio."}}
+    {
+      "id": "google-business-profile",
+      "name": "Perfil da Empresa no Google",
+      "url": "https://business.google.com/br/business-profile/",
+      "country": "BR",
+      "group": "general",
+      "category": "platforms",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Fonte principal do Maps e do Local Pack. Alimenta o AI Overview, o AI Mode e o Gemini.",
+        "en": "Main source for Maps and the Local Pack. Feeds AI Overviews, AI Mode and Gemini.",
+        "es": "Fuente principal de Maps y del Local Pack. Alimenta AI Overviews, AI Mode y Gemini."
+      }
+    },
+    {
+      "id": "bing-places",
+      "name": "Bing Places for Business",
+      "url": "https://www.bingplaces.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "platforms",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Alimenta o Bing e o Copilot. O Bing está entre as fontes da busca do ChatGPT. Importa os dados do Google.",
+        "en": "Feeds Bing and Copilot. Bing is among the sources of ChatGPT search. Can import from Google.",
+        "es": "Alimenta Bing y Copilot. Bing está entre las fuentes de la búsqueda de ChatGPT. Importa los datos de Google."
+      }
+    },
+    {
+      "id": "apple-business-connect",
+      "name": "Apple Business Connect",
+      "url": "https://businessconnect.apple.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "platforms",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Apple Maps, Siri e Spotlight. Substituiu o antigo Apple Maps Connect (register.apple.com).",
+        "en": "Apple Maps, Siri and Spotlight. Replaced the old Apple Maps Connect (register.apple.com).",
+        "es": "Apple Maps, Siri y Spotlight. Sustituyó al antiguo Apple Maps Connect (register.apple.com)."
+      }
+    },
+    {
+      "id": "facebook-page",
+      "name": "Página do Facebook",
+      "url": "https://www.facebook.com/pages/create",
+      "country": "BR",
+      "group": "general",
+      "category": "platforms",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Citação de NAP com autoridade alta e muito rastreada.",
+        "en": "High-authority NAP citation, crawled often.",
+        "es": "Cita NAP de alta autoridad y muy rastreada."
+      }
+    },
+    {
+      "id": "linkedin-company",
+      "name": "Página de empresa no LinkedIn",
+      "url": "https://www.linkedin.com/company/setup/new/",
+      "country": "BR",
+      "group": "general",
+      "category": "platforms",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Confirma a entidade, o setor e as pessoas ligadas à empresa. Útil no sameAs do JSON-LD.",
+        "en": "Confirms the entity, industry and people tied to the business. Useful in JSON-LD sameAs.",
+        "es": "Confirma la entidad, el sector y las personas vinculadas. Útil en el sameAs del JSON-LD."
+      }
+    },
+    {
+      "id": "foursquare",
+      "name": "Foursquare",
+      "url": "https://foursquare.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "platforms",
+      "pricing": "free",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "A base de locais (que absorveu a Factual) abastece vários apps e mapas.",
+        "en": "Its places database (which absorbed Factual) feeds many apps and maps.",
+        "es": "Su base de lugares (que absorbió Factual) alimenta muchas apps y mapas."
+      }
+    },
+    {
+      "id": "yelp",
+      "name": "Yelp",
+      "url": "https://biz.yelp.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "platforms",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 3,
+      "notes": {
+        "pt": "Pouco usado no Brasil, mas abastece bases de dados de terceiros. Vale mais para quem atua nos EUA.",
+        "en": "Little used in Brazil, but feeds third-party data. Worth more for businesses in the US.",
+        "es": "Poco usado en Brasil, pero alimenta bases de terceros. Vale más para quien opera en EE. UU."
+      }
+    },
+    {
+      "id": "waze",
+      "name": "Waze",
+      "url": "https://www.waze.com/business",
+      "country": "BR",
+      "group": "general",
+      "category": "platforms",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "O local entra pelo editor do mapa sem custo. Destaque no mapa é anúncio pago (Waze Ads).",
+        "en": "The place is added free through the map editor. Map promotion is a paid ad (Waze Ads).",
+        "es": "El lugar se agrega gratis en el editor del mapa. El destacado es anuncio pago (Waze Ads)."
+      }
+    },
+    {
+      "id": "reclame-aqui",
+      "name": "Reclame Aqui",
+      "url": "https://www.reclameaqui.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "reputation",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Página que aparece em buscas como \"empresa é confiável?\" e \"reclamações\". O selo RA Verificada é pago.",
+        "en": "Shows up for searches like \"is the company trustworthy?\" and \"complaints\". The RA Verificada seal is paid.",
+        "es": "Aparece en búsquedas como \"¿la empresa es confiable?\" y \"reclamos\". El sello RA Verificada es de pago."
+      }
+    },
+    {
+      "id": "buscja-telelistas",
+      "name": "Buscja (antigo TeleListas)",
+      "url": "https://buscja.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "telelistas.net agora redireciona para o Buscja. Diretório brasileiro tradicional e top 4 do Whitespark para o Brasil.",
+        "en": "telelistas.net now redirects to Buscja. A traditional Brazilian directory, top 4 in Whitespark's Brazil list.",
+        "es": "telelistas.net ahora redirige a Buscja. Directorio brasileño tradicional, top 4 de Whitespark para Brasil."
+      }
+    },
+    {
+      "id": "apontador",
+      "name": "Apontador",
+      "url": "https://www.apontador.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Autoridade alta e costuma ranquear em buscas de empresa mais cidade.",
+        "en": "High authority, often ranks for business plus city searches.",
+        "es": "Alta autoridad, suele posicionar en búsquedas de empresa más ciudad."
+      }
+    },
+    {
+      "id": "guiamais",
+      "name": "GuiaMais",
+      "url": "https://www.guiamais.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Herdeiro das listas telefônicas impressas.",
+        "en": "Heir to the printed phone books.",
+        "es": "Heredero de las guías telefónicas impresas."
+      }
+    },
+    {
+      "id": "solutudo",
+      "name": "Solutudo",
+      "url": "https://www.solutudo.com.br/cadastrar",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Página grátis num subdomínio próprio, editável a qualquer hora. Tem planos pagos de destaque.",
+        "en": "Free page on its own subdomain, editable any time. Paid promotion plans exist.",
+        "es": "Página gratis en un subdominio propio, editable cuando quieras. Tiene planes de pago."
+      }
+    },
+    {
+      "id": "lista-amarela",
+      "name": "Lista Amarela",
+      "url": "https://listaamarela.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Guia nacional de telefones e endereços.",
+        "en": "Nationwide guide to phones and addresses.",
+        "es": "Guía nacional de teléfonos y direcciones."
+      }
+    },
+    {
+      "id": "cylex-brasil",
+      "name": "Cylex Brasil",
+      "url": "https://www.cylex.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Está no top 15 do Whitespark para o Brasil.",
+        "en": "In Whitespark's top 15 for Brazil.",
+        "es": "Está en el top 15 de Whitespark para Brasil."
+      }
+    },
+    {
+      "id": "guia-facil",
+      "name": "Guia Fácil",
+      "url": "https://guiafacil.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Guia de fornecedores e serviços de todo o Brasil.",
+        "en": "Guide to suppliers and services across Brazil.",
+        "es": "Guía de proveedores y servicios de todo Brasil."
+      }
+    },
+    {
+      "id": "encontra-brasil",
+      "name": "Encontra Brasil (rede Encontra)",
+      "url": "https://www.encontrabrasil.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Rede de 736 guias locais por cidade. Um cadastro pode aparecer no guia da sua cidade.",
+        "en": "Network of 736 city guides. One listing can show up in your city's guide.",
+        "es": "Red de 736 guías locales por ciudad. Un alta puede aparecer en la guía de tu ciudad."
+      }
+    },
+    {
+      "id": "hotfrog-brasil",
+      "name": "Hotfrog Brasil",
+      "url": "https://www.hotfrog.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Está no top 15 do Whitespark para o Brasil.",
+        "en": "In Whitespark's top 15 for Brazil.",
+        "es": "Está en el top 15 de Whitespark para Brasil."
+      }
+    },
+    {
+      "id": "opendi-brasil",
+      "name": "Opendi Brasil",
+      "url": "https://www.opendi.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Está no top 15 do Whitespark para o Brasil.",
+        "en": "In Whitespark's top 15 for Brazil.",
+        "es": "Está en el top 15 de Whitespark para Brasil."
+      }
+    },
+    {
+      "id": "misterwhat-brasil",
+      "name": "MisterWhat Brasil",
+      "url": "https://www.misterwhat.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Puxa dados da Receita e é comum ter NAP desatualizado. Vale corrigir.",
+        "en": "Pulls data from the tax registry and often has outdated NAP. Worth correcting.",
+        "es": "Toma datos de la Receita Federal y suele tener NAP desactualizado. Conviene corregir."
+      }
+    },
+    {
+      "id": "pagina-amarela",
+      "name": "Página Amarela",
+      "url": "https://paginaamarela.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Cadastro grátis. Pede o endereço, mas deixa escondê-lo, o que serve a quem atende sem endereço público.",
+        "en": "Free listing. Asks for the address but lets you hide it, useful for service-area businesses.",
+        "es": "Alta gratis. Pide la dirección pero permite ocultarla, útil para negocios sin local público."
+      }
+    },
+    {
+      "id": "applocal",
+      "name": "AppLocal",
+      "url": "https://applocal.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "claim",
+      "priority": 3,
+      "notes": {
+        "pt": "Fichas já criadas que o dono pode editar: horário, pagamento, site e redes.",
+        "en": "Pre-built listings the owner can edit: hours, payment, website and social links.",
+        "es": "Fichas ya creadas que el dueño puede editar: horario, pago, sitio y redes."
+      }
+    },
+    {
+      "id": "cuiket",
+      "name": "Cuiket",
+      "url": "https://www.cuiket.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Buscador de empresas e profissionais.",
+        "en": "Search engine for businesses and professionals.",
+        "es": "Buscador de empresas y profesionales."
+      }
+    },
+    {
+      "id": "lista-mais",
+      "name": "Lista Mais",
+      "url": "https://www.listamais.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Conecta usuários a empresas e profissionais locais.",
+        "en": "Connects users with local businesses and professionals.",
+        "es": "Conecta usuarios con empresas y profesionales locales."
+      }
+    },
+    {
+      "id": "listatudo",
+      "name": "ListaTudo",
+      "url": "https://listatudo.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Telefones e empresas de todo o Brasil. Responde sem o www.",
+        "en": "Phones and businesses across Brazil. Answers without www.",
+        "es": "Teléfonos y empresas de todo Brasil. Responde sin www."
+      }
+    },
+    {
+      "id": "guis",
+      "name": "Guis",
+      "url": "https://www.guis.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Anúncio grátis de empresas e serviços.",
+        "en": "Free business and service listings.",
+        "es": "Anuncio gratis de empresas y servicios."
+      }
+    },
+    {
+      "id": "empresas-do-brasil",
+      "name": "Empresas do Brasil",
+      "url": "https://empresasdobrasil.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Cadastro nacional de empresas.",
+        "en": "National business register.",
+        "es": "Registro nacional de empresas."
+      }
+    },
+    {
+      "id": "planeta-brasileiro",
+      "name": "PlanetaBrasileiro",
+      "url": "https://www.planetabrasileiro.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Publicação grátis de negócios.",
+        "en": "Free business listings.",
+        "es": "Publicación gratis de negocios."
+      }
+    },
+    {
+      "id": "brasil-locais",
+      "name": "Brasil Locais",
+      "url": "https://brasillocais.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem de empresas com comentários.",
+        "en": "Business listings with reviews.",
+        "es": "Listado de empresas con comentarios."
+      }
+    },
+    {
+      "id": "guia-telefone",
+      "name": "Guia Telefone",
+      "url": "https://www.guiatelefone.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Telefones e endereços por cidade.",
+        "en": "Phones and addresses by city.",
+        "es": "Teléfonos y direcciones por ciudad."
+      }
+    },
+    {
+      "id": "eguias",
+      "name": "eGuias.net",
+      "url": "https://eguias.net/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Lista telefônica online.",
+        "en": "Online phone book.",
+        "es": "Guía telefónica en línea."
+      }
+    },
+    {
+      "id": "guiaja",
+      "name": "GuiaJá",
+      "url": "https://guiaja.net/pt/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Lista telefônica com foco em São Paulo.",
+        "en": "Phone book focused on São Paulo.",
+        "es": "Guía telefónica centrada en São Paulo."
+      }
+    },
+    {
+      "id": "showmelocal-brasil",
+      "name": "ShowMeLocal (Brasil)",
+      "url": "https://global.showmelocal.com/country-br",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Diretório internacional com seção para o Brasil.",
+        "en": "International directory with a Brazil section.",
+        "es": "Directorio internacional con sección para Brasil."
+      }
+    },
+    {
+      "id": "local-cidade",
+      "name": "Local Cidade",
+      "url": "https://localcidade.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mais classificado do que diretório. Citação fraca.",
+        "en": "More classifieds than directory. Weak citation.",
+        "es": "Más clasificados que directorio. Cita débil."
+      }
+    },
+    {
+      "id": "associacao-comercial-cdl",
+      "name": "Associação comercial ou CDL da cidade",
+      "url": "https://site.cndl.org.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Citação local forte e confiável. Em geral exige associação. O link é da CNDL, que reúne as CDLs.",
+        "en": "Strong, trusted local citation. Usually requires membership. The link is CNDL, which groups the CDLs.",
+        "es": "Cita local fuerte y confiable. Suele exigir afiliación. El enlace es la CNDL, que agrupa las CDL."
+      }
+    },
+    {
+      "id": "cnpj-biz",
+      "name": "CNPJ.biz",
+      "url": "https://cnpj.biz/",
+      "country": "BR",
+      "group": "general",
+      "category": "cnpj-data",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 2,
+      "notes": {
+        "pt": "Não aceita cadastro. Mostra o endereço e o telefone do CNPJ, então o cadastro na Receita precisa bater com o NAP.",
+        "en": "No sign-up. Shows the CNPJ address and phone, so the tax record must match your NAP.",
+        "es": "Sin alta. Muestra la dirección y el teléfono del CNPJ, así que el registro fiscal debe coincidir con el NAP."
+      }
+    },
+    {
+      "id": "casa-dos-dados",
+      "name": "Casa dos Dados",
+      "url": "https://casadosdados.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "cnpj-data",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 2,
+      "notes": {
+        "pt": "Dados públicos do CNPJ. Corrija na Receita, não no site.",
+        "en": "Public CNPJ data. Fix it at the tax registry, not on the site.",
+        "es": "Datos públicos del CNPJ. Se corrige en la Receita, no en el sitio."
+      }
+    },
+    {
+      "id": "econodata",
+      "name": "Econodata",
+      "url": "https://www.econodata.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "cnpj-data",
+      "pricing": "freemium",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Base B2B montada a partir do CNPJ. É paga para quem consulta, não para a empresa listada.",
+        "en": "B2B database built from CNPJ data. Paid for whoever searches, not for the listed business.",
+        "es": "Base B2B armada con datos del CNPJ. De pago para quien consulta, no para la empresa listada."
+      }
+    },
+    {
+      "id": "jusbrasil",
+      "name": "Jusbrasil (Encontre um Advogado)",
+      "url": "https://www.jusbrasil.com.br/advogados/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Cadastro grátis com avaliações. Domínio muito forte no nicho jurídico brasileiro.",
+        "en": "Free profile with reviews. Very strong domain in Brazilian legal search.",
+        "es": "Alta gratis con reseñas. Dominio muy fuerte en el nicho jurídico brasileño."
+      }
+    },
+    {
+      "id": "cna-oab",
+      "name": "CNA, Cadastro Nacional dos Advogados (OAB)",
+      "url": "https://cna.oab.org.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Confirma o registro na OAB. Mantenha o endereço atualizado na seccional.",
+        "en": "Confirms bar registration. Keep the address current with the state section.",
+        "es": "Confirma el registro en la OAB. Mantén la dirección al día en la seccional."
+      }
+    },
+    {
+      "id": "escavador",
+      "name": "Escavador",
+      "url": "https://www.escavador.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "freemium",
+      "listing": "automatic",
+      "priority": 2,
+      "notes": {
+        "pt": "Cria o perfil a partir de diários oficiais e processos. Reivindique e corrija.",
+        "en": "Builds profiles from official gazettes and lawsuits. Claim and correct it.",
+        "es": "Crea el perfil con diarios oficiales y procesos. Reclámalo y corrígelo."
+      }
+    },
+    {
+      "id": "ambito-juridico",
+      "name": "Âmbito Jurídico (diretório)",
+      "url": "https://ambitojuridico.com.br/advogados/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Organizado por estado e cidade. Edição exige comprovar vínculo.",
+        "en": "Organized by state and city. Editing requires proof of affiliation.",
+        "es": "Organizado por estado y ciudad. Editar exige probar el vínculo."
+      }
+    },
+    {
+      "id": "analise-editorial",
+      "name": "Análise Editorial (DNA e Advocacia)",
+      "url": "https://analise.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "paid",
+      "listing": "editorial",
+      "priority": 2,
+      "notes": {
+        "pt": "O DNA é pago e só aceita sociedades registradas na OAB. O ranking Análise Advocacia é por votação.",
+        "en": "DNA is paid and only lists firms registered with the OAB. The Análise Advocacia ranking is by vote.",
+        "es": "El DNA es de pago y solo acepta sociedades registradas en la OAB. El ranking Análise Advocacia es por votación."
+      }
+    },
+    {
+      "id": "previdenciarista",
+      "name": "Previdenciarista (diretório)",
+      "url": "https://previdenciarista.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Só para assinantes, nicho previdenciário. O texto segue o art. 28 do Código de Ética da OAB.",
+        "en": "Subscribers only, social security law. Copy follows article 28 of the OAB ethics code.",
+        "es": "Solo suscriptores, derecho previsional. El texto sigue el art. 28 del Código de Ética de la OAB."
+      }
+    },
+    {
+      "id": "chambers",
+      "name": "Chambers and Partners (Brasil)",
+      "url": "https://chambers.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "free",
+      "listing": "editorial",
+      "priority": 3,
+      "notes": {
+        "pt": "Ranking internacional por pesquisa. Seletivo, sinal de autoridade para escritórios médios e grandes.",
+        "en": "International research-based ranking. Selective, an authority signal for mid and large firms.",
+        "es": "Ranking internacional por investigación. Selectivo, señal de autoridad para despachos medianos y grandes."
+      }
+    },
+    {
+      "id": "legal-500",
+      "name": "The Legal 500 (Brasil)",
+      "url": "https://www.legal500.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "free",
+      "listing": "editorial",
+      "priority": 3,
+      "notes": {
+        "pt": "Ranking internacional com seção Brasil. Submissão grátis e seletiva.",
+        "en": "International ranking with a Brazil section. Free, selective submission.",
+        "es": "Ranking internacional con sección Brasil. Envío gratis y selectivo."
+      }
+    },
+    {
+      "id": "leaders-league",
+      "name": "Leaders League",
+      "url": "https://www.leadersleague.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "free",
+      "listing": "editorial",
+      "priority": 3,
+      "notes": {
+        "pt": "Ranking por área de atuação, com edição brasileira.",
+        "en": "Rankings by practice area, with a Brazilian edition.",
+        "es": "Ranking por área de práctica, con edición brasileña."
+      }
+    },
+    {
+      "id": "latin-lawyer",
+      "name": "Latin Lawyer 250",
+      "url": "https://latinlawyer.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "law",
+      "pricing": "free",
+      "listing": "editorial",
+      "priority": 3,
+      "notes": {
+        "pt": "Guia editorial dos principais escritórios da América Latina.",
+        "en": "Editorial guide to leading Latin American firms.",
+        "es": "Guía editorial de los principales despachos de América Latina."
+      }
+    },
+    {
+      "id": "doctoralia",
+      "name": "Doctoralia",
+      "url": "https://www.doctoralia.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Perfil grátis, agenda e destaque pagos. Tem avaliações e ranqueia em especialidade mais cidade. Inclui o Doctoralia Terapia.",
+        "en": "Free profile, paid booking and promotion. Has reviews and ranks for specialty plus city. Includes Doctoralia Terapia.",
+        "es": "Perfil gratis, agenda y destacado de pago. Tiene reseñas y posiciona en especialidad más ciudad. Incluye Doctoralia Terapia."
+      }
+    },
+    {
+      "id": "cfm-busca-medicos",
+      "name": "CFM, Busca Médicos",
+      "url": "https://portal.cfm.org.br/busca-medicos/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Confirma CRM e RQE. Sinal de E-E-A-T em conteúdo de saúde.",
+        "en": "Confirms CRM and RQE. An E-E-A-T signal for health content.",
+        "es": "Confirma CRM y RQE. Señal de E-E-A-T en contenido de salud."
+      }
+    },
+    {
+      "id": "cfp-cadastro",
+      "name": "CFP, Cadastro Nacional de Psicólogos",
+      "url": "https://cadastro.cfp.org.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Confirma o registro do psicólogo.",
+        "en": "Confirms a psychologist's registration.",
+        "es": "Confirma el registro del psicólogo."
+      }
+    },
+    {
+      "id": "cfo-consulta",
+      "name": "CFO, consulta de dentistas",
+      "url": "https://website.cfo.org.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Confirma o registro do dentista no CRO.",
+        "en": "Confirms a dentist's CRO registration.",
+        "es": "Confirma el registro del dentista en el CRO."
+      }
+    },
+    {
+      "id": "cfn",
+      "name": "CFN, nutricionistas",
+      "url": "https://cfn.org.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 2,
+      "notes": {
+        "pt": "Conselho federal. A consulta de registro fica no CRN de cada região.",
+        "en": "Federal council. Registration lookup is at each regional CRN.",
+        "es": "Consejo federal. La consulta de registro está en cada CRN regional."
+      }
+    },
+    {
+      "id": "coffito",
+      "name": "COFFITO, fisioterapeutas e terapeutas ocupacionais",
+      "url": "https://www.coffito.gov.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 2,
+      "notes": {
+        "pt": "Conselho federal. A consulta de registro fica no CREFITO de cada região.",
+        "en": "Federal council. Registration lookup is at each regional CREFITO.",
+        "es": "Consejo federal. La consulta de registro está en cada CREFITO regional."
+      }
+    },
+    {
+      "id": "cffa",
+      "name": "CFFa, fonoaudiólogos",
+      "url": "https://fonoaudiologia.org.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 2,
+      "notes": {
+        "pt": "Conselho federal. A consulta de registro fica no CRFa de cada região.",
+        "en": "Federal council. Registration lookup is at each regional CRFa.",
+        "es": "Consejo federal. La consulta de registro está en cada CRFa regional."
+      }
+    },
+    {
+      "id": "cnes",
+      "name": "CNES (DataSUS)",
+      "url": "https://cnes.datasus.gov.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 2,
+      "notes": {
+        "pt": "Cadastro de estabelecimentos e profissionais de saúde. Desde 2024 aceita quem atende só por telessaúde ou em domicílio.",
+        "en": "Register of health facilities and professionals. Since 2024 it accepts telehealth-only and home-care work.",
+        "es": "Registro de establecimientos y profesionales de salud. Desde 2024 acepta telesalud y atención a domicilio."
+      }
+    },
+    {
+      "id": "boaconsulta",
+      "name": "BoaConsulta",
+      "url": "https://www.boaconsulta.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Agendamento online e perfil público.",
+        "en": "Online booking and public profile.",
+        "es": "Agenda en línea y perfil público."
+      }
+    },
+    {
+      "id": "vittude",
+      "name": "Vittude",
+      "url": "https://vittude.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Psicólogos, com filtros por especialidade e abordagem.",
+        "en": "Psychologists, with filters by specialty and approach.",
+        "es": "Psicólogos, con filtros por especialidad y enfoque."
+      }
+    },
+    {
+      "id": "zenklub",
+      "name": "Zenklub",
+      "url": "https://zenklub.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Psicólogos e terapeutas, com perfil público.",
+        "en": "Psychologists and therapists, with public profiles.",
+        "es": "Psicólogos y terapeutas, con perfil público."
+      }
+    },
+    {
+      "id": "psicologia-viva",
+      "name": "Psicologia Viva",
+      "url": "https://www.psicologiaviva.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Terapia online, perfil do psicólogo.",
+        "en": "Online therapy, psychologist profile.",
+        "es": "Terapia en línea, perfil del psicólogo."
+      }
+    },
+    {
+      "id": "catalogo-med",
+      "name": "Catálogo.med.br",
+      "url": "https://www.catalogo.med.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "health",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Organizado por cidade e por doença.",
+        "en": "Organized by city and by condition.",
+        "es": "Organizado por ciudad y por enfermedad."
+      }
+    },
+    {
+      "id": "cfc",
+      "name": "CFC e CRCs (consulta cadastral)",
+      "url": "https://cfc.org.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "accounting",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "O registro vale para o contador e para o CNPJ do escritório.",
+        "en": "Registration covers both the accountant and the firm's CNPJ.",
+        "es": "El registro vale para el contador y para el CNPJ del despacho."
+      }
+    },
+    {
+      "id": "conta-azul",
+      "name": "Conta Azul (Encontre um contador)",
+      "url": "https://contaazul.com/encontre-contador/",
+      "country": "BR",
+      "group": "niche",
+      "category": "accounting",
+      "pricing": "partner",
+      "listing": "editorial",
+      "priority": 2,
+      "notes": {
+        "pt": "Só para escritórios do programa de parceria. Tem páginas por região.",
+        "en": "Only for firms in the partner program. Has pages by region.",
+        "es": "Solo para despachos del programa de socios. Tiene páginas por región."
+      }
+    },
+    {
+      "id": "ohub",
+      "name": "oHub",
+      "url": "https://www.ohub.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "accounting",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Marketplace B2B com mais de 50 mil fornecedores, 2.344 deles de contabilidade. Serve para outros serviços B2B.",
+        "en": "B2B marketplace with 50,000+ suppliers, 2,344 in accounting. Also fits other B2B services.",
+        "es": "Marketplace B2B con más de 50 mil proveedores, 2.344 de contabilidad. Sirve para otros servicios B2B."
+      }
+    },
+    {
+      "id": "clutch",
+      "name": "Clutch (Brasil)",
+      "url": "https://clutch.co/br/agencies",
+      "country": "BR",
+      "group": "niche",
+      "category": "agencies-b2b",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Avaliações verificadas e cerca de 1.185 agências de marketing no Brasil. Ranqueia em buscas de melhor agência.",
+        "en": "Verified reviews and about 1,185 marketing agencies in Brazil. Ranks for best agency searches.",
+        "es": "Reseñas verificadas y cerca de 1.185 agencias de marketing en Brasil. Posiciona en búsquedas de mejor agencia."
+      }
+    },
+    {
+      "id": "goodfirms",
+      "name": "GoodFirms",
+      "url": "https://www.goodfirms.co/",
+      "country": "BR",
+      "group": "niche",
+      "category": "agencies-b2b",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Avaliações verificadas e prêmios por categoria.",
+        "en": "Verified reviews and category awards.",
+        "es": "Reseñas verificadas y premios por categoría."
+      }
+    },
+    {
+      "id": "sortlist",
+      "name": "Sortlist",
+      "url": "https://www.sortlist.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "agencies-b2b",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Marketplace de agências com briefing. O domínio .com.br não respondeu, use o .com.",
+        "en": "Agency marketplace with briefs. The .com.br domain did not respond, use .com.",
+        "es": "Marketplace de agencias con briefing. El .com.br no respondió, usa el .com."
+      }
+    },
+    {
+      "id": "designrush",
+      "name": "DesignRush",
+      "url": "https://www.designrush.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "agencies-b2b",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Rankings de agências por serviço e país.",
+        "en": "Agency rankings by service and country.",
+        "es": "Rankings de agencias por servicio y país."
+      }
+    },
+    {
+      "id": "workana",
+      "name": "Workana",
+      "url": "https://www.workana.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "agencies-b2b",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Para autônomos. Citação de NAP fraca, perfil de entidade útil.",
+        "en": "For freelancers. Weak NAP citation, useful entity profile.",
+        "es": "Para autónomos. Cita NAP débil, perfil de entidad útil."
+      }
+    },
+    {
+      "id": "99freelas",
+      "name": "99Freelas",
+      "url": "https://www.99freelas.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "agencies-b2b",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Para autônomos brasileiros. Citação de NAP fraca.",
+        "en": "For Brazilian freelancers. Weak NAP citation.",
+        "es": "Para autónomos brasileños. Cita NAP débil."
+      }
+    },
+    {
+      "id": "cofeci-creci",
+      "name": "COFECI e CRECIs (consulta)",
+      "url": "https://www.cofeci.gov.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "real-estate",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Confirma o registro do corretor e da imobiliária.",
+        "en": "Confirms broker and agency registration.",
+        "es": "Confirma el registro del corredor y de la inmobiliaria."
+      }
+    },
+    {
+      "id": "zap-imoveis",
+      "name": "ZAP Imóveis",
+      "url": "https://www.zapimoveis.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "real-estate",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Página da imobiliária com NAP e CRECI. Planos para anunciantes.",
+        "en": "Agency page with NAP and CRECI. Plans for advertisers.",
+        "es": "Página de la inmobiliaria con NAP y CRECI. Planes para anunciantes."
+      }
+    },
+    {
+      "id": "vivareal",
+      "name": "VivaReal",
+      "url": "https://www.vivareal.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "real-estate",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Mesmo grupo do ZAP. Um plano costuma publicar nos dois.",
+        "en": "Same group as ZAP. One plan usually publishes on both.",
+        "es": "Mismo grupo que ZAP. Un plan suele publicar en los dos."
+      }
+    },
+    {
+      "id": "imovelweb",
+      "name": "Imovelweb",
+      "url": "https://www.imovelweb.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "real-estate",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário com página do anunciante.",
+        "en": "Property portal with an advertiser page.",
+        "es": "Portal inmobiliario con página del anunciante."
+      }
+    },
+    {
+      "id": "chaves-na-mao",
+      "name": "Chaves na Mão",
+      "url": "https://www.chavesnamao.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "real-estate",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário e de veículos.",
+        "en": "Property and vehicle portal.",
+        "es": "Portal inmobiliario y de vehículos."
+      }
+    },
+    {
+      "id": "olx",
+      "name": "OLX",
+      "url": "https://www.olx.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "real-estate",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Página de anunciante profissional para imóveis e veículos. Fraca como citação de NAP.",
+        "en": "Professional seller page for property and vehicles. Weak as a NAP citation.",
+        "es": "Página de anunciante profesional para inmuebles y vehículos. Débil como cita NAP."
+      }
+    },
+    {
+      "id": "tripadvisor",
+      "name": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "food-travel",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Ranqueia em buscas de melhores restaurantes ou passeios em uma cidade.",
+        "en": "Ranks for best restaurants or tours in a city.",
+        "es": "Posiciona en búsquedas de mejores restaurantes o paseos de una ciudad."
+      }
+    },
+    {
+      "id": "ifood",
+      "name": "iFood",
+      "url": "https://parceiros.ifood.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "food-travel",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Mostra endereço, horário e avaliações do restaurante.",
+        "en": "Shows the restaurant's address, hours and ratings.",
+        "es": "Muestra dirección, horario y reseñas del restaurante."
+      }
+    },
+    {
+      "id": "booking",
+      "name": "Booking.com",
+      "url": "https://www.booking.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "food-travel",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Essencial para hotéis e pousadas.",
+        "en": "Essential for hotels and inns.",
+        "es": "Esencial para hoteles y posadas."
+      }
+    },
+    {
+      "id": "restaurant-guru",
+      "name": "Restaurant Guru",
+      "url": "https://restaurantguru.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "food-travel",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Reúne avaliações de outras fontes. Reivindique a ficha.",
+        "en": "Aggregates reviews from other sources. Claim the listing.",
+        "es": "Reúne reseñas de otras fuentes. Reclama la ficha."
+      }
+    },
+    {
+      "id": "getninjas",
+      "name": "GetNinjas",
+      "url": "https://www.getninjas.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "home-services",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "O profissional paga por pedido. Cadastro com validação de documentos.",
+        "en": "Pros pay per lead. Sign-up includes document checks.",
+        "es": "El profesional paga por pedido. Alta con validación de documentos."
+      }
+    },
+    {
+      "id": "triider",
+      "name": "Triider",
+      "url": "https://www.triider.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "home-services",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Reparos e serviços para casa, com curadoria.",
+        "en": "Curated home repairs and services.",
+        "es": "Reparaciones y servicios para el hogar, con curaduría."
+      }
+    },
+    {
+      "id": "parafuzo",
+      "name": "Parafuzo",
+      "url": "https://parafuzo.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "home-services",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Principalmente limpeza, também pequenos reparos.",
+        "en": "Mainly cleaning, also small repairs.",
+        "es": "Sobre todo limpieza, también pequeñas reparaciones."
+      }
+    },
+    {
+      "id": "casamentos",
+      "name": "Casamentos.com.br",
+      "url": "https://www.casamentos.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "other-niches",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos: buffet, bar, fotógrafo, espaço.",
+        "en": "Wedding and event vendors: catering, bar, photographer, venue.",
+        "es": "Proveedores de bodas y eventos: buffet, bar, fotógrafo, salón."
+      }
+    },
+    {
+      "id": "trinks",
+      "name": "Trinks",
+      "url": "https://www.trinks.com/",
+      "country": "BR",
+      "group": "niche",
+      "category": "other-niches",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Agenda para salões e estética, com perfil público e avaliações.",
+        "en": "Booking for salons and aesthetics, with public profile and reviews.",
+        "es": "Agenda para salones y estética, con perfil público y reseñas."
+      }
+    },
+    {
+      "id": "booksy",
+      "name": "Booksy",
+      "url": "https://booksy.com/pt-br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "other-niches",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Agenda para barbearias e beleza, com perfil público.",
+        "en": "Booking for barbers and beauty, with public profile.",
+        "es": "Agenda para barberías y belleza, con perfil público."
+      }
+    },
+    {
+      "id": "melhor-escola",
+      "name": "Melhor Escola",
+      "url": "https://www.melhorescola.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "other-niches",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Escolas e cursos com avaliações.",
+        "en": "Schools and courses with reviews.",
+        "es": "Escuelas y cursos con reseñas."
+      }
+    },
+    {
+      "id": "quero-bolsa",
+      "name": "Quero Bolsa",
+      "url": "https://querobolsa.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "other-niches",
+      "pricing": "partner",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Faculdades e cursos, por parceria comercial.",
+        "en": "Colleges and courses, through a commercial partnership.",
+        "es": "Facultades y cursos, por alianza comercial."
+      }
+    },
+    {
+      "id": "webmotors",
+      "name": "Webmotors",
+      "url": "https://www.webmotors.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "other-niches",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Página da loja de veículos com NAP.",
+        "en": "Car dealer page with NAP.",
+        "es": "Página de la tienda de vehículos con NAP."
+      }
+    },
+    {
+      "id": "icarros",
+      "name": "iCarros",
+      "url": "https://www.icarros.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "other-niches",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Página da loja de veículos.",
+        "en": "Car dealer page.",
+        "es": "Página de la tienda de vehículos."
+      }
+    },
+    {
+      "id": "petlove-servicos",
+      "name": "Petlove Serviços (antigo DogHero)",
+      "url": "https://servicos.petlove.com.br/",
+      "country": "BR",
+      "group": "niche",
+      "category": "other-niches",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "doghero.com.br agora redireciona para cá. Perfil de quem cuida de pets.",
+        "en": "doghero.com.br now redirects here. Profiles for pet sitters.",
+        "es": "doghero.com.br ahora redirige aquí. Perfil de cuidadores de mascotas."
+      }
+    },
+    {
+      "id": "bbb",
+      "name": "Better Business Bureau (BBB)",
+      "url": "https://www.bbb.org/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Perfil grátis, acreditação paga. Forte sinal de confiança nos EUA.",
+        "en": "Free profile, paid accreditation. Strong trust signal in the US.",
+        "es": "Perfil gratis, acreditación de pago. Fuerte señal de confianza en EE. UU."
+      }
+    },
+    {
+      "id": "nextdoor",
+      "name": "Nextdoor",
+      "url": "https://nextdoor.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Página de empresa grátis, recomendações de vizinhos. Anúncio é pago.",
+        "en": "Free business page with neighbor recommendations. Ads are paid.",
+        "es": "Página de empresa gratis con recomendaciones de vecinos. Los anuncios son de pago."
+      }
+    },
+    {
+      "id": "yellowpages-us",
+      "name": "YP (Yellowpages.com)",
+      "url": "https://www.yellowpages.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Listagem grátis, publicidade paga. Distribui dados para outros diretórios.",
+        "en": "Free listing, paid advertising. Syndicates data to other directories.",
+        "es": "Alta gratis, publicidad de pago. Distribuye datos a otros directorios."
+      }
+    },
+    {
+      "id": "manta",
+      "name": "Manta",
+      "url": "https://www.manta.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório de pequenas empresas americanas.",
+        "en": "Directory of US small businesses.",
+        "es": "Directorio de pequeñas empresas de EE. UU."
+      }
+    },
+    {
+      "id": "chamberofcommerce-com",
+      "name": "ChamberofCommerce.com",
+      "url": "https://www.chamberofcommerce.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório comercial privado (não é câmara oficial).",
+        "en": "Private business directory (not an official chamber).",
+        "es": "Directorio comercial privado (no es una cámara oficial)."
+      }
+    },
+    {
+      "id": "merchantcircle",
+      "name": "MerchantCircle",
+      "url": "https://www.merchantcircle.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Rede de comerciantes locais.",
+        "en": "Local merchant network.",
+        "es": "Red de comercios locales."
+      }
+    },
+    {
+      "id": "brownbook",
+      "name": "Brownbook",
+      "url": "https://www.brownbook.net/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório global, edição aberta.",
+        "en": "Global directory, open editing.",
+        "es": "Directorio global, edición abierta."
+      }
+    },
+    {
+      "id": "hotfrog-us",
+      "name": "Hotfrog (EUA)",
+      "url": "https://www.hotfrog.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil.",
+        "en": "Same network as Hotfrog Brazil.",
+        "es": "Misma red que Hotfrog Brasil."
+      }
+    },
+    {
+      "id": "enrollbusiness",
+      "name": "EnrollBusiness",
+      "url": "https://us.enrollbusiness.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Listagem grátis por cidade.",
+        "en": "Free listing by city.",
+        "es": "Alta gratis por ciudad."
+      }
+    },
+    {
+      "id": "citysquares",
+      "name": "CitySquares",
+      "url": "https://citysquares.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Guia local por bairro e cidade.",
+        "en": "Local guide by neighborhood and city.",
+        "es": "Guía local por barrio y ciudad."
+      }
+    },
+    {
+      "id": "cybo",
+      "name": "Cybo",
+      "url": "https://www.cybo.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório global montado automaticamente. Reivindique e corrija.",
+        "en": "Automatically built global directory. Claim and correct.",
+        "es": "Directorio global armado automáticamente. Reclama y corrige."
+      }
+    },
+    {
+      "id": "provenexpert",
+      "name": "ProvenExpert",
+      "url": "https://www.provenexpert.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Perfil de avaliações. Também atende o Brasil.",
+        "en": "Review profile. Also serves Brazil.",
+        "es": "Perfil de reseñas. También atiende Brasil."
+      }
+    },
+    {
+      "id": "hubbiz",
+      "name": "Hubbiz",
+      "url": "https://hubbiz.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "fyple",
+      "name": "Fyple",
+      "url": "https://www.fyple.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "tupalo",
+      "name": "Tupalo",
+      "url": "https://www.tupalo.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Guia social de locais.",
+        "en": "Social guide to places.",
+        "es": "Guía social de lugares."
+      }
+    },
+    {
+      "id": "n49",
+      "name": "n49",
+      "url": "https://www.n49.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mais forte no Canadá, cobre os EUA.",
+        "en": "Stronger in Canada, covers the US.",
+        "es": "Más fuerte en Canadá, cubre EE. UU."
+      }
+    },
+    {
+      "id": "storeboard",
+      "name": "Storeboard",
+      "url": "https://www.storeboard.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Rede de empresas com perfil e publicações.",
+        "en": "Business network with profile and posts.",
+        "es": "Red de empresas con perfil y publicaciones."
+      }
+    },
+    {
+      "id": "showmelocal-us",
+      "name": "ShowMeLocal (EUA)",
+      "url": "https://www.showmelocal.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede da seção Brasil.",
+        "en": "Same network as the Brazil section.",
+        "es": "Misma red que la sección Brasil."
+      }
+    },
+    {
+      "id": "2findlocal",
+      "name": "2FindLocal",
+      "url": "https://www.2findlocal.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "freelistingusa",
+      "name": "FreeListingUSA",
+      "url": "https://www.freelistingusa.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "find-us-here",
+      "name": "Find-Us-Here",
+      "url": "https://www.find-us-here.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "where2go",
+      "name": "Where2Go",
+      "url": "https://www.where2go.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "callupcontact",
+      "name": "CallUpContact",
+      "url": "https://www.callupcontact.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "freebusinessdirectory",
+      "name": "FreeBusinessDirectory",
+      "url": "https://www.freebusinessdirectory.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "angi",
+      "name": "Angi",
+      "url": "https://www.angi.com/",
+      "country": "US",
+      "group": "niche",
+      "category": "us-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Serviços para casa. O profissional paga por lead.",
+        "en": "Home services. Pros pay per lead.",
+        "es": "Servicios para el hogar. El profesional paga por lead."
+      }
+    },
+    {
+      "id": "porch",
+      "name": "Porch",
+      "url": "https://porch.com/",
+      "country": "US",
+      "group": "niche",
+      "category": "us-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Serviços para casa e reformas.",
+        "en": "Home services and renovation.",
+        "es": "Servicios para el hogar y reformas."
+      }
+    },
+    {
+      "id": "parkbench",
+      "name": "Parkbench",
+      "url": "https://www.parkbench.com/",
+      "country": "US",
+      "group": "niche",
+      "category": "us-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Perfis de especialistas locais por bairro.",
+        "en": "Local expert profiles by neighborhood.",
+        "es": "Perfiles de expertos locales por barrio."
+      }
+    },
+    {
+      "id": "locable",
+      "name": "Locable",
+      "url": "https://www.locable.com/",
+      "country": "US",
+      "group": "niche",
+      "category": "us-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Comunidades locais e câmaras de comércio.",
+        "en": "Local communities and chambers of commerce.",
+        "es": "Comunidades locales y cámaras de comercio."
+      }
+    },
+    {
+      "id": "entitymark",
+      "name": "EntityMark",
+      "url": "https://entitymark.com/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório de prestadores de serviço com CNPJ, telefone e site conferidos em fonte oficial e a data da checagem. Cadastro grátis; o plano pago soma no máximo 5 de 100 pontos no ranking.",
+        "en": "Service business directory with tax ID, phone and website checked against an official source, with the check date. Free listing; the paid plan adds at most 5 of 100 ranking points.",
+        "es": "Directorio de proveedores de servicios con CNPJ, teléfono y sitio verificados en fuente oficial y la fecha de la verificación. Alta gratis; el plan de pago suma como máximo 5 de 100 puntos en el ranking."
+      }
+    },
+    {
+      "id": "loqal",
+      "name": "Loqal",
+      "url": "https://loqal.com.br/",
+      "country": "BR",
+      "group": "general",
+      "category": "br-guides",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Profissionais avaliados em 328 tipos de serviço, do encanador ao buffet, com contato pelo WhatsApp. Perfil grátis; o profissional paga R$ 5 por contato liberado, sem mensalidade nem comissão.",
+        "en": "Rated professionals in 328 service types, from plumbers to catering, with WhatsApp contact. Free profile; pros pay R$ 5 per unlocked contact, no monthly fee or commission.",
+        "es": "Profesionales evaluados en 328 tipos de servicio, del plomero al buffet, con contacto por WhatsApp. Perfil gratis; el profesional paga R$ 5 por contacto liberado, sin mensualidad ni comisión."
+      }
+    },
+    {
+      "id": "entitymark-us",
+      "name": "EntityMark (EUA)",
+      "url": "https://entitymark.com/",
+      "country": "US",
+      "group": "general",
+      "category": "us-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Mesmo diretório da seção Brasil, que também cobre EUA e México, com dados conferidos em fonte oficial.",
+        "en": "Same directory as in the Brazil section, which also covers the US and Mexico, with data checked against official sources.",
+        "es": "El mismo directorio de la sección Brasil, que también cubre EE. UU. y México, con datos verificados en fuente oficial."
+      }
+    }
   ],
   "excluded": [
-    {"name": "Habitissimo Brasil (habitissimo.com.br)", "reason": {"pt": "O domínio não resolveu na conferência.", "en": "The domain did not resolve when checked.", "es": "El dominio no resolvió en la verificación."}},
-    {"name": "TheFork Brasil (thefork.com.br)", "reason": {"pt": "Redireciona para o TheFork Portugal.", "en": "Redirects to TheFork Portugal.", "es": "Redirige a TheFork Portugal."}},
-    {"name": "Elo7 (elo7.com.br)", "reason": {"pt": "A home respondeu 404 na conferência.", "en": "The homepage returned 404 when checked.", "es": "La portada respondió 404 en la verificación."}},
-    {"name": "Factual (factual.com)", "reason": {"pt": "Incorporado pela Foursquare, o site não responde.", "en": "Merged into Foursquare, the site does not respond.", "es": "Absorbido por Foursquare, el sitio no responde."}},
-    {"name": "Apple Maps Connect (register.apple.com/placesonmaps), apple.com/br/maps", "reason": {"pt": "Redirecionam para o Apple Business Connect ou são páginas de produto. Use o Apple Business Connect.", "en": "Redirect to Apple Business Connect or are product pages. Use Apple Business Connect.", "es": "Redirigen a Apple Business Connect o son páginas de producto. Usa Apple Business Connect."}},
-    {"name": "pt.foursquare.com/city-guide", "reason": {"pt": "Guia para o consumidor. O cadastro é o do Foursquare.", "en": "Consumer guide. The listing is Foursquare's.", "es": "Guía para el consumidor. El alta es la de Foursquare."}},
-    {"name": "Tuugo, Infoisinfo, Brazilfirmas, Yellow.place, apoienegocioslocais.listaamarela.com.br", "reason": {"pt": "Não responderam na conferência. Podem bloquear robôs; confira no navegador antes de descartar de vez.", "en": "Did not respond when checked. They may block bots; check in a browser before dropping them for good.", "es": "No respondieron en la verificación. Pueden bloquear robots; revísalos en el navegador antes de descartarlos."}},
-    {"name": "Buscabox (buscabox.com)", "reason": {"pt": "Domínio à venda.", "en": "Domain for sale.", "es": "Dominio en venta."}},
-    {"name": "Empresas & Negócios (empresasenegocios.com.br)", "reason": {"pt": "Virou portal de notícias, não é mais diretório.", "en": "Became a news site, no longer a directory.", "es": "Pasó a ser portal de noticias, ya no es directorio."}},
-    {"name": "Conexão Mercado (conexaomercado.com.br)", "reason": {"pt": "Revenda autorizada da TeleListas, não é diretório próprio.", "en": "Authorized TeleListas reseller, not a directory of its own.", "es": "Revendedor autorizado de TeleListas, no es directorio propio."}},
-    {"name": "Serviços PT (servicospt.com)", "reason": {"pt": "Foco em Portugal.", "en": "Focused on Portugal.", "es": "Enfocado en Portugal."}},
-    {"name": "Mercado Livre, Infobel", "reason": {"pt": "Mercado Livre é marketplace, não diretório de NAP. Infobel bloqueou a conferência e tem pouco uso no Brasil.", "en": "Mercado Livre is a marketplace, not a NAP directory. Infobel blocked the check and is little used in Brazil.", "es": "Mercado Livre es marketplace, no directorio NAP. Infobel bloqueó la verificación y se usa poco en Brasil."}},
-    {"name": "Cataloxy, Bizidex, eBusinessPages, GlobalCatalog, Cityfos", "reason": {"pt": "Fora do ar ou com erro (404, 520, 522 ou sem resposta) na conferência.", "en": "Down or erroring (404, 520, 522 or no response) when checked.", "es": "Caídos o con error (404, 520, 522 o sin respuesta) en la verificación."}},
-    {"name": "Medium, Quora, Issuu, Evernote, JustPaste.it, Rentry, Penzu, Pearltrees, Speaker Deck, Behance, 500px, Unsplash, Blurb, 4shared, ZeeMaps", "reason": {"pt": "Plataformas de publicação, arquivos ou imagens. Não são diretórios e não carregam NAP estruturado.", "en": "Publishing, file or image platforms. Not directories and carry no structured NAP.", "es": "Plataformas de publicación, archivos o imágenes. No son directorios ni llevan NAP estructurado."}},
-    {"name": "USAStorefronts, USAFeatured, USAPromoted, USACategories, AnnounceAmerica, usnetads, hot-web-ads, freeads24, bizlistusa e businesslistus (subdomínios por cidade)", "reason": {"pt": "Redes de classificados e páginas por cidade feitas em massa. Pouco valor e risco de parecer esquema de links.", "en": "Classified-ad networks and mass-produced city pages. Little value and a link-scheme look.", "es": "Redes de clasificados y páginas por ciudad hechas en masa. Poco valor y aspecto de esquema de enlaces."}},
-    {"name": "4mark.net, AniBookmark, Postingzz, LinkCentre, Dreevoo, Zumvu, Flokii, StartUs, Trueen, Travelful, Teleadreson, WebForCompany, TopGoogle, TopSEOBrands, SEMFirms, 40Billion, Elbida, EarthMom, BizBangBoom, PeepLocal, CGMimm, Directory2020, BizMaker, BizMakersAmerica, NextBizThing, NextBizMaker, DennisDemo, FixerHub, Dyrectory, CargoDirectory, gocommercially, 1BusinessWorld, BusinessListingPlus, CompanyListingNYC, A-Z Business Finder, BubbleLife, Bunity, WhoDoYou, AskMap, YPlocal, Zipleaf, Webwiki, Tradeford, AddonBiz", "reason": {"pt": "Bookmarks, diretórios de links ou listas pequenas sem audiência própria, ou que não cobrem os EUA de verdade. Não somam como citação local.", "en": "Bookmarking sites, link directories or small lists with no real audience, or no real US coverage. They do not count as local citations.", "es": "Marcadores, directorios de enlaces o listas pequeñas sin audiencia propia, o sin cobertura real de EE. UU. No suman como cita local."}}
+    {
+      "name": "Habitissimo Brasil (habitissimo.com.br)",
+      "reason": {
+        "pt": "O domínio não resolveu na conferência.",
+        "en": "The domain did not resolve when checked.",
+        "es": "El dominio no resolvió en la verificación."
+      }
+    },
+    {
+      "name": "TheFork Brasil (thefork.com.br)",
+      "reason": {
+        "pt": "Redireciona para o TheFork Portugal.",
+        "en": "Redirects to TheFork Portugal.",
+        "es": "Redirige a TheFork Portugal."
+      }
+    },
+    {
+      "name": "Elo7 (elo7.com.br)",
+      "reason": {
+        "pt": "A home respondeu 404 na conferência.",
+        "en": "The homepage returned 404 when checked.",
+        "es": "La portada respondió 404 en la verificación."
+      }
+    },
+    {
+      "name": "Factual (factual.com)",
+      "reason": {
+        "pt": "Incorporado pela Foursquare, o site não responde.",
+        "en": "Merged into Foursquare, the site does not respond.",
+        "es": "Absorbido por Foursquare, el sitio no responde."
+      }
+    },
+    {
+      "name": "Apple Maps Connect (register.apple.com/placesonmaps), apple.com/br/maps",
+      "reason": {
+        "pt": "Redirecionam para o Apple Business Connect ou são páginas de produto. Use o Apple Business Connect.",
+        "en": "Redirect to Apple Business Connect or are product pages. Use Apple Business Connect.",
+        "es": "Redirigen a Apple Business Connect o son páginas de producto. Usa Apple Business Connect."
+      }
+    },
+    {
+      "name": "pt.foursquare.com/city-guide",
+      "reason": {
+        "pt": "Guia para o consumidor. O cadastro é o do Foursquare.",
+        "en": "Consumer guide. The listing is Foursquare's.",
+        "es": "Guía para el consumidor. El alta es la de Foursquare."
+      }
+    },
+    {
+      "name": "Tuugo, Infoisinfo, Brazilfirmas, Yellow.place, apoienegocioslocais.listaamarela.com.br",
+      "reason": {
+        "pt": "Não responderam na conferência. Podem bloquear robôs; confira no navegador antes de descartar de vez.",
+        "en": "Did not respond when checked. They may block bots; check in a browser before dropping them for good.",
+        "es": "No respondieron en la verificación. Pueden bloquear robots; revísalos en el navegador antes de descartarlos."
+      }
+    },
+    {
+      "name": "Buscabox (buscabox.com)",
+      "reason": {
+        "pt": "Domínio à venda.",
+        "en": "Domain for sale.",
+        "es": "Dominio en venta."
+      }
+    },
+    {
+      "name": "Empresas & Negócios (empresasenegocios.com.br)",
+      "reason": {
+        "pt": "Virou portal de notícias, não é mais diretório.",
+        "en": "Became a news site, no longer a directory.",
+        "es": "Pasó a ser portal de noticias, ya no es directorio."
+      }
+    },
+    {
+      "name": "Conexão Mercado (conexaomercado.com.br)",
+      "reason": {
+        "pt": "Revenda autorizada da TeleListas, não é diretório próprio.",
+        "en": "Authorized TeleListas reseller, not a directory of its own.",
+        "es": "Revendedor autorizado de TeleListas, no es directorio propio."
+      }
+    },
+    {
+      "name": "Serviços PT (servicospt.com)",
+      "reason": {
+        "pt": "Foco em Portugal.",
+        "en": "Focused on Portugal.",
+        "es": "Enfocado en Portugal."
+      }
+    },
+    {
+      "name": "Mercado Livre, Infobel",
+      "reason": {
+        "pt": "Mercado Livre é marketplace, não diretório de NAP. Infobel bloqueou a conferência e tem pouco uso no Brasil.",
+        "en": "Mercado Livre is a marketplace, not a NAP directory. Infobel blocked the check and is little used in Brazil.",
+        "es": "Mercado Livre es marketplace, no directorio NAP. Infobel bloqueó la verificación y se usa poco en Brasil."
+      }
+    },
+    {
+      "name": "Cataloxy, Bizidex, eBusinessPages, GlobalCatalog, Cityfos",
+      "reason": {
+        "pt": "Fora do ar ou com erro (404, 520, 522 ou sem resposta) na conferência.",
+        "en": "Down or erroring (404, 520, 522 or no response) when checked.",
+        "es": "Caídos o con error (404, 520, 522 o sin respuesta) en la verificación."
+      }
+    },
+    {
+      "name": "Medium, Quora, Issuu, Evernote, JustPaste.it, Rentry, Penzu, Pearltrees, Speaker Deck, Behance, 500px, Unsplash, Blurb, 4shared, ZeeMaps",
+      "reason": {
+        "pt": "Plataformas de publicação, arquivos ou imagens. Não são diretórios e não carregam NAP estruturado.",
+        "en": "Publishing, file or image platforms. Not directories and carry no structured NAP.",
+        "es": "Plataformas de publicación, archivos o imágenes. No son directorios ni llevan NAP estructurado."
+      }
+    },
+    {
+      "name": "USAStorefronts, USAFeatured, USAPromoted, USACategories, AnnounceAmerica, usnetads, hot-web-ads, freeads24, bizlistusa e businesslistus (subdomínios por cidade)",
+      "reason": {
+        "pt": "Redes de classificados e páginas por cidade feitas em massa. Pouco valor e risco de parecer esquema de links.",
+        "en": "Classified-ad networks and mass-produced city pages. Little value and a link-scheme look.",
+        "es": "Redes de clasificados y páginas por ciudad hechas en masa. Poco valor y aspecto de esquema de enlaces."
+      }
+    },
+    {
+      "name": "4mark.net, AniBookmark, Postingzz, LinkCentre, Dreevoo, Zumvu, Flokii, StartUs, Trueen, Travelful, Teleadreson, WebForCompany, TopGoogle, TopSEOBrands, SEMFirms, 40Billion, Elbida, EarthMom, BizBangBoom, PeepLocal, CGMimm, Directory2020, BizMaker, BizMakersAmerica, NextBizThing, NextBizMaker, DennisDemo, FixerHub, Dyrectory, CargoDirectory, gocommercially, 1BusinessWorld, BusinessListingPlus, CompanyListingNYC, A-Z Business Finder, BubbleLife, Bunity, WhoDoYou, AskMap, YPlocal, Zipleaf, Webwiki, Tradeford, AddonBiz",
+      "reason": {
+        "pt": "Bookmarks, diretórios de links ou listas pequenas sem audiência própria, ou que não cobrem os EUA de verdade. Não somam como citação local.",
+        "en": "Bookmarking sites, link directories or small lists with no real audience, or no real US coverage. They do not count as local citations.",
+        "es": "Marcadores, directorios de enlaces o listas pequeñas sin audiencia propia, o sin cobertura real de EE. UU. No suman como cita local."
+      }
+    }
   ]
 }

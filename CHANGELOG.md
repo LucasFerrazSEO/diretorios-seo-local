@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 fixes, minor for new directories or categories, major for changed ids or
 file formats.
 
+## [1.1.0] - 2026-12-17
+
+### Added
+
+- EntityMark (Brazil and US sections) and Loqal in the Brazilian business
+  guides, for 122 directories (93 in Brazil, 29 in the US).
+
 ## [1.0.0] - 2026-12-17
 
 ### Added

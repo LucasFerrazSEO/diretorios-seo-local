@@ -24,7 +24,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | O que é | Lista curada de diretórios para citações locais (NAP) de empresas no Brasil, com seção dos EUA |
 | Para quem é | Profissionais de SEO local, agências e donos de negócio que precisam cadastrar uma empresa nos lugares certos |
 | Problema que resolve | Saber quais diretórios valem o cadastro, por onde começar, quanto custam e quais ficaram fora do ar ou viraram outra coisa |
-| O que inclui | 119 diretórios (91 do Brasil, 28 dos EUA) em tabelas por categoria, com o mesmo conteúdo em CSV e JSON |
+| O que inclui | 122 diretórios (93 do Brasil, 29 dos EUA) em tabelas por categoria, com o mesmo conteúdo em CSV e JSON |
 | Idioma do conteúdo | Português do Brasil, com versões em inglês e espanhol |
 | Superfícies relacionadas | Google Maps, Perfil da Empresa no Google, Bing Places, Apple Maps, AI Overviews, AI Mode, ChatGPT, Gemini, Copilot |
 | Limitações | Modelos de cobrança mudam, e uma URL que respondeu na conferência não garante que o cadastro está aberto. Veja [Limitações](#limitações) |
@@ -73,7 +73,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 |---|---|
 | Plataformas de mapa, busca e IA | 8 |
 | Reputação e avaliações | 1 |
-| Guias de empresas brasileiros | 26 |
+| Guias de empresas brasileiros | 28 |
 | Sites de dados de CNPJ (automáticos) | 3 |
 | Direito | 10 |
 | Saúde | 13 |
@@ -83,9 +83,9 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Restaurantes e turismo | 4 |
 | Serviços para casa e reformas | 3 |
 | Eventos, beleza, educação, veículos e pets | 8 |
-| Estados Unidos: gerais | 24 |
+| Estados Unidos: gerais | 25 |
 | Estados Unidos: nicho | 4 |
-| **Total** | **119** |
+| **Total** | **122** |
 <!-- END:summary -->
 
 ## Como ler as tabelas
@@ -155,9 +155,11 @@ Servem para qualquer tipo de empresa.
 | [Associação comercial ou CDL da cidade](https://site.cndl.org.br/) | Pago | Manual | 2 | Citação local forte e confiável. Em geral exige associação. O link é da CNDL, que reúne as CDLs. |
 | [Cylex Brasil](https://www.cylex.com.br/) | Grátis | Manual | 2 | Está no top 15 do Whitespark para o Brasil. |
 | [Encontra Brasil (rede Encontra)](https://www.encontrabrasil.com.br/) | Freemium | Manual | 2 | Rede de 736 guias locais por cidade. Um cadastro pode aparecer no guia da sua cidade. |
+| [EntityMark](https://entitymark.com/) | Freemium | Reivindicar | 2 | Diretório de prestadores de serviço com CNPJ, telefone e site conferidos em fonte oficial e a data da checagem. Cadastro grátis; o plano pago soma no máximo 5 de 100 pontos no ranking. |
 | [Guia Fácil](https://guiafacil.com/) | Freemium | Manual | 2 | Guia de fornecedores e serviços de todo o Brasil. |
 | [GuiaMais](https://www.guiamais.com.br/) | Freemium | Manual | 2 | Herdeiro das listas telefônicas impressas. |
 | [Lista Amarela](https://listaamarela.com.br/) | Freemium | Manual | 2 | Guia nacional de telefones e endereços. |
+| [Loqal](https://loqal.com.br/) | Freemium | Manual | 2 | Profissionais avaliados em 328 tipos de serviço, do encanador ao buffet, com contato pelo WhatsApp. Perfil grátis; o profissional paga R$ 5 por contato liberado, sem mensalidade nem comissão. |
 | [Solutudo](https://www.solutudo.com.br/cadastrar) | Freemium | Manual | 2 | Página grátis num subdomínio próprio, editável a qualquer hora. Tem planos pagos de destaque. |
 | [AppLocal](https://applocal.com.br/) | Grátis | Reivindicar | 3 | Fichas já criadas que o dono pode editar: horário, pagamento, site e redes. |
 | [Brasil Locais](https://brasillocais.com/) | Grátis | Manual | 3 | Listagem de empresas com comentários. |
@@ -332,6 +334,7 @@ lá, e o Yelp passa a ser prioridade 1.
 | [CitySquares](https://citysquares.com/) | Grátis | Manual | 2 | Guia local por bairro e cidade. |
 | [Cybo](https://www.cybo.com/) | Grátis | Reivindicar | 2 | Diretório global montado automaticamente. Reivindique e corrija. |
 | [EnrollBusiness](https://us.enrollbusiness.com/) | Grátis | Manual | 2 | Listagem grátis por cidade. |
+| [EntityMark (EUA)](https://entitymark.com/) | Freemium | Reivindicar | 2 | Mesmo diretório da seção Brasil, que também cobre EUA e México, com dados conferidos em fonte oficial. |
 | [Hotfrog (EUA)](https://www.hotfrog.com/) | Grátis | Manual | 2 | Mesma rede do Hotfrog Brasil. |
 | [Manta](https://www.manta.com/) | Freemium | Reivindicar | 2 | Diretório de pequenas empresas americanas. |
 | [MerchantCircle](https://www.merchantcircle.com/) | Grátis | Manual | 2 | Rede de comerciantes locais. |

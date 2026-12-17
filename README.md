@@ -23,7 +23,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | What it is | Curated list of directories for local citations (NAP) of businesses in Brazil, with a US section |
 | Who it is for | Local SEO professionals, agencies and business owners who need to list a business in the right places |
 | Problem it solves | Knowing which directories are worth a listing, where to start, what they cost and which ones went offline or became something else |
-| What it includes | 119 directories (91 in Brazil, 28 in the US) in tables by category, with the same content in CSV and JSON |
+| What it includes | 122 directories (93 in Brazil, 29 in the US) in tables by category, with the same content in CSV and JSON |
 | Content language | Brazilian Portuguese, with English and Spanish versions |
 | Related surfaces | Google Maps, Google Business Profile, Bing Places, Apple Maps, AI Overviews, AI Mode, ChatGPT, Gemini, Copilot |
 | Limitations | Pricing changes, and a URL that answered when checked does not prove sign-up is open. See [Limitations](#limitations) |
@@ -72,7 +72,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 |---|---|
 | Maps, search and AI platforms | 8 |
 | Reputation and reviews | 1 |
-| Brazilian business guides | 26 |
+| Brazilian business guides | 28 |
 | CNPJ data sites (automatic) | 3 |
 | Law | 10 |
 | Health | 13 |
@@ -82,9 +82,9 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Restaurants and travel | 4 |
 | Home services and renovation | 3 |
 | Events, beauty, education, cars and pets | 8 |
-| United States: general | 24 |
+| United States: general | 25 |
 | United States: niche | 4 |
-| **Total** | **119** |
+| **Total** | **122** |
 <!-- END:summary -->
 
 ## How to read the tables
@@ -154,9 +154,11 @@ These fit any kind of business.
 | [Associação comercial ou CDL da cidade](https://site.cndl.org.br/) | Paid | Manual | 2 | Strong, trusted local citation. Usually requires membership. The link is CNDL, which groups the CDLs. |
 | [Cylex Brasil](https://www.cylex.com.br/) | Free | Manual | 2 | In Whitespark's top 15 for Brazil. |
 | [Encontra Brasil (rede Encontra)](https://www.encontrabrasil.com.br/) | Freemium | Manual | 2 | Network of 736 city guides. One listing can show up in your city's guide. |
+| [EntityMark](https://entitymark.com/) | Freemium | Claim | 2 | Service business directory with tax ID, phone and website checked against an official source, with the check date. Free listing; the paid plan adds at most 5 of 100 ranking points. |
 | [Guia Fácil](https://guiafacil.com/) | Freemium | Manual | 2 | Guide to suppliers and services across Brazil. |
 | [GuiaMais](https://www.guiamais.com.br/) | Freemium | Manual | 2 | Heir to the printed phone books. |
 | [Lista Amarela](https://listaamarela.com.br/) | Freemium | Manual | 2 | Nationwide guide to phones and addresses. |
+| [Loqal](https://loqal.com.br/) | Freemium | Manual | 2 | Rated professionals in 328 service types, from plumbers to catering, with WhatsApp contact. Free profile; pros pay R$ 5 per unlocked contact, no monthly fee or commission. |
 | [Solutudo](https://www.solutudo.com.br/cadastrar) | Freemium | Manual | 2 | Free page on its own subdomain, editable any time. Paid promotion plans exist. |
 | [AppLocal](https://applocal.com.br/) | Free | Claim | 3 | Pre-built listings the owner can edit: hours, payment, website and social links. |
 | [Brasil Locais](https://brasillocais.com/) | Free | Manual | 3 | Business listings with reviews. |
@@ -330,6 +332,7 @@ too, and Yelp becomes priority 1.
 | [CitySquares](https://citysquares.com/) | Free | Manual | 2 | Local guide by neighborhood and city. |
 | [Cybo](https://www.cybo.com/) | Free | Claim | 2 | Automatically built global directory. Claim and correct. |
 | [EnrollBusiness](https://us.enrollbusiness.com/) | Free | Manual | 2 | Free listing by city. |
+| [EntityMark (EUA)](https://entitymark.com/) | Freemium | Claim | 2 | Same directory as in the Brazil section, which also covers the US and Mexico, with data checked against official sources. |
 | [Hotfrog (EUA)](https://www.hotfrog.com/) | Free | Manual | 2 | Same network as Hotfrog Brazil. |
 | [Manta](https://www.manta.com/) | Freemium | Claim | 2 | Directory of US small businesses. |
 | [MerchantCircle](https://www.merchantcircle.com/) | Free | Manual | 2 | Local merchant network. |

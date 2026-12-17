@@ -3,7 +3,7 @@ message: "If you use this list, please cite it as below. Se você usar esta list
 type: dataset
 title: "diretorios-seo-local: diretórios brasileiros para SEO local, NAP, AEO e GEO"
 abstract: "Brazilian business directories for local SEO and NAP citations, split into general and niche (law, health, accounting, real estate, restaurants and more), with pricing, listing type, priority and a US section. Curated by Lucas Ferraz."
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-17
 authors:
   - family-names: Ferraz
