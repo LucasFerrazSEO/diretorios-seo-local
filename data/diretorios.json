@@ -131,6 +131,66 @@
       "pt": "Reino Unido: nicho",
       "es": "Reino Unido: nicho"
     },
+    "de-general": {
+      "en": "Germany: general",
+      "pt": "Alemanha: gerais",
+      "es": "Alemania: generales"
+    },
+    "de-niche": {
+      "en": "Germany: niche",
+      "pt": "Alemanha: nicho",
+      "es": "Alemania: nicho"
+    },
+    "fr-general": {
+      "en": "France: general",
+      "pt": "França: gerais",
+      "es": "Francia: generales"
+    },
+    "fr-niche": {
+      "en": "France: niche",
+      "pt": "França: nicho",
+      "es": "Francia: nicho"
+    },
+    "it-general": {
+      "en": "Italy: general",
+      "pt": "Itália: gerais",
+      "es": "Italia: generales"
+    },
+    "it-niche": {
+      "en": "Italy: niche",
+      "pt": "Itália: nicho",
+      "es": "Italia: nicho"
+    },
+    "ca-general": {
+      "en": "Canada: general",
+      "pt": "Canadá: gerais",
+      "es": "Canadá: generales"
+    },
+    "ca-niche": {
+      "en": "Canada: niche",
+      "pt": "Canadá: nicho",
+      "es": "Canadá: nicho"
+    },
+    "jp-general": {
+      "en": "Japan: general",
+      "pt": "Japão: gerais",
+      "es": "Japón: generales"
+    },
+    "jp-niche": {
+      "en": "Japan: niche",
+      "pt": "Japão: nicho",
+      "es": "Japón: nicho"
+    },
+    "py-general": {
+      "en": "Paraguay: general",
+      "pt": "Paraguai: gerais",
+      "es": "Paraguay: generales"
+    },
+    "py-niche": {
+      "en": "Paraguay: niche",
+      "pt": "Paraguai: nicho",
+      "es": "Paraguay: nicho"
+    },
     "blogs": {
       "en": "Blog directories",
       "pt": "Diretórios para blogs",
@@ -3657,6 +3717,1702 @@
         "en": "Old blog directory, still online.",
         "es": "Directorio de blogs antiguo, todavía en línea."
       }
+    },
+    {
+      "id": "gelbe-seiten",
+      "name": "Gelbe Seiten",
+      "url": "https://www.gelbeseiten.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Páginas Amarelas da Alemanha. O antigo GoYellow redireciona para cá.",
+        "en": "Germany's Yellow Pages. The old GoYellow redirects here.",
+        "es": "Páginas Amarillas de Alemania. El antiguo GoYellow redirige aquí."
+      }
+    },
+    {
+      "id": "das-oertliche",
+      "name": "Das Örtliche",
+      "url": "https://www.dasoertliche.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Lista telefônica local alemã, muito usada.",
+        "en": "Widely used German local phone directory.",
+        "es": "Guía telefónica local alemana, muy usada."
+      }
+    },
+    {
+      "id": "11880",
+      "name": "11880.com",
+      "url": "https://www.11880.com/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Antigo klicktel. Guia com avaliações.",
+        "en": "Formerly klicktel. Guide with reviews.",
+        "es": "Antes klicktel. Guía con reseñas."
+      }
+    },
+    {
+      "id": "das-telefonbuch",
+      "name": "Das Telefonbuch",
+      "url": "https://www.dastelefonbuch.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Lista telefônica nacional alemã.",
+        "en": "German national phone directory.",
+        "es": "Guía telefónica nacional alemana."
+      }
+    },
+    {
+      "id": "yelp-de",
+      "name": "Yelp Deutschland",
+      "url": "https://www.yelp.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Yelp local. Perfil grátis, anúncio pago.",
+        "en": "Local Yelp site. Free profile, paid ads.",
+        "es": "Yelp local. Perfil gratis, anuncios de pago."
+      }
+    },
+    {
+      "id": "provenexpert-de",
+      "name": "ProvenExpert (Alemanha)",
+      "url": "https://www.provenexpert.com/de-de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Perfil de avaliações, muito usado na Alemanha.",
+        "en": "Review profile, widely used in Germany.",
+        "es": "Perfil de reseñas, muy usado en Alemania."
+      }
+    },
+    {
+      "id": "europages-de",
+      "name": "Europages (Alemanha)",
+      "url": "https://www.europages.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório B2B europeu de fornecedores e fabricantes.",
+        "en": "European B2B directory of suppliers and manufacturers.",
+        "es": "Directorio B2B europeo de proveedores y fabricantes."
+      }
+    },
+    {
+      "id": "kennstdueinen",
+      "name": "KennstDuEinen",
+      "url": "https://www.kennstdueinen.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Diretório com avaliações de clientes.",
+        "en": "Directory with customer reviews.",
+        "es": "Directorio con reseñas de clientes."
+      }
+    },
+    {
+      "id": "stadtbranchenbuch",
+      "name": "Stadtbranchenbuch",
+      "url": "https://www.stadtbranchenbuch.com/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Guia de empresas por cidade.",
+        "en": "Business guide by city.",
+        "es": "Guía de empresas por ciudad."
+      }
+    },
+    {
+      "id": "golocal",
+      "name": "golocal",
+      "url": "https://www.golocal.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Recomendações locais com avaliações.",
+        "en": "Local recommendations with reviews.",
+        "es": "Recomendaciones locales con reseñas."
+      }
+    },
+    {
+      "id": "yellowmap",
+      "name": "YellowMap",
+      "url": "https://www.yellowmap.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Guia de empresas com mapa.",
+        "en": "Business guide with map.",
+        "es": "Guía de empresas con mapa."
+      }
+    },
+    {
+      "id": "werkenntdenbesten",
+      "name": "wer kennt den BESTEN",
+      "url": "https://www.werkenntdenbesten.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Junta avaliações de outros portais.",
+        "en": "Aggregates reviews from other portals.",
+        "es": "Reúne reseñas de otros portales."
+      }
+    },
+    {
+      "id": "cylex-de",
+      "name": "Cylex Deutschland",
+      "url": "https://web2.cylex.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "hotfrog-de",
+      "name": "Hotfrog Deutschland",
+      "url": "https://www.hotfrog.de/",
+      "country": "DE",
+      "group": "general",
+      "category": "de-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "jameda",
+      "name": "jameda",
+      "url": "https://www.jameda.de/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal de avaliação de médicos da Alemanha.",
+        "en": "Germany's main doctor review portal.",
+        "es": "Principal portal de reseñas de médicos de Alemania."
+      }
+    },
+    {
+      "id": "doctolib-de",
+      "name": "Doctolib Deutschland",
+      "url": "https://www.doctolib.de/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Agenda online de médicos, com perfil público.",
+        "en": "Online booking for doctors, with public profile.",
+        "es": "Agenda en línea de médicos, con perfil público."
+      }
+    },
+    {
+      "id": "brav-register",
+      "name": "Bundesweites Amtliches Anwaltsverzeichnis (BRAK)",
+      "url": "https://bravsearch.bea-brak.de/bravsearch/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro oficial de advogados da Alemanha.",
+        "en": "Official register of lawyers in Germany.",
+        "es": "Registro oficial de abogados de Alemania."
+      }
+    },
+    {
+      "id": "anwalt-de",
+      "name": "anwalt.de",
+      "url": "https://www.anwalt.de/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Diretório de advogados com avaliações.",
+        "en": "Lawyer directory with reviews.",
+        "es": "Directorio de abogados con reseñas."
+      }
+    },
+    {
+      "id": "immobilienscout24",
+      "name": "ImmoScout24",
+      "url": "https://www.immobilienscout24.de/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário da Alemanha.",
+        "en": "Germany's main property portal.",
+        "es": "Principal portal inmobiliario de Alemania."
+      }
+    },
+    {
+      "id": "immowelt",
+      "name": "immowelt",
+      "url": "https://www.immowelt.de/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário alemão.",
+        "en": "German property portal.",
+        "es": "Portal inmobiliario alemán."
+      }
+    },
+    {
+      "id": "myhammer",
+      "name": "MyHammer",
+      "url": "https://www.my-hammer.de/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Artesãos e reformas, pago por pedido.",
+        "en": "Trades and renovation, pay per request.",
+        "es": "Oficios y reformas, pago por pedido."
+      }
+    },
+    {
+      "id": "treatwell-de",
+      "name": "Treatwell Deutschland",
+      "url": "https://www.treatwell.de/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Agenda de salões e beleza.",
+        "en": "Salon and beauty booking.",
+        "es": "Agenda de salones y belleza."
+      }
+    },
+    {
+      "id": "tripadvisor-de",
+      "name": "Tripadvisor Deutschland",
+      "url": "https://www.tripadvisor.de/",
+      "country": "DE",
+      "group": "niche",
+      "category": "de-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "pagesjaunes",
+      "name": "PagesJaunes",
+      "url": "https://www.pagesjaunes.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Páginas Amarelas da França, o guia mais usado do país.",
+        "en": "France's Yellow Pages, the country's most used guide.",
+        "es": "Páginas Amarillas de Francia, la guía más usada del país."
+      }
+    },
+    {
+      "id": "annuaire-entreprises",
+      "name": "Annuaire des Entreprises (data.gouv.fr)",
+      "url": "https://annuaire-entreprises.data.gouv.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Dados oficiais de empresas (SIREN, SIRET, endereço). O NAP precisa bater com eles.",
+        "en": "Official company data (SIREN, SIRET, address). Your NAP should match it.",
+        "es": "Datos oficiales de empresas (SIREN, SIRET, dirección). El NAP debe coincidir."
+      }
+    },
+    {
+      "id": "118000",
+      "name": "118000.fr",
+      "url": "https://www.118000.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Lista telefônica de empresas e profissionais.",
+        "en": "Business and professional phone directory.",
+        "es": "Guía telefónica de empresas y profesionales."
+      }
+    },
+    {
+      "id": "yelp-fr",
+      "name": "Yelp France",
+      "url": "https://www.yelp.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Yelp local. Perfil grátis, anúncio pago.",
+        "en": "Local Yelp site. Free profile, paid ads.",
+        "es": "Yelp local. Perfil gratis, anuncios de pago."
+      }
+    },
+    {
+      "id": "kompass-fr",
+      "name": "Kompass France",
+      "url": "https://fr.kompass.com/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório B2B internacional com seção francesa.",
+        "en": "International B2B directory with a French section.",
+        "es": "Directorio B2B internacional con sección francesa."
+      }
+    },
+    {
+      "id": "europages-fr",
+      "name": "Europages (França)",
+      "url": "https://www.europages.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório B2B europeu de fornecedores e fabricantes.",
+        "en": "European B2B directory of suppliers and manufacturers.",
+        "es": "Directorio B2B europeo de proveedores y fabricantes."
+      }
+    },
+    {
+      "id": "manageo",
+      "name": "Manageo",
+      "url": "https://www.manageo.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "freemium",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Dados de empresas (SIRET, balanços). Ficha automática.",
+        "en": "Company data (SIRET, accounts). Automatic listing.",
+        "es": "Datos de empresas (SIRET, balances). Ficha automática."
+      }
+    },
+    {
+      "id": "misterwhat-fr",
+      "name": "MisterWhat France",
+      "url": "https://www.misterwhat.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Ficha automática. Confira os dados.",
+        "en": "Automatic listing. Check the data.",
+        "es": "Ficha automática. Revisa los datos."
+      }
+    },
+    {
+      "id": "opendi-fr",
+      "name": "Opendi France",
+      "url": "https://www.opendi.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Está no top do Whitespark para o país.",
+        "en": "In Whitespark's top list for the country.",
+        "es": "Está en el top de Whitespark para el país."
+      }
+    },
+    {
+      "id": "cylex-fr",
+      "name": "Cylex France",
+      "url": "https://www.cylex-locale.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "hotfrog-fr",
+      "name": "Hotfrog France",
+      "url": "https://www.hotfrog.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "lannuaire-fr",
+      "name": "L'Annuaire",
+      "url": "https://www.lannuaire.fr/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Está no top do Whitespark para o país.",
+        "en": "In Whitespark's top list for the country.",
+        "es": "Está en el top de Whitespark para el país."
+      }
+    },
+    {
+      "id": "jaccede",
+      "name": "Jaccede",
+      "url": "https://www.jaccede.com/",
+      "country": "FR",
+      "group": "general",
+      "category": "fr-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Guia colaborativo de acessibilidade dos locais.",
+        "en": "Collaborative guide to place accessibility.",
+        "es": "Guía colaborativa de accesibilidad de los lugares."
+      }
+    },
+    {
+      "id": "doctolib-fr",
+      "name": "Doctolib",
+      "url": "https://www.doctolib.fr/",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal agenda online de saúde da França.",
+        "en": "France's main online health booking platform.",
+        "es": "Principal agenda de salud en línea de Francia."
+      }
+    },
+    {
+      "id": "cnb-annuaire",
+      "name": "Annuaire des avocats de France (CNB)",
+      "url": "https://cnb.avocat.fr/annuaire-des-avocats-de-france",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro nacional de advogados da França.",
+        "en": "National register of lawyers in France.",
+        "es": "Registro nacional de abogados de Francia."
+      }
+    },
+    {
+      "id": "seloger",
+      "name": "SeLoger",
+      "url": "https://www.seloger.com/",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário da França.",
+        "en": "France's main property portal.",
+        "es": "Principal portal inmobiliario de Francia."
+      }
+    },
+    {
+      "id": "thefork-fr",
+      "name": "TheFork France",
+      "url": "https://www.thefork.fr/",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Reservas de restaurante. O TheFork nasceu na França (LaFourchette).",
+        "en": "Restaurant bookings. TheFork started in France (LaFourchette).",
+        "es": "Reservas de restaurantes. TheFork nació en Francia (LaFourchette)."
+      }
+    },
+    {
+      "id": "tripadvisor-fr",
+      "name": "Tripadvisor France",
+      "url": "https://www.tripadvisor.fr/",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "leboncoin",
+      "name": "leboncoin",
+      "url": "https://www.leboncoin.fr/",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Classificados com página de anunciante profissional.",
+        "en": "Classifieds with a professional seller page.",
+        "es": "Clasificados con página de anunciante profesional."
+      }
+    },
+    {
+      "id": "mariages-net",
+      "name": "Mariages.net",
+      "url": "https://www.mariages.net/",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "travaux-com",
+      "name": "Travaux.com",
+      "url": "https://www.travaux.com/",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Artesãos e reformas, pago por pedido.",
+        "en": "Trades and renovation, pay per request.",
+        "es": "Oficios y reformas, pago por pedido."
+      }
+    },
+    {
+      "id": "starofservice",
+      "name": "StarOfService",
+      "url": "https://www.starofservice.com/",
+      "country": "FR",
+      "group": "niche",
+      "category": "fr-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Serviços para casa e profissionais. Pago por pedido.",
+        "en": "Home and professional services. Pay per request.",
+        "es": "Servicios para el hogar y profesionales. Pago por pedido."
+      }
+    },
+    {
+      "id": "paginegialle",
+      "name": "PagineGialle",
+      "url": "https://www.paginegialle.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Páginas Amarelas da Itália.",
+        "en": "Italy's Yellow Pages.",
+        "es": "Páginas Amarillas de Italia."
+      }
+    },
+    {
+      "id": "registro-imprese",
+      "name": "Registro Imprese",
+      "url": "https://www.registroimprese.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro oficial das câmaras de comércio. O NAP precisa bater com ele.",
+        "en": "Official chamber of commerce register. Your NAP should match it.",
+        "es": "Registro oficial de las cámaras de comercio. El NAP debe coincidir."
+      }
+    },
+    {
+      "id": "virgilio",
+      "name": "Virgilio",
+      "url": "https://www.virgilio.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal da Italiaonline, mesmo grupo do PagineGialle.",
+        "en": "Italiaonline portal, same group as PagineGialle.",
+        "es": "Portal de Italiaonline, mismo grupo que PagineGialle."
+      }
+    },
+    {
+      "id": "yelp-it",
+      "name": "Yelp Italia",
+      "url": "https://www.yelp.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Yelp local. Perfil grátis, anúncio pago.",
+        "en": "Local Yelp site. Free profile, paid ads.",
+        "es": "Yelp local. Perfil gratis, anuncios de pago."
+      }
+    },
+    {
+      "id": "europages-it",
+      "name": "Europages (Itália)",
+      "url": "https://www.europages.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório B2B europeu de fornecedores e fabricantes.",
+        "en": "European B2B directory of suppliers and manufacturers.",
+        "es": "Directorio B2B europeo de proveedores y fabricantes."
+      }
+    },
+    {
+      "id": "misterimprese",
+      "name": "MisterImprese",
+      "url": "https://www.misterimprese.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Ficha automática. Confira os dados.",
+        "en": "Automatic listing. Check the data.",
+        "es": "Ficha automática. Revisa los datos."
+      }
+    },
+    {
+      "id": "opendi-it",
+      "name": "Opendi Italia",
+      "url": "https://www.opendi.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Está no top do Whitespark para o país.",
+        "en": "In Whitespark's top list for the country.",
+        "es": "Está en el top de Whitespark para el país."
+      }
+    },
+    {
+      "id": "cylex-it",
+      "name": "Cylex Italia",
+      "url": "https://www.cylex-italia.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "hotfrog-it",
+      "name": "Hotfrog Italia",
+      "url": "https://www.hotfrog.it/",
+      "country": "IT",
+      "group": "general",
+      "category": "it-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "miodottore",
+      "name": "MioDottore",
+      "url": "https://www.miodottore.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Doctoralia da Itália. Perfil grátis, agenda e destaque pagos.",
+        "en": "Doctoralia's Italian site. Free profile, paid booking and promotion.",
+        "es": "La Doctoralia de Italia. Perfil gratis, agenda y destacado de pago."
+      }
+    },
+    {
+      "id": "cnf-albo",
+      "name": "Consiglio Nazionale Forense (Albo avvocati)",
+      "url": "https://www.consiglionazionaleforense.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Conselho nacional dos advogados, com o registro oficial.",
+        "en": "National bar council, with the official register.",
+        "es": "Consejo nacional de la abogacía, con el registro oficial."
+      }
+    },
+    {
+      "id": "immobiliare-it",
+      "name": "Immobiliare.it",
+      "url": "https://www.immobiliare.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário da Itália.",
+        "en": "Italy's main property portal.",
+        "es": "Principal portal inmobiliario de Italia."
+      }
+    },
+    {
+      "id": "thefork-it",
+      "name": "TheFork Italia",
+      "url": "https://www.thefork.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Reservas de restaurante.",
+        "en": "Restaurant bookings.",
+        "es": "Reservas de restaurantes."
+      }
+    },
+    {
+      "id": "tripadvisor-it",
+      "name": "Tripadvisor Italia",
+      "url": "https://www.tripadvisor.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "idoctors",
+      "name": "iDoctors",
+      "url": "https://www.idoctors.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Agenda online de médicos.",
+        "en": "Online doctor booking.",
+        "es": "Agenda en línea de médicos."
+      }
+    },
+    {
+      "id": "idealista-it",
+      "name": "idealista Italia",
+      "url": "https://www.idealista.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário.",
+        "en": "Property portal.",
+        "es": "Portal inmobiliario."
+      }
+    },
+    {
+      "id": "prontopro",
+      "name": "ProntoPro",
+      "url": "https://www.prontopro.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Serviços para casa e profissionais. Pago por pedido.",
+        "en": "Home and professional services. Pay per request.",
+        "es": "Servicios para el hogar y profesionales. Pago por pedido."
+      }
+    },
+    {
+      "id": "instapro",
+      "name": "Instapro",
+      "url": "https://www.instapro.it/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Artesãos e reformas, pago por pedido.",
+        "en": "Trades and renovation, pay per request.",
+        "es": "Oficios y reformas, pago por pedido."
+      }
+    },
+    {
+      "id": "matrimonio-com",
+      "name": "Matrimonio.com",
+      "url": "https://www.matrimonio.com/",
+      "country": "IT",
+      "group": "niche",
+      "category": "it-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "yellowpages-ca",
+      "name": "YellowPages.ca",
+      "url": "https://www.yellowpages.ca/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Páginas Amarelas do Canadá (inglês e francês).",
+        "en": "Canada's Yellow Pages (English and French).",
+        "es": "Páginas Amarillas de Canadá (inglés y francés)."
+      }
+    },
+    {
+      "id": "corporations-canada",
+      "name": "Corporations Canada",
+      "url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro federal de empresas. Empresas provinciais ficam no registro da província.",
+        "en": "Federal corporations register. Provincial companies are in the province's register.",
+        "es": "Registro federal de empresas. Las provinciales están en el registro de la provincia."
+      }
+    },
+    {
+      "id": "bbb-ca",
+      "name": "Better Business Bureau (Canadá)",
+      "url": "https://www.bbb.org/ca",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Perfil grátis, acreditação paga. Sinal de confiança.",
+        "en": "Free profile, paid accreditation. Trust signal.",
+        "es": "Perfil gratis, acreditación de pago. Señal de confianza."
+      }
+    },
+    {
+      "id": "yelp-ca",
+      "name": "Yelp Canada",
+      "url": "https://www.yelp.ca/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Yelp local. Perfil grátis, anúncio pago.",
+        "en": "Local Yelp site. Free profile, paid ads.",
+        "es": "Yelp local. Perfil gratis, anuncios de pago."
+      }
+    },
+    {
+      "id": "n49-ca",
+      "name": "n49 (Canadá)",
+      "url": "https://www.n49.com/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório canadense com avaliações.",
+        "en": "Canadian directory with reviews.",
+        "es": "Directorio canadiense con reseñas."
+      }
+    },
+    {
+      "id": "mapquest",
+      "name": "MapQuest",
+      "url": "https://www.mapquest.com/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "claim",
+      "priority": 3,
+      "notes": {
+        "pt": "Mapa que ainda tem uso na América do Norte.",
+        "en": "Map still used in North America.",
+        "es": "Mapa que aún se usa en Norteamérica."
+      }
+    },
+    {
+      "id": "cylex-ca",
+      "name": "Cylex Canada",
+      "url": "https://www.cylex-canada.ca/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "hotfrog-ca",
+      "name": "Hotfrog Canada",
+      "url": "https://www.hotfrog.ca/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "opendi-ca",
+      "name": "Opendi Canada",
+      "url": "https://www.opendi.ca/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Está no top do Whitespark para o país.",
+        "en": "In Whitespark's top list for the country.",
+        "es": "Está en el top de Whitespark para el país."
+      }
+    },
+    {
+      "id": "goldbook",
+      "name": "GoldBook",
+      "url": "https://www.goldbook.ca/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Está no top do Whitespark para o país.",
+        "en": "In Whitespark's top list for the country.",
+        "es": "Está en el top de Whitespark para el país."
+      }
+    },
+    {
+      "id": "mysheriff",
+      "name": "MySheriff",
+      "url": "https://mysheriff.ca/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "fyple-ca",
+      "name": "Fyple Canada",
+      "url": "https://www.fyple.ca/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "lacartes",
+      "name": "Lacartes",
+      "url": "https://www.lacartes.com/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "misterwhat-ca",
+      "name": "MisterWhat Canada",
+      "url": "https://ca.misterwhat.com/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Ficha automática. Confira os dados.",
+        "en": "Automatic listing. Check the data.",
+        "es": "Ficha automática. Revisa los datos."
+      }
+    },
+    {
+      "id": "canadianplanet",
+      "name": "CanadianPlanet",
+      "url": "https://www.canadianplanet.net/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "find-open",
+      "name": "Find-Open",
+      "url": "https://www.find-open.com/",
+      "country": "CA",
+      "group": "general",
+      "category": "ca-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Horários de funcionamento. Ficha automática.",
+        "en": "Opening hours. Automatic listing.",
+        "es": "Horarios de apertura. Ficha automática."
+      }
+    },
+    {
+      "id": "ratemds",
+      "name": "RateMDs",
+      "url": "https://www.ratemds.com/",
+      "country": "CA",
+      "group": "niche",
+      "category": "ca-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Avaliações de médicos e dentistas.",
+        "en": "Doctor and dentist reviews.",
+        "es": "Reseñas de médicos y dentistas."
+      }
+    },
+    {
+      "id": "homestars",
+      "name": "HomeStars",
+      "url": "https://homestars.com/",
+      "country": "CA",
+      "group": "niche",
+      "category": "ca-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Serviços para casa com avaliações. Assinatura paga.",
+        "en": "Home services with reviews. Paid membership.",
+        "es": "Servicios para el hogar con reseñas. Afiliación de pago."
+      }
+    },
+    {
+      "id": "realtor-ca",
+      "name": "REALTOR.ca",
+      "url": "https://www.realtor.ca/",
+      "country": "CA",
+      "group": "niche",
+      "category": "ca-niche",
+      "pricing": "partner",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Portal da associação de corretores. Só para membros da CREA.",
+        "en": "Realtor association portal. CREA members only.",
+        "es": "Portal de la asociación de corredores. Solo miembros de CREA."
+      }
+    },
+    {
+      "id": "lso-directory",
+      "name": "Law Society of Ontario",
+      "url": "https://lso.ca/",
+      "country": "CA",
+      "group": "niche",
+      "category": "ca-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Diretório oficial de advogados de Ontário. Cada província tem a sua Law Society.",
+        "en": "Official lawyer directory for Ontario. Each province has its own law society.",
+        "es": "Directorio oficial de abogados de Ontario. Cada provincia tiene su colegio."
+      }
+    },
+    {
+      "id": "tripadvisor-ca",
+      "name": "Tripadvisor Canada",
+      "url": "https://www.tripadvisor.ca/",
+      "country": "CA",
+      "group": "niche",
+      "category": "ca-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "opentable-ca",
+      "name": "OpenTable Canada",
+      "url": "https://www.opentable.ca/",
+      "country": "CA",
+      "group": "niche",
+      "category": "ca-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Reservas de restaurante.",
+        "en": "Restaurant bookings.",
+        "es": "Reservas de restaurantes."
+      }
+    },
+    {
+      "id": "weddingwire-ca",
+      "name": "WeddingWire Canada",
+      "url": "https://www.weddingwire.ca/",
+      "country": "CA",
+      "group": "niche",
+      "category": "ca-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "itownpage",
+      "name": "iタウンページ (iTownpage, NTT)",
+      "url": "https://itp.ne.jp/",
+      "country": "JP",
+      "group": "general",
+      "category": "jp-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Lista telefônica oficial da NTT, a base local mais tradicional do Japão.",
+        "en": "NTT's official phone directory, Japan's most traditional local database.",
+        "es": "La guía telefónica oficial de NTT, la base local más tradicional de Japón."
+      }
+    },
+    {
+      "id": "houjin-bangou",
+      "name": "法人番号公表サイト (Corporate Number, NTA)",
+      "url": "https://www.houjin-bangou.nta.go.jp/",
+      "country": "JP",
+      "group": "general",
+      "category": "jp-general",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro oficial do número corporativo. Nome e endereço precisam bater com o NAP.",
+        "en": "Official corporate number register. Name and address should match your NAP.",
+        "es": "Registro oficial del número corporativo. Nombre y dirección deben coincidir con el NAP."
+      }
+    },
+    {
+      "id": "ekiten",
+      "name": "エキテン (Ekiten)",
+      "url": "https://www.ekiten.jp/",
+      "country": "JP",
+      "group": "general",
+      "category": "jp-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Guia de lojas e serviços com avaliações.",
+        "en": "Store and service guide with reviews.",
+        "es": "Guía de tiendas y servicios con reseñas."
+      }
+    },
+    {
+      "id": "yelp-jp",
+      "name": "Yelp Japan",
+      "url": "https://www.yelp.co.jp/",
+      "country": "JP",
+      "group": "general",
+      "category": "jp-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 3,
+      "notes": {
+        "pt": "Yelp local. Perfil grátis, anúncio pago.",
+        "en": "Local Yelp site. Free profile, paid ads.",
+        "es": "Yelp local. Perfil gratis, anuncios de pago."
+      }
+    },
+    {
+      "id": "tabelog",
+      "name": "食べログ (Tabelog)",
+      "url": "https://tabelog.com/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal guia de restaurantes do Japão.",
+        "en": "Japan's main restaurant guide.",
+        "es": "La principal guía de restaurantes de Japón."
+      }
+    },
+    {
+      "id": "hotpepper-gourmet",
+      "name": "ホットペッパーグルメ (Hot Pepper Gourmet)",
+      "url": "https://www.hotpepper.jp/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, com reservas.",
+        "en": "Restaurants, with bookings.",
+        "es": "Restaurantes, con reservas."
+      }
+    },
+    {
+      "id": "hotpepper-beauty",
+      "name": "ホットペッパービューティー (Hot Pepper Beauty)",
+      "url": "https://beauty.hotpepper.jp/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal agenda de salões e beleza do Japão.",
+        "en": "Japan's main salon and beauty booking site.",
+        "es": "La principal agenda de salones y belleza de Japón."
+      }
+    },
+    {
+      "id": "suumo",
+      "name": "SUUMO",
+      "url": "https://suumo.jp/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário do Japão.",
+        "en": "Japan's main property portal.",
+        "es": "Principal portal inmobiliario de Japón."
+      }
+    },
+    {
+      "id": "bengo4",
+      "name": "弁護士ドットコム (Bengo4.com)",
+      "url": "https://www.bengo4.com/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal diretório de advogados do Japão.",
+        "en": "Japan's main lawyer directory.",
+        "es": "El principal directorio de abogados de Japón."
+      }
+    },
+    {
+      "id": "lifull-homes",
+      "name": "LIFULL HOME'S",
+      "url": "https://www.homes.co.jp/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário japonês.",
+        "en": "Japanese property portal.",
+        "es": "Portal inmobiliario japonés."
+      }
+    },
+    {
+      "id": "retty",
+      "name": "Retty",
+      "url": "https://retty.me/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Restaurantes com avaliações de usuários identificados.",
+        "en": "Restaurants with reviews by named users.",
+        "es": "Restaurantes con reseñas de usuarios identificados."
+      }
+    },
+    {
+      "id": "caloo",
+      "name": "Caloo",
+      "url": "https://caloo.jp/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 2,
+      "notes": {
+        "pt": "Avaliações de hospitais e clínicas.",
+        "en": "Hospital and clinic reviews.",
+        "es": "Reseñas de hospitales y clínicas."
+      }
+    },
+    {
+      "id": "byoinnavi",
+      "name": "病院なび (Byoinnavi)",
+      "url": "https://byoinnavi.jp/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Guia de hospitais e clínicas.",
+        "en": "Hospital and clinic guide.",
+        "es": "Guía de hospitales y clínicas."
+      }
+    },
+    {
+      "id": "tripadvisor-jp",
+      "name": "Tripadvisor Japan",
+      "url": "https://www.tripadvisor.jp/",
+      "country": "JP",
+      "group": "niche",
+      "category": "jp-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "dnit-ruc",
+      "name": "DNIT (antiga SET), consulta de RUC",
+      "url": "https://www.dnit.gov.py/",
+      "country": "PY",
+      "group": "general",
+      "category": "py-general",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro tributário oficial (RUC). A antiga SET redireciona para a DNIT.",
+        "en": "Official tax register (RUC). The former SET redirects to DNIT.",
+        "es": "Registro tributario oficial (RUC). La antigua SET redirige a la DNIT."
+      }
+    },
+    {
+      "id": "cybo-py",
+      "name": "Cybo (Paraguai)",
+      "url": "https://www.cybo.com/PY/",
+      "country": "PY",
+      "group": "general",
+      "category": "py-general",
+      "pricing": "free",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório global montado automaticamente, com seção do Paraguai. Reivindique e corrija.",
+        "en": "Automatically built global directory with a Paraguay section. Claim and correct.",
+        "es": "Directorio global armado automáticamente, con sección de Paraguay. Reclama y corrige."
+      }
+    },
+    {
+      "id": "infobel-py",
+      "name": "Infobel (Paraguai)",
+      "url": "https://www.infobel.com/es/paraguay",
+      "country": "PY",
+      "group": "general",
+      "category": "py-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Diretório internacional com seção do Paraguai.",
+        "en": "International directory with a Paraguay section.",
+        "es": "Directorio internacional con sección de Paraguay."
+      }
+    },
+    {
+      "id": "csj-py",
+      "name": "Corte Suprema de Justicia (matrícula de abogados)",
+      "url": "https://www.pj.gov.py/",
+      "country": "PY",
+      "group": "niche",
+      "category": "py-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "A matrícula dos advogados é feita na Corte Suprema.",
+        "en": "Lawyers are licensed by the Supreme Court.",
+        "es": "La matrícula de abogados la otorga la Corte Suprema."
+      }
+    },
+    {
+      "id": "infocasas-py",
+      "name": "InfoCasas Paraguay",
+      "url": "https://www.infocasas.com.py/",
+      "country": "PY",
+      "group": "niche",
+      "category": "py-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário do Paraguai.",
+        "en": "Paraguay's main property portal.",
+        "es": "Principal portal inmobiliario de Paraguay."
+      }
     }
   ],
   "excluded": [
@@ -3834,6 +5590,46 @@
         "pt": "Diretórios de blogs em português e espanhol fora do ar, com domínio à venda, sem conteúdo ou que viraram outro site.",
         "en": "Portuguese and Spanish blog directories that are offline, for sale, empty or now another site.",
         "es": "Directorios de blogs en portugués y español caídos, en venta, vacíos o convertidos en otro sitio."
+      }
+    },
+    {
+      "name": "GoYellow, Ourbis",
+      "reason": {
+        "pt": "GoYellow redireciona para o Gelbe Seiten; o Ourbis anuncia o encerramento.",
+        "en": "GoYellow redirects to Gelbe Seiten; Ourbis announces it is shutting down.",
+        "es": "GoYellow redirige a Gelbe Seiten; Ourbis anuncia su cierre."
+      }
+    },
+    {
+      "name": "Yahoo! ロコ (Yahoo! Loco), goo",
+      "reason": {
+        "pt": "O Yahoo! Loco mostra aviso de fim do serviço; o goo não resolve.",
+        "en": "Yahoo! Loco shows an end-of-service notice; goo does not resolve.",
+        "es": "Yahoo! Loco muestra un aviso de fin del servicio; goo no resuelve."
+      }
+    },
+    {
+      "name": "local.fr, websites.ca, FoundLocally, CanadaOne, FindHere",
+      "reason": {
+        "pt": "Fontes antigas do Whitespark que hoje são agências de sites, site de conteúdo ou página sem diretório.",
+        "en": "Old Whitespark sources that are now web agencies, a content site or a page with no directory.",
+        "es": "Fuentes antiguas de Whitespark que hoy son agencias web, un sitio de contenido o una página sin directorio."
+      }
+    },
+    {
+      "name": "Gurunavi, Handelsregister, OpenTable Deutschland, ProfileCanada, TheBlurb",
+      "reason": {
+        "pt": "Não responderam na conferência, nem no navegador, ou têm certificado inválido. Alguns podem bloquear acesso de fora do país.",
+        "en": "Did not respond when checked, not even in a browser, or have an invalid certificate. Some may block access from abroad.",
+        "es": "No respondieron en la verificación, ni en el navegador, o tienen certificado inválido. Algunos pueden bloquear el acceso desde el exterior."
+      }
+    },
+    {
+      "name": "Páginas Amarillas Paraguay, Guía Telefónica PY, Doctoralia PY, Tripadvisor PY, Cylex PY, Hotfrog PY, Clasipar, Hendyla",
+      "reason": {
+        "pt": "Domínios paraguaios que não resolvem, têm certificado inválido ou viraram loja online (Hendyla redireciona para a Umarket). O Paraguai quase não tem guia local próprio ativo.",
+        "en": "Paraguayan domains that do not resolve, have an invalid certificate or became online stores (Hendyla redirects to Umarket). Paraguay has almost no active local guide of its own.",
+        "es": "Dominios paraguayos que no resuelven, tienen certificado inválido o pasaron a ser tienda en línea (Hendyla redirige a Umarket). Paraguay casi no tiene guía local propia activa."
       }
     }
   ]

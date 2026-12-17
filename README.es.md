@@ -12,7 +12,7 @@ restaurantes, servicios para el hogar y otros). Cada uno trae enlace, modelo
 de cobro (gratis, freemium, de pago, comisión), tipo de alta (manual,
 reclamar, automático, registro oficial, editorial), prioridad de 1 a 3 y una
 observación corta. También hay secciones de **Estados Unidos, Reino Unido, España,
-Portugal, México, Argentina y Chile**, para brasileños con empresa allí, una
+Portugal, México, Argentina, Chile, Alemania, Francia, Italia, Canadá, Japón y Paraguay**, para brasileños con empresa allí, una
 de **directorios para blogs** y la lista de sitios evaluados y descartados,
 con el motivo.
 
@@ -22,10 +22,10 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 
 | | |
 |---|---|
-| Qué es | Lista curada de directorios para citas locales (NAP) de empresas en Brasil, con secciones de EE. UU., Reino Unido, España, Portugal, México, Argentina y Chile, y directorios para blogs |
+| Qué es | Lista curada de directorios para citas locales (NAP) de empresas en Brasil, con secciones de EE. UU., Reino Unido, España, Portugal, México, Argentina, Chile, Alemania, Francia, Italia, Canadá, Japón y Paraguay, y directorios para blogs |
 | Para quién es | Profesionales de SEO local, agencias y dueños de negocio que necesitan dar de alta una empresa en los lugares correctos |
 | Problema que resuelve | Saber qué directorios valen el alta, por dónde empezar, cuánto cuestan y cuáles quedaron fuera de línea o se convirtieron en otra cosa |
-| Qué incluye | 220 directorios en tablas por categoría: 93 de Brasil, 29 de EE. UU., 29 del Reino Unido, 18 de España, 15 de Portugal, 11 de México, 9 de Argentina, 9 de Chile y 7 para blogs, con el mismo contenido en CSV y JSON |
+| Qué incluye | 326 directorios en tablas por categoría: 93 de Brasil, 29 de EE. UU., 29 del Reino Unido, 23 de Alemania, 23 de Canadá, 22 de Francia, 19 de Italia, 18 de España, 15 de Portugal, 14 de Japón, 11 de México, 9 de Argentina, 9 de Chile, 5 de Paraguay y 7 para blogs, con el mismo contenido en CSV y JSON |
 | Idioma del contenido | Portugués de Brasil, con versiones en inglés y español |
 | Superficies relacionadas | Google Maps, Perfil de Empresa de Google, Bing Places, Apple Maps, AI Overviews, AI Mode, ChatGPT, Gemini, Copilot |
 | Limitaciones | Los modelos de cobro cambian, y una URL que respondió no garantiza que el alta esté abierta. Ver [Limitaciones](#limitaciones) |
@@ -61,6 +61,12 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
   - [Argentina](#argentina)
   - [Chile](#chile)
   - [Reino Unido](#reino-unido)
+  - [Alemania](#alemania)
+  - [Francia](#francia)
+  - [Italia](#italia)
+  - [Canadá](#canadá)
+  - [Japón](#japón)
+  - [Paraguay](#paraguay)
 - [Directorios para blogs](#directorios-para-blogs)
 - [Evaluados y descartados](#evaluados-y-descartados)
 - [NAP coherente](#nap-coherente)
@@ -106,8 +112,20 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Chile: nicho | 5 |
 | Reino Unido: generales | 16 |
 | Reino Unido: nicho | 13 |
+| Alemania: generales | 14 |
+| Alemania: nicho | 9 |
+| Francia: generales | 13 |
+| Francia: nicho | 9 |
+| Italia: generales | 9 |
+| Italia: nicho | 10 |
+| Canadá: generales | 16 |
+| Canadá: nicho | 7 |
+| Japón: generales | 4 |
+| Japón: nicho | 10 |
+| Paraguay: generales | 3 |
+| Paraguay: nicho | 2 |
 | Directorios para blogs | 7 |
-| **Total** | **220** |
+| **Total** | **326** |
 <!-- END:summary -->
 
 ## Cómo leer las tablas
@@ -577,6 +595,212 @@ Para empresas brasileñas que atienden o tienen sucursal en estos países. Las p
 | [Zoopla](https://www.zoopla.co.uk/) | De pago | Manual | 2 | Portal inmobiliario británico. |
 <!-- END:uk-niche -->
 
+### Alemania
+
+#### Generales (Alemania)
+
+<!-- BEGIN:de-general -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [Das Örtliche](https://www.dasoertliche.de/) | Freemium | Manual | 1 | Guía telefónica local alemana, muy usada. |
+| [Gelbe Seiten](https://www.gelbeseiten.de/) | Freemium | Manual | 1 | Páginas Amarillas de Alemania. El antiguo GoYellow redirige aquí. |
+| [11880.com](https://www.11880.com/) | Freemium | Manual | 2 | Antes klicktel. Guía con reseñas. |
+| [Das Telefonbuch](https://www.dastelefonbuch.de/) | Freemium | Manual | 2 | Guía telefónica nacional alemana. |
+| [Europages (Alemanha)](https://www.europages.de/) | Freemium | Manual | 2 | Directorio B2B europeo de proveedores y fabricantes. |
+| [ProvenExpert (Alemanha)](https://www.provenexpert.com/de-de/) | Freemium | Manual | 2 | Perfil de reseñas, muy usado en Alemania. |
+| [Yelp Deutschland](https://www.yelp.de/) | Freemium | Reclamar | 2 | Yelp local. Perfil gratis, anuncios de pago. |
+| [Cylex Deutschland](https://web2.cylex.de/) | Gratis | Manual | 3 | Misma red que Cylex Brasil. Alta gratis. |
+| [golocal](https://www.golocal.de/) | Gratis | Manual | 3 | Recomendaciones locales con reseñas. |
+| [Hotfrog Deutschland](https://www.hotfrog.de/) | Gratis | Manual | 3 | Misma red que Hotfrog Brasil. Alta gratis. |
+| [KennstDuEinen](https://www.kennstdueinen.de/) | Freemium | Manual | 3 | Directorio con reseñas de clientes. |
+| [Stadtbranchenbuch](https://www.stadtbranchenbuch.com/) | Gratis | Manual | 3 | Guía de empresas por ciudad. |
+| [wer kennt den BESTEN](https://www.werkenntdenbesten.de/) | Gratis | Automático | 3 | Reúne reseñas de otros portales. |
+| [YellowMap](https://www.yellowmap.de/) | Gratis | Manual | 3 | Guía de empresas con mapa. |
+<!-- END:de-general -->
+
+#### Nicho (Alemania)
+
+<!-- BEGIN:de-niche -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [anwalt.de](https://www.anwalt.de/) | Freemium | Manual | 1 | Directorio de abogados con reseñas. |
+| [Bundesweites Amtliches Anwaltsverzeichnis (BRAK)](https://bravsearch.bea-brak.de/bravsearch/) | Gratis (oficial) | Registro oficial | 1 | Registro oficial de abogados de Alemania. |
+| [Doctolib Deutschland](https://www.doctolib.de/) | De pago | Manual | 1 | Agenda en línea de médicos, con perfil público. |
+| [ImmoScout24](https://www.immobilienscout24.de/) | De pago | Manual | 1 | Principal portal inmobiliario de Alemania. |
+| [jameda](https://www.jameda.de/) | Freemium | Reclamar | 1 | Principal portal de reseñas de médicos de Alemania. |
+| [Tripadvisor Deutschland](https://www.tripadvisor.de/) | Freemium | Reclamar | 1 | Restaurantes, hoteles y paseos. Reclama la ficha. |
+| [immowelt](https://www.immowelt.de/) | De pago | Manual | 2 | Portal inmobiliario alemán. |
+| [MyHammer](https://www.my-hammer.de/) | De pago | Manual | 2 | Oficios y reformas, pago por pedido. |
+| [Treatwell Deutschland](https://www.treatwell.de/) | Comisión | Manual | 2 | Agenda de salones y belleza. |
+<!-- END:de-niche -->
+
+### Francia
+
+#### Generales (Francia)
+
+<!-- BEGIN:fr-general -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [Annuaire des Entreprises (data.gouv.fr)](https://annuaire-entreprises.data.gouv.fr/) | Gratis (oficial) | Registro oficial | 1 | Datos oficiales de empresas (SIREN, SIRET, dirección). El NAP debe coincidir. |
+| [PagesJaunes](https://www.pagesjaunes.fr/) | Freemium | Manual | 1 | Páginas Amarillas de Francia, la guía más usada del país. |
+| [118000.fr](https://www.118000.fr/) | Freemium | Manual | 2 | Guía telefónica de empresas y profesionales. |
+| [Europages (França)](https://www.europages.fr/) | Freemium | Manual | 2 | Directorio B2B europeo de proveedores y fabricantes. |
+| [Kompass France](https://fr.kompass.com/) | Freemium | Manual | 2 | Directorio B2B internacional con sección francesa. |
+| [Yelp France](https://www.yelp.fr/) | Freemium | Reclamar | 2 | Yelp local. Perfil gratis, anuncios de pago. |
+| [Cylex France](https://www.cylex-locale.fr/) | Gratis | Manual | 3 | Misma red que Cylex Brasil. Alta gratis. |
+| [Hotfrog France](https://www.hotfrog.fr/) | Gratis | Manual | 3 | Misma red que Hotfrog Brasil. Alta gratis. |
+| [Jaccede](https://www.jaccede.com/) | Gratis | Manual | 3 | Guía colaborativa de accesibilidad de los lugares. |
+| [L'Annuaire](https://www.lannuaire.fr/) | Gratis | Manual | 3 | Está en el top de Whitespark para el país. |
+| [Manageo](https://www.manageo.fr/) | Freemium | Automático | 3 | Datos de empresas (SIRET, balances). Ficha automática. |
+| [MisterWhat France](https://www.misterwhat.fr/) | Gratis | Automático | 3 | Ficha automática. Revisa los datos. |
+| [Opendi France](https://www.opendi.fr/) | Freemium | Manual | 3 | Está en el top de Whitespark para el país. |
+<!-- END:fr-general -->
+
+#### Nicho (Francia)
+
+<!-- BEGIN:fr-niche -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [Annuaire des avocats de France (CNB)](https://cnb.avocat.fr/annuaire-des-avocats-de-france) | Gratis (oficial) | Registro oficial | 1 | Registro nacional de abogados de Francia. |
+| [Doctolib](https://www.doctolib.fr/) | De pago | Manual | 1 | Principal agenda de salud en línea de Francia. |
+| [SeLoger](https://www.seloger.com/) | De pago | Manual | 1 | Principal portal inmobiliario de Francia. |
+| [TheFork France](https://www.thefork.fr/) | Comisión | Manual | 1 | Reservas de restaurantes. TheFork nació en Francia (LaFourchette). |
+| [Tripadvisor France](https://www.tripadvisor.fr/) | Freemium | Reclamar | 1 | Restaurantes, hoteles y paseos. Reclama la ficha. |
+| [leboncoin](https://www.leboncoin.fr/) | Freemium | Manual | 2 | Clasificados con página de anunciante profesional. |
+| [Mariages.net](https://www.mariages.net/) | Freemium | Manual | 2 | Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br. |
+| [Travaux.com](https://www.travaux.com/) | De pago | Manual | 2 | Oficios y reformas, pago por pedido. |
+| [StarOfService](https://www.starofservice.com/) | De pago | Manual | 3 | Servicios para el hogar y profesionales. Pago por pedido. |
+<!-- END:fr-niche -->
+
+### Italia
+
+#### Generales (Italia)
+
+<!-- BEGIN:it-general -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [PagineGialle](https://www.paginegialle.it/) | Freemium | Manual | 1 | Páginas Amarillas de Italia. |
+| [Registro Imprese](https://www.registroimprese.it/) | Gratis (oficial) | Registro oficial | 1 | Registro oficial de las cámaras de comercio. El NAP debe coincidir. |
+| [Europages (Itália)](https://www.europages.it/) | Freemium | Manual | 2 | Directorio B2B europeo de proveedores y fabricantes. |
+| [Virgilio](https://www.virgilio.it/) | Freemium | Manual | 2 | Portal de Italiaonline, mismo grupo que PagineGialle. |
+| [Yelp Italia](https://www.yelp.it/) | Freemium | Reclamar | 2 | Yelp local. Perfil gratis, anuncios de pago. |
+| [Cylex Italia](https://www.cylex-italia.it/) | Gratis | Manual | 3 | Misma red que Cylex Brasil. Alta gratis. |
+| [Hotfrog Italia](https://www.hotfrog.it/) | Gratis | Manual | 3 | Misma red que Hotfrog Brasil. Alta gratis. |
+| [MisterImprese](https://www.misterimprese.it/) | Gratis | Automático | 3 | Ficha automática. Revisa los datos. |
+| [Opendi Italia](https://www.opendi.it/) | Freemium | Manual | 3 | Está en el top de Whitespark para el país. |
+<!-- END:it-general -->
+
+#### Nicho (Italia)
+
+<!-- BEGIN:it-niche -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [Consiglio Nazionale Forense (Albo avvocati)](https://www.consiglionazionaleforense.it/) | Gratis (oficial) | Registro oficial | 1 | Consejo nacional de la abogacía, con el registro oficial. |
+| [Immobiliare.it](https://www.immobiliare.it/) | De pago | Manual | 1 | Principal portal inmobiliario de Italia. |
+| [MioDottore](https://www.miodottore.it/) | Freemium | Reclamar | 1 | La Doctoralia de Italia. Perfil gratis, agenda y destacado de pago. |
+| [TheFork Italia](https://www.thefork.it/) | Comisión | Manual | 1 | Reservas de restaurantes. |
+| [Tripadvisor Italia](https://www.tripadvisor.it/) | Freemium | Reclamar | 1 | Restaurantes, hoteles y paseos. Reclama la ficha. |
+| [idealista Italia](https://www.idealista.it/) | De pago | Manual | 2 | Portal inmobiliario. |
+| [iDoctors](https://www.idoctors.it/) | De pago | Manual | 2 | Agenda en línea de médicos. |
+| [Instapro](https://www.instapro.it/) | De pago | Manual | 2 | Oficios y reformas, pago por pedido. |
+| [Matrimonio.com](https://www.matrimonio.com/) | Freemium | Manual | 2 | Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br. |
+| [ProntoPro](https://www.prontopro.it/) | De pago | Manual | 2 | Servicios para el hogar y profesionales. Pago por pedido. |
+<!-- END:it-niche -->
+
+### Canadá
+
+#### Generales (Canadá)
+
+<!-- BEGIN:ca-general -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [Better Business Bureau (Canadá)](https://www.bbb.org/ca) | Freemium | Manual | 1 | Perfil gratis, acreditación de pago. Señal de confianza. |
+| [Corporations Canada](https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html) | Gratis (oficial) | Registro oficial | 1 | Registro federal de empresas. Las provinciales están en el registro de la provincia. |
+| [YellowPages.ca](https://www.yellowpages.ca/) | Freemium | Manual | 1 | Páginas Amarillas de Canadá (inglés y francés). |
+| [Yelp Canada](https://www.yelp.ca/) | Freemium | Reclamar | 1 | Yelp local. Perfil gratis, anuncios de pago. |
+| [n49 (Canadá)](https://www.n49.com/) | Gratis | Manual | 2 | Directorio canadiense con reseñas. |
+| [CanadianPlanet](https://www.canadianplanet.net/) | Gratis | Manual | 3 | Alta gratis. |
+| [Cylex Canada](https://www.cylex-canada.ca/) | Gratis | Manual | 3 | Misma red que Cylex Brasil. Alta gratis. |
+| [Find-Open](https://www.find-open.com/) | Gratis | Automático | 3 | Horarios de apertura. Ficha automática. |
+| [Fyple Canada](https://www.fyple.ca/) | Gratis | Manual | 3 | Alta gratis. |
+| [GoldBook](https://www.goldbook.ca/) | Gratis | Manual | 3 | Está en el top de Whitespark para el país. |
+| [Hotfrog Canada](https://www.hotfrog.ca/) | Gratis | Manual | 3 | Misma red que Hotfrog Brasil. Alta gratis. |
+| [Lacartes](https://www.lacartes.com/) | Gratis | Manual | 3 | Alta gratis. |
+| [MapQuest](https://www.mapquest.com/) | Gratis | Reclamar | 3 | Mapa que aún se usa en Norteamérica. |
+| [MisterWhat Canada](https://ca.misterwhat.com/) | Gratis | Automático | 3 | Ficha automática. Revisa los datos. |
+| [MySheriff](https://mysheriff.ca/) | Gratis | Manual | 3 | Alta gratis. |
+| [Opendi Canada](https://www.opendi.ca/) | Freemium | Manual | 3 | Está en el top de Whitespark para el país. |
+<!-- END:ca-general -->
+
+#### Nicho (Canadá)
+
+<!-- BEGIN:ca-niche -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [HomeStars](https://homestars.com/) | De pago | Manual | 1 | Servicios para el hogar con reseñas. Afiliación de pago. |
+| [Law Society of Ontario](https://lso.ca/) | Gratis (oficial) | Registro oficial | 1 | Directorio oficial de abogados de Ontario. Cada provincia tiene su colegio. |
+| [RateMDs](https://www.ratemds.com/) | Freemium | Reclamar | 1 | Reseñas de médicos y dentistas. |
+| [REALTOR.ca](https://www.realtor.ca/) | Solo socios | Registro oficial | 1 | Portal de la asociación de corredores. Solo miembros de CREA. |
+| [Tripadvisor Canada](https://www.tripadvisor.ca/) | Freemium | Reclamar | 1 | Restaurantes, hoteles y paseos. Reclama la ficha. |
+| [OpenTable Canada](https://www.opentable.ca/) | De pago | Manual | 2 | Reservas de restaurantes. |
+| [WeddingWire Canada](https://www.weddingwire.ca/) | Freemium | Manual | 2 | Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br. |
+<!-- END:ca-niche -->
+
+### Japón
+
+Japón tiene plataformas propias, en japonés. La mayoría bloquea el acceso automatizado, así que se revisaron por nombre y por las fuentes del [Método](#método). Yahoo! Loco, que fue referencia, cerró el servicio.
+
+#### Generales (Japón)
+
+<!-- BEGIN:jp-general -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [iタウンページ (iTownpage, NTT)](https://itp.ne.jp/) | Freemium | Manual | 1 | La guía telefónica oficial de NTT, la base local más tradicional de Japón. |
+| [エキテン (Ekiten)](https://www.ekiten.jp/) | Freemium | Reclamar | 1 | Guía de tiendas y servicios con reseñas. |
+| [法人番号公表サイト (Corporate Number, NTA)](https://www.houjin-bangou.nta.go.jp/) | Gratis (oficial) | Registro oficial | 1 | Registro oficial del número corporativo. Nombre y dirección deben coincidir con el NAP. |
+| [Yelp Japan](https://www.yelp.co.jp/) | Freemium | Reclamar | 3 | Yelp local. Perfil gratis, anuncios de pago. |
+<!-- END:jp-general -->
+
+#### Nicho (Japón)
+
+<!-- BEGIN:jp-niche -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [SUUMO](https://suumo.jp/) | De pago | Manual | 1 | Principal portal inmobiliario de Japón. |
+| [ホットペッパーグルメ (Hot Pepper Gourmet)](https://www.hotpepper.jp/) | De pago | Manual | 1 | Restaurantes, con reservas. |
+| [ホットペッパービューティー (Hot Pepper Beauty)](https://beauty.hotpepper.jp/) | De pago | Manual | 1 | La principal agenda de salones y belleza de Japón. |
+| [弁護士ドットコム (Bengo4.com)](https://www.bengo4.com/) | Freemium | Manual | 1 | El principal directorio de abogados de Japón. |
+| [食べログ (Tabelog)](https://tabelog.com/) | Freemium | Reclamar | 1 | La principal guía de restaurantes de Japón. |
+| [Caloo](https://caloo.jp/) | Gratis | Automático | 2 | Reseñas de hospitales y clínicas. |
+| [LIFULL HOME'S](https://www.homes.co.jp/) | De pago | Manual | 2 | Portal inmobiliario japonés. |
+| [Retty](https://retty.me/) | Freemium | Reclamar | 2 | Restaurantes con reseñas de usuarios identificados. |
+| [Tripadvisor Japan](https://www.tripadvisor.jp/) | Freemium | Reclamar | 2 | Restaurantes, hoteles y paseos. Reclama la ficha. |
+| [病院なび (Byoinnavi)](https://byoinnavi.jp/) | Freemium | Reclamar | 2 | Guía de hospitales y clínicas. |
+<!-- END:jp-niche -->
+
+### Paraguay
+
+Paraguay casi no tiene guía local propia activa: los dominios de páginas amarillas y guía telefónica paraguayos ya no resuelven. Allí, las plataformas globales (Google, Bing, Apple, Facebook) hacen casi todo el trabajo, junto con los registros oficiales de abajo.
+
+#### Generales (Paraguay)
+
+<!-- BEGIN:py-general -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [DNIT (antiga SET), consulta de RUC](https://www.dnit.gov.py/) | Gratis (oficial) | Registro oficial | 1 | Registro tributario oficial (RUC). La antigua SET redirige a la DNIT. |
+| [Cybo (Paraguai)](https://www.cybo.com/PY/) | Gratis | Reclamar | 2 | Directorio global armado automáticamente, con sección de Paraguay. Reclama y corrige. |
+| [Infobel (Paraguai)](https://www.infobel.com/es/paraguay) | Gratis | Automático | 3 | Directorio internacional con sección de Paraguay. |
+<!-- END:py-general -->
+
+#### Nicho (Paraguay)
+
+<!-- BEGIN:py-niche -->
+| Directorio | Modelo | Alta | Prioridad | Observación |
+|---|---|---|---|---|
+| [Corte Suprema de Justicia (matrícula de abogados)](https://www.pj.gov.py/) | Gratis (oficial) | Registro oficial | 1 | La matrícula de abogados la otorga la Corte Suprema. |
+| [InfoCasas Paraguay](https://www.infocasas.com.py/) | De pago | Manual | 1 | Principal portal inmobiliario de Paraguay. |
+<!-- END:py-niche -->
+
 ## Directorios para blogs
 
 Para blogs, la cita NAP pesa poco: lo que cuenta es que te encuentren lectores y quienes arman listas de referencia. La investigación no encontró ningún directorio de blogs en portugués o español todavía activo; los que existían están en [Evaluados y descartados](#evaluados-y-descartados). Evita los sitios que venden cientos de "blog submissions": Google puede leerlo como esquema de enlaces.
@@ -623,6 +847,11 @@ lista, con el motivo. Sirve para no perder tiempo con ellos.
 | Cédula Profesional (SEP, México), RNPI (Superintendencia de Salud, Chile) | Registros oficiales que no conectaron desde Brasil. Pueden bloquear el acceso desde el exterior; revísalos desde el país. |
 | Bloglovin, Technorati, BlogCatalog, Blog Directory (blogdirectory.ws), Alltop | Bloglovin está en "coming soon", Technorati ya no es directorio de blogs, BlogCatalog tiene certificado inválido, blogdirectory.ws da error 500 y Alltop pasó a curaduría de noticias con IA. |
 | Achei no Brasil, Blogs Brasil, TopBlog, blogs.com.br, Blogs.pt, Bitácoras, Blogs Mexicanos | Directorios de blogs en portugués y español caídos, en venta, vacíos o convertidos en otro sitio. |
+| GoYellow, Ourbis | GoYellow redirige a Gelbe Seiten; Ourbis anuncia su cierre. |
+| Yahoo! ロコ (Yahoo! Loco), goo | Yahoo! Loco muestra un aviso de fin del servicio; goo no resuelve. |
+| local.fr, websites.ca, FoundLocally, CanadaOne, FindHere | Fuentes antiguas de Whitespark que hoy son agencias web, un sitio de contenido o una página sin directorio. |
+| Gurunavi, Handelsregister, OpenTable Deutschland, ProfileCanada, TheBlurb | No respondieron en la verificación, ni en el navegador, o tienen certificado inválido. Algunos pueden bloquear el acceso desde el exterior. |
+| Páginas Amarillas Paraguay, Guía Telefónica PY, Doctoralia PY, Tripadvisor PY, Cylex PY, Hotfrog PY, Clasipar, Hendyla | Dominios paraguayos que no resuelven, tienen certificado inválido o pasaron a ser tienda en línea (Hendyla redirige a Umarket). Paraguay casi no tiene guía local propia activa. |
 <!-- END:excluded -->
 
 ## NAP coherente
@@ -711,7 +940,7 @@ Un directorio entra en la lista solo si todo esto es cierto:
    empresas, alimenta datos de otros servicios o confirma un registro
    profesional.
 
-Las fuentes de partida fueron las listas de citas de Whitespark para Brasil, España y el Reino Unido (Portugal, México, Argentina y Chile no tienen lista allí),
+Las fuentes de partida fueron las listas de citas de Whitespark para Brasil, España, el Reino Unido, Alemania, Francia, Italia y Canadá (Portugal, México, Argentina, Chile, Japón y Paraguay no tienen lista allí),
 investigación por nicho y dos listas enviadas por el autor, una de Brasil y
 una de EE. UU. Cada URL se abrió por script el 2026-12-17, siguiendo
 redirecciones, para comprobar que responde y adónde lleva. Así la

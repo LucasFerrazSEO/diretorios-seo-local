@@ -12,7 +12,7 @@ home services and more). Each one has a link, pricing model (free,
 freemium, paid, commission), listing type (manual, claim, automatic,
 official record, editorial), a priority from 1 to 3 and a short note. There
 are also sections for the **United States, United Kingdom, Spain, Portugal,
-Mexico, Argentina and Chile**, for Brazilians with a business there, one for
+Mexico, Argentina, Chile, Germany, France, Italy, Canada, Japan and Paraguay**, for Brazilians with a business there, one for
 **blog directories**, and a list of the sites that were evaluated and left
 out, with the reason.
 
@@ -22,10 +22,10 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 
 | | |
 |---|---|
-| What it is | Curated list of directories for local citations (NAP) of businesses in Brazil, with US, UK, Spain, Portugal, Mexico, Argentina and Chile sections, plus blog directories |
+| What it is | Curated list of directories for local citations (NAP) of businesses in Brazil, with US, UK, Spain, Portugal, Mexico, Argentina, Chile, Germany, France, Italy, Canada, Japan and Paraguay sections, plus blog directories |
 | Who it is for | Local SEO professionals, agencies and business owners who need to list a business in the right places |
 | Problem it solves | Knowing which directories are worth a listing, where to start, what they cost and which ones went offline or became something else |
-| What it includes | 220 directories in tables by category: 93 in Brazil, 29 in the US, 29 in the UK, 18 in Spain, 15 in Portugal, 11 in Mexico, 9 in Argentina, 9 in Chile and 7 for blogs, with the same content in CSV and JSON |
+| What it includes | 326 directories in tables by category: 93 in Brazil, 29 in the US, 29 in the UK, 23 in Germany, 23 in Canada, 22 in France, 19 in Italy, 18 in Spain, 15 in Portugal, 14 in Japan, 11 in Mexico, 9 in Argentina, 9 in Chile, 5 in Paraguay and 7 for blogs, with the same content in CSV and JSON |
 | Content language | Brazilian Portuguese, with English and Spanish versions |
 | Related surfaces | Google Maps, Google Business Profile, Bing Places, Apple Maps, AI Overviews, AI Mode, ChatGPT, Gemini, Copilot |
 | Limitations | Pricing changes, and a URL that answered when checked does not prove sign-up is open. See [Limitations](#limitations) |
@@ -61,6 +61,12 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
   - [Argentina](#argentina)
   - [Chile](#chile)
   - [United Kingdom](#united-kingdom)
+  - [Germany](#germany)
+  - [France](#france)
+  - [Italy](#italy)
+  - [Canada](#canada)
+  - [Japan](#japan)
+  - [Paraguay](#paraguay)
 - [Blog directories](#blog-directories)
 - [Evaluated and left out](#evaluated-and-left-out)
 - [Consistent NAP](#consistent-nap)
@@ -106,8 +112,20 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Chile: niche | 5 |
 | United Kingdom: general | 16 |
 | United Kingdom: niche | 13 |
+| Germany: general | 14 |
+| Germany: niche | 9 |
+| France: general | 13 |
+| France: niche | 9 |
+| Italy: general | 9 |
+| Italy: niche | 10 |
+| Canada: general | 16 |
+| Canada: niche | 7 |
+| Japan: general | 4 |
+| Japan: niche | 10 |
+| Paraguay: general | 3 |
+| Paraguay: niche | 2 |
 | Blog directories | 7 |
-| **Total** | **220** |
+| **Total** | **326** |
 <!-- END:summary -->
 
 ## How to read the tables
@@ -576,6 +594,212 @@ For Brazilian businesses that serve or have a branch in these countries. The gen
 | [Zoopla](https://www.zoopla.co.uk/) | Paid | Manual | 2 | UK property portal. |
 <!-- END:uk-niche -->
 
+### Germany
+
+#### General (Germany)
+
+<!-- BEGIN:de-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Das Örtliche](https://www.dasoertliche.de/) | Freemium | Manual | 1 | Widely used German local phone directory. |
+| [Gelbe Seiten](https://www.gelbeseiten.de/) | Freemium | Manual | 1 | Germany's Yellow Pages. The old GoYellow redirects here. |
+| [11880.com](https://www.11880.com/) | Freemium | Manual | 2 | Formerly klicktel. Guide with reviews. |
+| [Das Telefonbuch](https://www.dastelefonbuch.de/) | Freemium | Manual | 2 | German national phone directory. |
+| [Europages (Alemanha)](https://www.europages.de/) | Freemium | Manual | 2 | European B2B directory of suppliers and manufacturers. |
+| [ProvenExpert (Alemanha)](https://www.provenexpert.com/de-de/) | Freemium | Manual | 2 | Review profile, widely used in Germany. |
+| [Yelp Deutschland](https://www.yelp.de/) | Freemium | Claim | 2 | Local Yelp site. Free profile, paid ads. |
+| [Cylex Deutschland](https://web2.cylex.de/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [golocal](https://www.golocal.de/) | Free | Manual | 3 | Local recommendations with reviews. |
+| [Hotfrog Deutschland](https://www.hotfrog.de/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+| [KennstDuEinen](https://www.kennstdueinen.de/) | Freemium | Manual | 3 | Directory with customer reviews. |
+| [Stadtbranchenbuch](https://www.stadtbranchenbuch.com/) | Free | Manual | 3 | Business guide by city. |
+| [wer kennt den BESTEN](https://www.werkenntdenbesten.de/) | Free | Automatic | 3 | Aggregates reviews from other portals. |
+| [YellowMap](https://www.yellowmap.de/) | Free | Manual | 3 | Business guide with map. |
+<!-- END:de-general -->
+
+#### Niche (Germany)
+
+<!-- BEGIN:de-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [anwalt.de](https://www.anwalt.de/) | Freemium | Manual | 1 | Lawyer directory with reviews. |
+| [Bundesweites Amtliches Anwaltsverzeichnis (BRAK)](https://bravsearch.bea-brak.de/bravsearch/) | Free (official) | Official record | 1 | Official register of lawyers in Germany. |
+| [Doctolib Deutschland](https://www.doctolib.de/) | Paid | Manual | 1 | Online booking for doctors, with public profile. |
+| [ImmoScout24](https://www.immobilienscout24.de/) | Paid | Manual | 1 | Germany's main property portal. |
+| [jameda](https://www.jameda.de/) | Freemium | Claim | 1 | Germany's main doctor review portal. |
+| [Tripadvisor Deutschland](https://www.tripadvisor.de/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [immowelt](https://www.immowelt.de/) | Paid | Manual | 2 | German property portal. |
+| [MyHammer](https://www.my-hammer.de/) | Paid | Manual | 2 | Trades and renovation, pay per request. |
+| [Treatwell Deutschland](https://www.treatwell.de/) | Commission | Manual | 2 | Salon and beauty booking. |
+<!-- END:de-niche -->
+
+### France
+
+#### General (France)
+
+<!-- BEGIN:fr-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Annuaire des Entreprises (data.gouv.fr)](https://annuaire-entreprises.data.gouv.fr/) | Free (official) | Official record | 1 | Official company data (SIREN, SIRET, address). Your NAP should match it. |
+| [PagesJaunes](https://www.pagesjaunes.fr/) | Freemium | Manual | 1 | France's Yellow Pages, the country's most used guide. |
+| [118000.fr](https://www.118000.fr/) | Freemium | Manual | 2 | Business and professional phone directory. |
+| [Europages (França)](https://www.europages.fr/) | Freemium | Manual | 2 | European B2B directory of suppliers and manufacturers. |
+| [Kompass France](https://fr.kompass.com/) | Freemium | Manual | 2 | International B2B directory with a French section. |
+| [Yelp France](https://www.yelp.fr/) | Freemium | Claim | 2 | Local Yelp site. Free profile, paid ads. |
+| [Cylex France](https://www.cylex-locale.fr/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [Hotfrog France](https://www.hotfrog.fr/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+| [Jaccede](https://www.jaccede.com/) | Free | Manual | 3 | Collaborative guide to place accessibility. |
+| [L'Annuaire](https://www.lannuaire.fr/) | Free | Manual | 3 | In Whitespark's top list for the country. |
+| [Manageo](https://www.manageo.fr/) | Freemium | Automatic | 3 | Company data (SIRET, accounts). Automatic listing. |
+| [MisterWhat France](https://www.misterwhat.fr/) | Free | Automatic | 3 | Automatic listing. Check the data. |
+| [Opendi France](https://www.opendi.fr/) | Freemium | Manual | 3 | In Whitespark's top list for the country. |
+<!-- END:fr-general -->
+
+#### Niche (France)
+
+<!-- BEGIN:fr-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Annuaire des avocats de France (CNB)](https://cnb.avocat.fr/annuaire-des-avocats-de-france) | Free (official) | Official record | 1 | National register of lawyers in France. |
+| [Doctolib](https://www.doctolib.fr/) | Paid | Manual | 1 | France's main online health booking platform. |
+| [SeLoger](https://www.seloger.com/) | Paid | Manual | 1 | France's main property portal. |
+| [TheFork France](https://www.thefork.fr/) | Commission | Manual | 1 | Restaurant bookings. TheFork started in France (LaFourchette). |
+| [Tripadvisor France](https://www.tripadvisor.fr/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [leboncoin](https://www.leboncoin.fr/) | Freemium | Manual | 2 | Classifieds with a professional seller page. |
+| [Mariages.net](https://www.mariages.net/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+| [Travaux.com](https://www.travaux.com/) | Paid | Manual | 2 | Trades and renovation, pay per request. |
+| [StarOfService](https://www.starofservice.com/) | Paid | Manual | 3 | Home and professional services. Pay per request. |
+<!-- END:fr-niche -->
+
+### Italy
+
+#### General (Italy)
+
+<!-- BEGIN:it-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [PagineGialle](https://www.paginegialle.it/) | Freemium | Manual | 1 | Italy's Yellow Pages. |
+| [Registro Imprese](https://www.registroimprese.it/) | Free (official) | Official record | 1 | Official chamber of commerce register. Your NAP should match it. |
+| [Europages (Itália)](https://www.europages.it/) | Freemium | Manual | 2 | European B2B directory of suppliers and manufacturers. |
+| [Virgilio](https://www.virgilio.it/) | Freemium | Manual | 2 | Italiaonline portal, same group as PagineGialle. |
+| [Yelp Italia](https://www.yelp.it/) | Freemium | Claim | 2 | Local Yelp site. Free profile, paid ads. |
+| [Cylex Italia](https://www.cylex-italia.it/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [Hotfrog Italia](https://www.hotfrog.it/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+| [MisterImprese](https://www.misterimprese.it/) | Free | Automatic | 3 | Automatic listing. Check the data. |
+| [Opendi Italia](https://www.opendi.it/) | Freemium | Manual | 3 | In Whitespark's top list for the country. |
+<!-- END:it-general -->
+
+#### Niche (Italy)
+
+<!-- BEGIN:it-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Consiglio Nazionale Forense (Albo avvocati)](https://www.consiglionazionaleforense.it/) | Free (official) | Official record | 1 | National bar council, with the official register. |
+| [Immobiliare.it](https://www.immobiliare.it/) | Paid | Manual | 1 | Italy's main property portal. |
+| [MioDottore](https://www.miodottore.it/) | Freemium | Claim | 1 | Doctoralia's Italian site. Free profile, paid booking and promotion. |
+| [TheFork Italia](https://www.thefork.it/) | Commission | Manual | 1 | Restaurant bookings. |
+| [Tripadvisor Italia](https://www.tripadvisor.it/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [idealista Italia](https://www.idealista.it/) | Paid | Manual | 2 | Property portal. |
+| [iDoctors](https://www.idoctors.it/) | Paid | Manual | 2 | Online doctor booking. |
+| [Instapro](https://www.instapro.it/) | Paid | Manual | 2 | Trades and renovation, pay per request. |
+| [Matrimonio.com](https://www.matrimonio.com/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+| [ProntoPro](https://www.prontopro.it/) | Paid | Manual | 2 | Home and professional services. Pay per request. |
+<!-- END:it-niche -->
+
+### Canada
+
+#### General (Canada)
+
+<!-- BEGIN:ca-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Better Business Bureau (Canadá)](https://www.bbb.org/ca) | Freemium | Manual | 1 | Free profile, paid accreditation. Trust signal. |
+| [Corporations Canada](https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html) | Free (official) | Official record | 1 | Federal corporations register. Provincial companies are in the province's register. |
+| [YellowPages.ca](https://www.yellowpages.ca/) | Freemium | Manual | 1 | Canada's Yellow Pages (English and French). |
+| [Yelp Canada](https://www.yelp.ca/) | Freemium | Claim | 1 | Local Yelp site. Free profile, paid ads. |
+| [n49 (Canadá)](https://www.n49.com/) | Free | Manual | 2 | Canadian directory with reviews. |
+| [CanadianPlanet](https://www.canadianplanet.net/) | Free | Manual | 3 | Free listing. |
+| [Cylex Canada](https://www.cylex-canada.ca/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [Find-Open](https://www.find-open.com/) | Free | Automatic | 3 | Opening hours. Automatic listing. |
+| [Fyple Canada](https://www.fyple.ca/) | Free | Manual | 3 | Free listing. |
+| [GoldBook](https://www.goldbook.ca/) | Free | Manual | 3 | In Whitespark's top list for the country. |
+| [Hotfrog Canada](https://www.hotfrog.ca/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+| [Lacartes](https://www.lacartes.com/) | Free | Manual | 3 | Free listing. |
+| [MapQuest](https://www.mapquest.com/) | Free | Claim | 3 | Map still used in North America. |
+| [MisterWhat Canada](https://ca.misterwhat.com/) | Free | Automatic | 3 | Automatic listing. Check the data. |
+| [MySheriff](https://mysheriff.ca/) | Free | Manual | 3 | Free listing. |
+| [Opendi Canada](https://www.opendi.ca/) | Freemium | Manual | 3 | In Whitespark's top list for the country. |
+<!-- END:ca-general -->
+
+#### Niche (Canada)
+
+<!-- BEGIN:ca-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [HomeStars](https://homestars.com/) | Paid | Manual | 1 | Home services with reviews. Paid membership. |
+| [Law Society of Ontario](https://lso.ca/) | Free (official) | Official record | 1 | Official lawyer directory for Ontario. Each province has its own law society. |
+| [RateMDs](https://www.ratemds.com/) | Freemium | Claim | 1 | Doctor and dentist reviews. |
+| [REALTOR.ca](https://www.realtor.ca/) | Partners only | Official record | 1 | Realtor association portal. CREA members only. |
+| [Tripadvisor Canada](https://www.tripadvisor.ca/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [OpenTable Canada](https://www.opentable.ca/) | Paid | Manual | 2 | Restaurant bookings. |
+| [WeddingWire Canada](https://www.weddingwire.ca/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+<!-- END:ca-niche -->
+
+### Japan
+
+Japan has its own platforms, in Japanese. Most of them block automated access, so they were checked by name and by the sources in [Method](#method). Yahoo! Loco, once a reference, has been shut down.
+
+#### General (Japan)
+
+<!-- BEGIN:jp-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [iタウンページ (iTownpage, NTT)](https://itp.ne.jp/) | Freemium | Manual | 1 | NTT's official phone directory, Japan's most traditional local database. |
+| [エキテン (Ekiten)](https://www.ekiten.jp/) | Freemium | Claim | 1 | Store and service guide with reviews. |
+| [法人番号公表サイト (Corporate Number, NTA)](https://www.houjin-bangou.nta.go.jp/) | Free (official) | Official record | 1 | Official corporate number register. Name and address should match your NAP. |
+| [Yelp Japan](https://www.yelp.co.jp/) | Freemium | Claim | 3 | Local Yelp site. Free profile, paid ads. |
+<!-- END:jp-general -->
+
+#### Niche (Japan)
+
+<!-- BEGIN:jp-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [SUUMO](https://suumo.jp/) | Paid | Manual | 1 | Japan's main property portal. |
+| [ホットペッパーグルメ (Hot Pepper Gourmet)](https://www.hotpepper.jp/) | Paid | Manual | 1 | Restaurants, with bookings. |
+| [ホットペッパービューティー (Hot Pepper Beauty)](https://beauty.hotpepper.jp/) | Paid | Manual | 1 | Japan's main salon and beauty booking site. |
+| [弁護士ドットコム (Bengo4.com)](https://www.bengo4.com/) | Freemium | Manual | 1 | Japan's main lawyer directory. |
+| [食べログ (Tabelog)](https://tabelog.com/) | Freemium | Claim | 1 | Japan's main restaurant guide. |
+| [Caloo](https://caloo.jp/) | Free | Automatic | 2 | Hospital and clinic reviews. |
+| [LIFULL HOME'S](https://www.homes.co.jp/) | Paid | Manual | 2 | Japanese property portal. |
+| [Retty](https://retty.me/) | Freemium | Claim | 2 | Restaurants with reviews by named users. |
+| [Tripadvisor Japan](https://www.tripadvisor.jp/) | Freemium | Claim | 2 | Restaurants, hotels and tours. Claim the listing. |
+| [病院なび (Byoinnavi)](https://byoinnavi.jp/) | Freemium | Claim | 2 | Hospital and clinic guide. |
+<!-- END:jp-niche -->
+
+### Paraguay
+
+Paraguay has almost no active local guide of its own: the Paraguayan yellow pages and phone guide domains no longer resolve. There, the global platforms (Google, Bing, Apple, Facebook) carry most of the weight, plus the official records below.
+
+#### General (Paraguay)
+
+<!-- BEGIN:py-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [DNIT (antiga SET), consulta de RUC](https://www.dnit.gov.py/) | Free (official) | Official record | 1 | Official tax register (RUC). The former SET redirects to DNIT. |
+| [Cybo (Paraguai)](https://www.cybo.com/PY/) | Free | Claim | 2 | Automatically built global directory with a Paraguay section. Claim and correct. |
+| [Infobel (Paraguai)](https://www.infobel.com/es/paraguay) | Free | Automatic | 3 | International directory with a Paraguay section. |
+<!-- END:py-general -->
+
+#### Niche (Paraguay)
+
+<!-- BEGIN:py-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Corte Suprema de Justicia (matrícula de abogados)](https://www.pj.gov.py/) | Free (official) | Official record | 1 | Lawyers are licensed by the Supreme Court. |
+| [InfoCasas Paraguay](https://www.infocasas.com.py/) | Paid | Manual | 1 | Paraguay's main property portal. |
+<!-- END:py-niche -->
+
 ## Blog directories
 
 For blogs, NAP citations matter little: what counts is being found by readers and by people who build reference lists. The research found no blog directory in Portuguese or Spanish that is still active; the ones that existed are in [Evaluated and left out](#evaluated-and-left-out). Avoid sites that sell hundreds of "blog submissions": Google may read that as a link scheme.
@@ -622,6 +846,11 @@ list, with the reason. Use it to avoid wasting time on them.
 | Cédula Profesional (SEP, México), RNPI (Superintendencia de Salud, Chile) | Official registers that did not connect from Brazil. They may block access from abroad; check from inside the country. |
 | Bloglovin, Technorati, BlogCatalog, Blog Directory (blogdirectory.ws), Alltop | Bloglovin shows "coming soon", Technorati is no longer a blog directory, BlogCatalog has an invalid certificate, blogdirectory.ws returns 500 and Alltop became AI news curation. |
 | Achei no Brasil, Blogs Brasil, TopBlog, blogs.com.br, Blogs.pt, Bitácoras, Blogs Mexicanos | Portuguese and Spanish blog directories that are offline, for sale, empty or now another site. |
+| GoYellow, Ourbis | GoYellow redirects to Gelbe Seiten; Ourbis announces it is shutting down. |
+| Yahoo! ロコ (Yahoo! Loco), goo | Yahoo! Loco shows an end-of-service notice; goo does not resolve. |
+| local.fr, websites.ca, FoundLocally, CanadaOne, FindHere | Old Whitespark sources that are now web agencies, a content site or a page with no directory. |
+| Gurunavi, Handelsregister, OpenTable Deutschland, ProfileCanada, TheBlurb | Did not respond when checked, not even in a browser, or have an invalid certificate. Some may block access from abroad. |
+| Páginas Amarillas Paraguay, Guía Telefónica PY, Doctoralia PY, Tripadvisor PY, Cylex PY, Hotfrog PY, Clasipar, Hendyla | Paraguayan domains that do not resolve, have an invalid certificate or became online stores (Hendyla redirects to Umarket). Paraguay has almost no active local guide of its own. |
 <!-- END:excluded -->
 
 ## Consistent NAP
@@ -709,7 +938,7 @@ A directory enters the list only if all of this is true:
    businesses, it feeds data to other services or it confirms a
    professional registration.
 
-The starting sources were Whitespark's citation lists for Brazil, Spain and the UK (Portugal, Mexico, Argentina and Chile have no list there), research
+The starting sources were Whitespark's citation lists for Brazil, Spain, the UK, Germany, France, Italy and Canada (Portugal, Mexico, Argentina, Chile, Japan and Paraguay have no list there), research
 by niche and two lists sent by the author, one for Brazil and one for the
 US. Each URL was opened by script on 2026-12-17, following redirects, to
 check that it answers and where it leads. That is how the research found,

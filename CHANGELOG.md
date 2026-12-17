@@ -6,6 +6,18 @@ All notable changes to this project are documented here. The format follows
 fixes, minor for new directories or categories, major for changed ids or
 file formats.
 
+## [1.3.0] - 2026-12-17
+
+### Added
+
+- Sections for Germany (23), France (22), Italy (19), Canada (23),
+  Japan (14) and Paraguay (5), each split into general and niche, for
+  326 directories. These are the countries served by Lucas Ferraz SEO that
+  the list did not cover yet.
+- Five more groups of sites evaluated and left out, including Yahoo! Loco
+  (shut down), GoYellow and Ourbis, old Whitespark sources that are now
+  agencies, and Paraguayan domains that no longer resolve.
+
 ## [1.2.0] - 2026-12-17
 
 ### Added

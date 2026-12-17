@@ -31,7 +31,7 @@ READMES = {"en": ROOT / "README.md", "pt": ROOT / "README.pt-BR.md", "es": ROOT 
 PRICING = {"free", "freemium", "paid", "commission", "partner", "official"}
 LISTING = {"manual", "claim", "automatic", "official", "editorial"}
 GROUPS = {"general", "niche"}
-COUNTRIES = {"BR", "US", "ES", "PT", "MX", "AR", "CL", "GB", "INTL"}
+COUNTRIES = {"BR", "US", "ES", "PT", "MX", "AR", "CL", "GB", "DE", "FR", "IT", "CA", "JP", "PY", "INTL"}
 REQUIRED = ("id", "name", "url", "country", "group", "category", "pricing", "listing", "priority", "notes")
 
 LABELS = {
