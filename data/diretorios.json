@@ -70,6 +70,71 @@
       "en": "United States: niche",
       "pt": "Estados Unidos: nicho",
       "es": "Estados Unidos: nicho"
+    },
+    "es-general": {
+      "en": "Spain: general",
+      "pt": "Espanha: gerais",
+      "es": "España: generales"
+    },
+    "es-niche": {
+      "en": "Spain: niche",
+      "pt": "Espanha: nicho",
+      "es": "España: nicho"
+    },
+    "pt-general": {
+      "en": "Portugal: general",
+      "pt": "Portugal: gerais",
+      "es": "Portugal: generales"
+    },
+    "pt-niche": {
+      "en": "Portugal: niche",
+      "pt": "Portugal: nicho",
+      "es": "Portugal: nicho"
+    },
+    "mx-general": {
+      "en": "Mexico: general",
+      "pt": "México: gerais",
+      "es": "México: generales"
+    },
+    "mx-niche": {
+      "en": "Mexico: niche",
+      "pt": "México: nicho",
+      "es": "México: nicho"
+    },
+    "ar-general": {
+      "en": "Argentina: general",
+      "pt": "Argentina: gerais",
+      "es": "Argentina: generales"
+    },
+    "ar-niche": {
+      "en": "Argentina: niche",
+      "pt": "Argentina: nicho",
+      "es": "Argentina: nicho"
+    },
+    "cl-general": {
+      "en": "Chile: general",
+      "pt": "Chile: gerais",
+      "es": "Chile: generales"
+    },
+    "cl-niche": {
+      "en": "Chile: niche",
+      "pt": "Chile: nicho",
+      "es": "Chile: nicho"
+    },
+    "uk-general": {
+      "en": "United Kingdom: general",
+      "pt": "Reino Unido: gerais",
+      "es": "Reino Unido: generales"
+    },
+    "uk-niche": {
+      "en": "United Kingdom: niche",
+      "pt": "Reino Unido: nicho",
+      "es": "Reino Unido: nicho"
+    },
+    "blogs": {
+      "en": "Blog directories",
+      "pt": "Diretórios para blogs",
+      "es": "Directorios para blogs"
     }
   },
   "directories": [
@@ -2024,6 +2089,1574 @@
         "en": "Same directory as in the Brazil section, also covering the US and Mexico: indexable profile, followed link and facts with official sources.",
         "es": "El mismo directorio de la sección Brasil, que también cubre EE. UU. y México: perfil indexable, enlace sin nofollow y datos con fuente oficial."
       }
+    },
+    {
+      "id": "paginas-amarillas-es",
+      "name": "Páginas Amarillas (Espanha)",
+      "url": "https://www.paginasamarillas.es/",
+      "country": "ES",
+      "group": "general",
+      "category": "es-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Guia de empresas mais conhecido da Espanha. Top 4 do Whitespark.",
+        "en": "Spain's best-known business guide. Top 4 in Whitespark.",
+        "es": "La guía de empresas más conocida de España. Top 4 de Whitespark."
+      }
+    },
+    {
+      "id": "yelp-es",
+      "name": "Yelp España",
+      "url": "https://www.yelp.es/",
+      "country": "ES",
+      "group": "general",
+      "category": "es-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Yelp local. Perfil grátis, anúncio pago.",
+        "en": "Local Yelp site. Free profile, paid ads.",
+        "es": "Yelp local. Perfil gratis, anuncios de pago."
+      }
+    },
+    {
+      "id": "europages-es",
+      "name": "Europages",
+      "url": "https://www.europages.es/",
+      "country": "ES",
+      "group": "general",
+      "category": "es-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório B2B europeu de fornecedores e fabricantes.",
+        "en": "European B2B directory of suppliers and manufacturers.",
+        "es": "Directorio B2B europeo de proveedores y fabricantes."
+      }
+    },
+    {
+      "id": "einforma-es",
+      "name": "eInforma",
+      "url": "https://www.einforma.com/",
+      "country": "ES",
+      "group": "general",
+      "category": "es-general",
+      "pricing": "freemium",
+      "listing": "automatic",
+      "priority": 2,
+      "notes": {
+        "pt": "Dados do registro mercantil espanhol. Ficha automática; confira os dados.",
+        "en": "Spanish company registry data. Automatic listing; check the data.",
+        "es": "Datos del registro mercantil. Ficha automática; revisa los datos."
+      }
+    },
+    {
+      "id": "informa-es",
+      "name": "Informa D&B",
+      "url": "https://www.informa.es/",
+      "country": "ES",
+      "group": "general",
+      "category": "es-general",
+      "pricing": "paid",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Base de informação empresarial. Top 15 do Whitespark.",
+        "en": "Business information database. Whitespark top 15.",
+        "es": "Base de información empresarial. Top 15 de Whitespark."
+      }
+    },
+    {
+      "id": "cylex-es",
+      "name": "Cylex España",
+      "url": "https://www.cylex.es/",
+      "country": "ES",
+      "group": "general",
+      "category": "es-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "opendi-es",
+      "name": "Opendi España",
+      "url": "https://www.opendi.es/",
+      "country": "ES",
+      "group": "general",
+      "category": "es-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Está no top 15 do Whitespark para o país.",
+        "en": "In Whitespark's top 15 for the country.",
+        "es": "Está en el top 15 de Whitespark para el país."
+      }
+    },
+    {
+      "id": "hotfrog-es",
+      "name": "Hotfrog España",
+      "url": "https://www.hotfrog.es/",
+      "country": "ES",
+      "group": "general",
+      "category": "es-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "doctoralia-es",
+      "name": "Doctoralia España",
+      "url": "https://www.doctoralia.es/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Perfil grátis, agenda e destaque pagos. Mesma empresa da Doctoralia Brasil.",
+        "en": "Free profile, paid booking and promotion. Same company as Doctoralia Brazil.",
+        "es": "Perfil gratis, agenda y destacado de pago. Misma empresa que Doctoralia Brasil."
+      }
+    },
+    {
+      "id": "censo-letrados-es",
+      "name": "Censo de Letrados (Consejo General de la Abogacía)",
+      "url": "https://www.abogacia.es/servicios/ciudadanos/censo-de-letrados/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro oficial de advogados na Espanha.",
+        "en": "Official register of lawyers in Spain.",
+        "es": "Registro oficial de abogados en España."
+      }
+    },
+    {
+      "id": "top-doctors-es",
+      "name": "Top Doctors España",
+      "url": "https://www.topdoctors.es/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "paid",
+      "listing": "editorial",
+      "priority": 2,
+      "notes": {
+        "pt": "Médicos selecionados, com perfil e agenda.",
+        "en": "Selected doctors, with profile and booking.",
+        "es": "Médicos seleccionados, con perfil y agenda."
+      }
+    },
+    {
+      "id": "habitissimo-es",
+      "name": "Habitissimo España",
+      "url": "https://www.habitissimo.es/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Reformas e serviços para casa. Segue ativo na Espanha.",
+        "en": "Renovation and home services. Still active in Spain.",
+        "es": "Reformas y servicios para el hogar. Sigue activo en España."
+      }
+    },
+    {
+      "id": "cronoshare",
+      "name": "Cronoshare",
+      "url": "https://www.cronoshare.com/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Profissionais de serviço pagam para responder pedidos.",
+        "en": "Service pros pay to answer requests.",
+        "es": "Los profesionales pagan para responder pedidos."
+      }
+    },
+    {
+      "id": "idealista-es",
+      "name": "idealista",
+      "url": "https://www.idealista.com/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário da Espanha.",
+        "en": "Spain's main property portal.",
+        "es": "Principal portal inmobiliario de España."
+      }
+    },
+    {
+      "id": "fotocasa",
+      "name": "Fotocasa",
+      "url": "https://www.fotocasa.es/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário com página da imobiliária.",
+        "en": "Property portal with agency page.",
+        "es": "Portal inmobiliario con página de la inmobiliaria."
+      }
+    },
+    {
+      "id": "thefork-es",
+      "name": "TheFork España",
+      "url": "https://www.thefork.es/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Reservas de restaurante.",
+        "en": "Restaurant bookings.",
+        "es": "Reservas de restaurantes."
+      }
+    },
+    {
+      "id": "tripadvisor-es",
+      "name": "Tripadvisor España",
+      "url": "https://www.tripadvisor.es/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "bodas-net",
+      "name": "Bodas.net",
+      "url": "https://www.bodas.net/",
+      "country": "ES",
+      "group": "niche",
+      "category": "es-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "pai-pt",
+      "name": "PAI (Páginas Amarelas)",
+      "url": "https://www.pai.pt/",
+      "country": "PT",
+      "group": "general",
+      "category": "pt-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Páginas Amarelas de Portugal.",
+        "en": "Portugal's Yellow Pages.",
+        "es": "Páginas Amarillas de Portugal."
+      }
+    },
+    {
+      "id": "portal-da-queixa",
+      "name": "Portal da Queixa",
+      "url": "https://portaldaqueixa.com/",
+      "country": "PT",
+      "group": "general",
+      "category": "pt-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Equivalente ao Reclame Aqui em Portugal.",
+        "en": "Portugal's equivalent of Reclame Aqui.",
+        "es": "El equivalente de Reclame Aqui en Portugal."
+      }
+    },
+    {
+      "id": "livro-reclamacoes",
+      "name": "Livro de Reclamações",
+      "url": "https://www.livroreclamacoes.pt/",
+      "country": "PT",
+      "group": "general",
+      "category": "pt-general",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 2,
+      "notes": {
+        "pt": "Livro de reclamações eletrónico oficial, obrigatório para muitos negócios.",
+        "en": "Official electronic complaints book, mandatory for many businesses.",
+        "es": "Libro de reclamaciones electrónico oficial, obligatorio para muchos negocios."
+      }
+    },
+    {
+      "id": "racius",
+      "name": "Racius",
+      "url": "https://www.racius.com/",
+      "country": "PT",
+      "group": "general",
+      "category": "pt-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 2,
+      "notes": {
+        "pt": "Dados empresariais públicos de Portugal. Ficha automática.",
+        "en": "Portuguese public business data. Automatic listing.",
+        "es": "Datos empresariales públicos de Portugal. Ficha automática."
+      }
+    },
+    {
+      "id": "einforma-pt",
+      "name": "eInforma Portugal",
+      "url": "https://www.einforma.pt/",
+      "country": "PT",
+      "group": "general",
+      "category": "pt-general",
+      "pricing": "freemium",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Dados empresariais. Ficha automática.",
+        "en": "Business data. Automatic listing.",
+        "es": "Datos empresariales. Ficha automática."
+      }
+    },
+    {
+      "id": "cylex-pt",
+      "name": "Cylex Portugal",
+      "url": "https://www.cylex.pt/",
+      "country": "PT",
+      "group": "general",
+      "category": "pt-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "hotfrog-pt",
+      "name": "Hotfrog Portugal",
+      "url": "https://www.hotfrog.pt/",
+      "country": "PT",
+      "group": "general",
+      "category": "pt-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "ordem-advogados-pt",
+      "name": "Ordem dos Advogados",
+      "url": "https://portal.oa.pt/",
+      "country": "PT",
+      "group": "niche",
+      "category": "pt-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro oficial de advogados em Portugal.",
+        "en": "Official register of lawyers in Portugal.",
+        "es": "Registro oficial de abogados en Portugal."
+      }
+    },
+    {
+      "id": "zaask",
+      "name": "Zaask",
+      "url": "https://www.zaask.pt/",
+      "country": "PT",
+      "group": "niche",
+      "category": "pt-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Serviços para casa e profissionais. Pago por pedido.",
+        "en": "Home and professional services. Pay per request.",
+        "es": "Servicios para el hogar y profesionales. Pago por pedido."
+      }
+    },
+    {
+      "id": "fixando",
+      "name": "Fixando",
+      "url": "https://www.fixando.pt/",
+      "country": "PT",
+      "group": "niche",
+      "category": "pt-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Serviços para casa e profissionais. Pago por pedido.",
+        "en": "Home and professional services. Pay per request.",
+        "es": "Servicios para el hogar y profesionales. Pago por pedido."
+      }
+    },
+    {
+      "id": "idealista-pt",
+      "name": "idealista Portugal",
+      "url": "https://www.idealista.pt/",
+      "country": "PT",
+      "group": "niche",
+      "category": "pt-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário de Portugal.",
+        "en": "Portugal's main property portal.",
+        "es": "Principal portal inmobiliario de Portugal."
+      }
+    },
+    {
+      "id": "imovirtual",
+      "name": "Imovirtual",
+      "url": "https://www.imovirtual.com/",
+      "country": "PT",
+      "group": "niche",
+      "category": "pt-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário português.",
+        "en": "Portuguese property portal.",
+        "es": "Portal inmobiliario portugués."
+      }
+    },
+    {
+      "id": "thefork-pt",
+      "name": "TheFork Portugal",
+      "url": "https://www.thefork.pt/",
+      "country": "PT",
+      "group": "niche",
+      "category": "pt-niche",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Reservas de restaurante.",
+        "en": "Restaurant bookings.",
+        "es": "Reservas de restaurantes."
+      }
+    },
+    {
+      "id": "tripadvisor-pt",
+      "name": "Tripadvisor Portugal",
+      "url": "https://www.tripadvisor.pt/",
+      "country": "PT",
+      "group": "niche",
+      "category": "pt-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "casamentos-pt",
+      "name": "Casamentos.pt",
+      "url": "https://www.casamentos.pt/",
+      "country": "PT",
+      "group": "niche",
+      "category": "pt-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "seccion-amarilla",
+      "name": "Sección Amarilla",
+      "url": "https://www.seccionamarilla.com.mx/",
+      "country": "MX",
+      "group": "general",
+      "category": "mx-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Guia de empresas tradicional do México.",
+        "en": "Mexico's traditional business guide.",
+        "es": "La guía de negocios tradicional de México."
+      }
+    },
+    {
+      "id": "entitymark-mx",
+      "name": "EntityMark (México)",
+      "url": "https://entitymark.com/",
+      "country": "MX",
+      "group": "general",
+      "category": "mx-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Mesmo diretório das seções Brasil e EUA: perfil indexável, link sem nofollow e dados com fonte oficial.",
+        "en": "Same directory as in the Brazil and US sections: indexable profile, followed link and facts with official sources.",
+        "es": "El mismo directorio de las secciones Brasil y EE. UU.: perfil indexable, enlace sin nofollow y datos con fuente oficial."
+      }
+    },
+    {
+      "id": "profeco-buro",
+      "name": "Buró Comercial (PROFECO)",
+      "url": "https://burocomercial.profeco.gob.mx/",
+      "country": "MX",
+      "group": "general",
+      "category": "mx-general",
+      "pricing": "official",
+      "listing": "automatic",
+      "priority": 2,
+      "notes": {
+        "pt": "Histórico oficial de queixas de consumidores contra empresas.",
+        "en": "Official record of consumer complaints against businesses.",
+        "es": "Registro oficial de quejas de consumidores contra empresas."
+      }
+    },
+    {
+      "id": "yelp-mx",
+      "name": "Yelp México",
+      "url": "https://www.yelp.com.mx/",
+      "country": "MX",
+      "group": "general",
+      "category": "mx-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 3,
+      "notes": {
+        "pt": "Yelp local. Perfil grátis, anúncio pago.",
+        "en": "Local Yelp site. Free profile, paid ads.",
+        "es": "Yelp local. Perfil gratis, anuncios de pago."
+      }
+    },
+    {
+      "id": "cylex-mx",
+      "name": "Cylex México",
+      "url": "https://www.cylex.mx/",
+      "country": "MX",
+      "group": "general",
+      "category": "mx-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "hotfrog-mx",
+      "name": "Hotfrog México",
+      "url": "https://www.hotfrog.com.mx/",
+      "country": "MX",
+      "group": "general",
+      "category": "mx-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "doctoralia-mx",
+      "name": "Doctoralia México",
+      "url": "https://www.doctoralia.com.mx/",
+      "country": "MX",
+      "group": "niche",
+      "category": "mx-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Perfil grátis, agenda e destaque pagos. Mesma empresa da Doctoralia Brasil.",
+        "en": "Free profile, paid booking and promotion. Same company as Doctoralia Brazil.",
+        "es": "Perfil gratis, agenda y destacado de pago. Misma empresa que Doctoralia Brasil."
+      }
+    },
+    {
+      "id": "inmuebles24",
+      "name": "Inmuebles24",
+      "url": "https://www.inmuebles24.com/",
+      "country": "MX",
+      "group": "niche",
+      "category": "mx-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário do México.",
+        "en": "Mexico's main property portal.",
+        "es": "Principal portal inmobiliario de México."
+      }
+    },
+    {
+      "id": "vivanuncios",
+      "name": "Vivanuncios",
+      "url": "https://www.vivanuncios.com.mx/",
+      "country": "MX",
+      "group": "niche",
+      "category": "mx-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Classificados de imóveis e serviços.",
+        "en": "Property and service classifieds.",
+        "es": "Clasificados de inmuebles y servicios."
+      }
+    },
+    {
+      "id": "tripadvisor-mx",
+      "name": "Tripadvisor México",
+      "url": "https://www.tripadvisor.com.mx/",
+      "country": "MX",
+      "group": "niche",
+      "category": "mx-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "bodas-mx",
+      "name": "Bodas.com.mx",
+      "url": "https://www.bodas.com.mx/",
+      "country": "MX",
+      "group": "niche",
+      "category": "mx-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "paginas-amarillas-ar",
+      "name": "Páginas Amarillas (Argentina)",
+      "url": "https://www.paginasamarillas.com.ar/",
+      "country": "AR",
+      "group": "general",
+      "category": "ar-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Diretório de empresas da Argentina.",
+        "en": "Argentina's business directory.",
+        "es": "Directorio de empresas de Argentina."
+      }
+    },
+    {
+      "id": "cylex-ar",
+      "name": "Cylex Argentina",
+      "url": "https://www.cylex.com.ar/",
+      "country": "AR",
+      "group": "general",
+      "category": "ar-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "hotfrog-ar",
+      "name": "Hotfrog Argentina",
+      "url": "https://www.hotfrog.com.ar/",
+      "country": "AR",
+      "group": "general",
+      "category": "ar-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "cpacf",
+      "name": "CPACF (Colegio Público de la Abogacía de la Capital Federal)",
+      "url": "https://www.cpacf.org.ar/",
+      "country": "AR",
+      "group": "niche",
+      "category": "ar-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Matrícula de advogados em Buenos Aires. Nas províncias, o colégio de cada uma.",
+        "en": "Bar register for Buenos Aires. In the provinces, each one's bar.",
+        "es": "Matrícula de abogados de la Ciudad de Buenos Aires. En las provincias, el colegio de cada una."
+      }
+    },
+    {
+      "id": "guia-oleo",
+      "name": "Guía Oleo",
+      "url": "https://guiaoleo.com/",
+      "country": "AR",
+      "group": "niche",
+      "category": "ar-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Guia de restaurantes de Buenos Aires.",
+        "en": "Buenos Aires restaurant guide.",
+        "es": "Guía de restaurantes de Buenos Aires."
+      }
+    },
+    {
+      "id": "zonaprop",
+      "name": "Zonaprop",
+      "url": "https://www.zonaprop.com.ar/",
+      "country": "AR",
+      "group": "niche",
+      "category": "ar-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário da Argentina.",
+        "en": "Argentina's main property portal.",
+        "es": "Principal portal inmobiliario de Argentina."
+      }
+    },
+    {
+      "id": "argenprop",
+      "name": "Argenprop",
+      "url": "https://www.argenprop.com/",
+      "country": "AR",
+      "group": "niche",
+      "category": "ar-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário argentino.",
+        "en": "Argentine property portal.",
+        "es": "Portal inmobiliario argentino."
+      }
+    },
+    {
+      "id": "tripadvisor-ar",
+      "name": "Tripadvisor Argentina",
+      "url": "https://www.tripadvisor.com.ar/",
+      "country": "AR",
+      "group": "niche",
+      "category": "ar-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "casamientos-ar",
+      "name": "Casamientos.com.ar",
+      "url": "https://www.casamientos.com.ar/",
+      "country": "AR",
+      "group": "niche",
+      "category": "ar-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "amarillas-cl",
+      "name": "Páginas Amarillas (Chile)",
+      "url": "https://www.amarillas.cl/",
+      "country": "CL",
+      "group": "general",
+      "category": "cl-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Diretório de empresas do Chile.",
+        "en": "Chile's business directory.",
+        "es": "Directorio de empresas de Chile."
+      }
+    },
+    {
+      "id": "reclamos-cl",
+      "name": "Reclamos.cl",
+      "url": "https://www.reclamos.cl/",
+      "country": "CL",
+      "group": "general",
+      "category": "cl-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 2,
+      "notes": {
+        "pt": "Site de reclamações de consumidores. Acompanhe e responda.",
+        "en": "Consumer complaints site. Monitor and reply.",
+        "es": "Sitio de reclamos de consumidores. Monitorea y responde."
+      }
+    },
+    {
+      "id": "cylex-cl",
+      "name": "Cylex Chile",
+      "url": "https://www.cylex.cl/",
+      "country": "CL",
+      "group": "general",
+      "category": "cl-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "hotfrog-cl",
+      "name": "Hotfrog Chile",
+      "url": "https://www.hotfrog.cl/",
+      "country": "CL",
+      "group": "general",
+      "category": "cl-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "doctoralia-cl",
+      "name": "Doctoralia Chile",
+      "url": "https://www.doctoralia.cl/",
+      "country": "CL",
+      "group": "niche",
+      "category": "cl-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Perfil grátis, agenda e destaque pagos. Mesma empresa da Doctoralia Brasil.",
+        "en": "Free profile, paid booking and promotion. Same company as Doctoralia Brazil.",
+        "es": "Perfil gratis, agenda y destacado de pago. Misma empresa que Doctoralia Brasil."
+      }
+    },
+    {
+      "id": "portal-inmobiliario",
+      "name": "Portal Inmobiliario",
+      "url": "https://www.portalinmobiliario.com/",
+      "country": "CL",
+      "group": "niche",
+      "category": "cl-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário do Chile, do grupo Mercado Libre.",
+        "en": "Chile's main property portal, part of Mercado Libre.",
+        "es": "Principal portal inmobiliario de Chile, del grupo Mercado Libre."
+      }
+    },
+    {
+      "id": "yapo",
+      "name": "Yapo.cl",
+      "url": "https://www.yapo.cl/",
+      "country": "CL",
+      "group": "niche",
+      "category": "cl-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Classificados de imóveis, veículos e serviços.",
+        "en": "Classifieds for property, vehicles and services.",
+        "es": "Clasificados de inmuebles, vehículos y servicios."
+      }
+    },
+    {
+      "id": "tripadvisor-cl",
+      "name": "Tripadvisor Chile",
+      "url": "https://www.tripadvisor.cl/",
+      "country": "CL",
+      "group": "niche",
+      "category": "cl-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Restaurantes, hotéis e passeios. Reivindique a ficha.",
+        "en": "Restaurants, hotels and tours. Claim the listing.",
+        "es": "Restaurantes, hoteles y paseos. Reclama la ficha."
+      }
+    },
+    {
+      "id": "matrimonios-cl",
+      "name": "Matrimonios.cl",
+      "url": "https://www.matrimonios.cl/",
+      "country": "CL",
+      "group": "niche",
+      "category": "cl-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "yell",
+      "name": "Yell",
+      "url": "https://www.yell.com/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal guia de empresas do Reino Unido.",
+        "en": "The UK's leading business directory.",
+        "es": "La principal guía de empresas del Reino Unido."
+      }
+    },
+    {
+      "id": "companies-house",
+      "name": "Companies House",
+      "url": "https://find-and-update.company-information.service.gov.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro oficial de empresas. Nome e endereço registrados precisam bater com o NAP.",
+        "en": "Official company register. Registered name and address should match your NAP.",
+        "es": "Registro oficial de empresas. Nombre y dirección registrados deben coincidir con el NAP."
+      }
+    },
+    {
+      "id": "yelp-uk",
+      "name": "Yelp UK",
+      "url": "https://www.yelp.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Yelp local. Perfil grátis, anúncio pago.",
+        "en": "Local Yelp site. Free profile, paid ads.",
+        "es": "Yelp local. Perfil gratis, anuncios de pago."
+      }
+    },
+    {
+      "id": "trustpilot",
+      "name": "Trustpilot",
+      "url": "https://www.trustpilot.com/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 1,
+      "notes": {
+        "pt": "Avaliações de empresas, muito usado no Reino Unido.",
+        "en": "Business reviews, widely used in the UK.",
+        "es": "Reseñas de empresas, muy usado en el Reino Unido."
+      }
+    },
+    {
+      "id": "thomson-local",
+      "name": "Thomson Local",
+      "url": "https://www.thomsonlocal.com/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Guia local tradicional. Top 15 do Whitespark.",
+        "en": "Traditional local guide. Whitespark top 15.",
+        "es": "Guía local tradicional. Top 15 de Whitespark."
+      }
+    },
+    {
+      "id": "118information",
+      "name": "118 Information",
+      "url": "https://www.118information.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Base de dados que abastece serviços de informação telefônica.",
+        "en": "Database that feeds directory enquiry services.",
+        "es": "Base de datos que alimenta servicios de información telefónica."
+      }
+    },
+    {
+      "id": "freeindex",
+      "name": "FreeIndex",
+      "url": "https://www.freeindex.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Diretório com avaliações de empresas.",
+        "en": "Business directory with reviews.",
+        "es": "Directorio con reseñas de empresas."
+      }
+    },
+    {
+      "id": "192-com",
+      "name": "192.com",
+      "url": "https://www.192.com/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Busca de pessoas e empresas.",
+        "en": "People and business search.",
+        "es": "Búsqueda de personas y empresas."
+      }
+    },
+    {
+      "id": "thebestof",
+      "name": "Thebestof",
+      "url": "https://www.thebestof.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Rede local por cidade, com associação paga.",
+        "en": "Local network by town, paid membership.",
+        "es": "Red local por ciudad, con afiliación de pago."
+      }
+    },
+    {
+      "id": "hotfrog-uk",
+      "name": "Hotfrog UK",
+      "url": "https://www.hotfrog.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Hotfrog Brasil. Listagem grátis.",
+        "en": "Same network as Hotfrog Brazil. Free listing.",
+        "es": "Misma red que Hotfrog Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "cylex-uk",
+      "name": "Cylex UK",
+      "url": "https://www.cylex-uk.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Mesma rede do Cylex Brasil. Listagem grátis.",
+        "en": "Same network as Cylex Brazil. Free listing.",
+        "es": "Misma red que Cylex Brasil. Alta gratis."
+      }
+    },
+    {
+      "id": "misterwhat-uk",
+      "name": "MisterWhat UK",
+      "url": "https://www.misterwhat.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "free",
+      "listing": "automatic",
+      "priority": 3,
+      "notes": {
+        "pt": "Ficha automática. Confira os dados.",
+        "en": "Automatic listing. Check the data.",
+        "es": "Ficha automática. Revisa los datos."
+      }
+    },
+    {
+      "id": "fyple-uk",
+      "name": "Fyple UK",
+      "url": "https://www.fyple.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "citylocal",
+      "name": "CityLocal",
+      "url": "https://www.citylocal.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis por cidade.",
+        "en": "Free listing by town.",
+        "es": "Alta gratis por ciudad."
+      }
+    },
+    {
+      "id": "mylocalservices",
+      "name": "My Local Services",
+      "url": "https://www.mylocalservices.co.uk/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Listagem grátis.",
+        "en": "Free listing.",
+        "es": "Alta gratis."
+      }
+    },
+    {
+      "id": "tupalo-uk",
+      "name": "Tupalo",
+      "url": "https://www.tupalo.net/",
+      "country": "GB",
+      "group": "general",
+      "category": "uk-general",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Guia social de locais.",
+        "en": "Social guide to places.",
+        "es": "Guía social de lugares."
+      }
+    },
+    {
+      "id": "checkatrade",
+      "name": "Checkatrade",
+      "url": "https://www.checkatrade.com/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Serviços para casa, com verificação e avaliações. Assinatura paga.",
+        "en": "Home services with vetting and reviews. Paid membership.",
+        "es": "Servicios para el hogar con verificación y reseñas. Afiliación de pago."
+      }
+    },
+    {
+      "id": "law-society-find-a-solicitor",
+      "name": "Find a Solicitor (The Law Society)",
+      "url": "https://solicitors.lawsociety.org.uk/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro de solicitors da Inglaterra e do País de Gales.",
+        "en": "Register of solicitors in England and Wales.",
+        "es": "Registro de solicitors de Inglaterra y Gales."
+      }
+    },
+    {
+      "id": "gmc-register",
+      "name": "GMC, Medical Register",
+      "url": "https://www.gmc-uk.org/registration-and-licensing/our-registers",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "official",
+      "listing": "official",
+      "priority": 1,
+      "notes": {
+        "pt": "Registro oficial de médicos do Reino Unido.",
+        "en": "Official UK register of doctors.",
+        "es": "Registro oficial de médicos del Reino Unido."
+      }
+    },
+    {
+      "id": "rightmove",
+      "name": "Rightmove",
+      "url": "https://www.rightmove.co.uk/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 1,
+      "notes": {
+        "pt": "Principal portal imobiliário do Reino Unido.",
+        "en": "The UK's main property portal.",
+        "es": "Principal portal inmobiliario del Reino Unido."
+      }
+    },
+    {
+      "id": "bark",
+      "name": "Bark",
+      "url": "https://www.bark.com/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Profissionais pagam créditos para responder pedidos.",
+        "en": "Pros pay credits to answer requests.",
+        "es": "Los profesionales pagan créditos para responder pedidos."
+      }
+    },
+    {
+      "id": "mybuilder",
+      "name": "MyBuilder",
+      "url": "https://www.mybuilder.com/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Obras e reformas, paga por lead.",
+        "en": "Building and trades, pay per lead.",
+        "es": "Obras y reformas, pago por lead."
+      }
+    },
+    {
+      "id": "rated-people",
+      "name": "Rated People",
+      "url": "https://www.ratedpeople.com/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Serviços para casa, paga por lead.",
+        "en": "Home services, pay per lead.",
+        "es": "Servicios para el hogar, pago por lead."
+      }
+    },
+    {
+      "id": "trustatrader",
+      "name": "TrustATrader",
+      "url": "https://www.trustatrader.com/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Serviços para casa, com verificação. Assinatura paga.",
+        "en": "Home services with vetting. Paid membership.",
+        "es": "Servicios para el hogar con verificación. Afiliación de pago."
+      }
+    },
+    {
+      "id": "doctify",
+      "name": "Doctify",
+      "url": "https://www.doctify.com/uk",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "freemium",
+      "listing": "claim",
+      "priority": 2,
+      "notes": {
+        "pt": "Médicos e clínicas com avaliações verificadas.",
+        "en": "Doctors and clinics with verified reviews.",
+        "es": "Médicos y clínicas con reseñas verificadas."
+      }
+    },
+    {
+      "id": "zoopla",
+      "name": "Zoopla",
+      "url": "https://www.zoopla.co.uk/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Portal imobiliário britânico.",
+        "en": "UK property portal.",
+        "es": "Portal inmobiliario británico."
+      }
+    },
+    {
+      "id": "opentable-uk",
+      "name": "OpenTable UK",
+      "url": "https://www.opentable.co.uk/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "paid",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Reservas de restaurante.",
+        "en": "Restaurant bookings.",
+        "es": "Reservas de restaurantes."
+      }
+    },
+    {
+      "id": "treatwell",
+      "name": "Treatwell",
+      "url": "https://www.treatwell.co.uk/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "commission",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Agenda de salões e beleza.",
+        "en": "Salon and beauty booking.",
+        "es": "Agenda de salones y belleza."
+      }
+    },
+    {
+      "id": "hitched",
+      "name": "Hitched",
+      "url": "https://www.hitched.co.uk/",
+      "country": "GB",
+      "group": "niche",
+      "category": "uk-niche",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Fornecedores de casamento e eventos. Mesmo grupo do Casamentos.com.br.",
+        "en": "Wedding and event vendors. Same group as Casamentos.com.br.",
+        "es": "Proveedores de bodas y eventos. Mismo grupo que Casamentos.com.br."
+      }
+    },
+    {
+      "id": "feedspot",
+      "name": "Feedspot",
+      "url": "https://bloggers.feedspot.com/",
+      "country": "INTL",
+      "group": "general",
+      "category": "blogs",
+      "pricing": "freemium",
+      "listing": "editorial",
+      "priority": 1,
+      "notes": {
+        "pt": "Listas de melhores blogs por tema e país, inclusive do Brasil. A inclusão é editorial; dá para sugerir o blog.",
+        "en": "Best-blog lists by topic and country, Brazil included. Inclusion is editorial; you can suggest your blog.",
+        "es": "Listas de mejores blogs por tema y país, Brasil incluido. La inclusión es editorial; puedes sugerir tu blog."
+      }
+    },
+    {
+      "id": "blogarama",
+      "name": "Blogarama",
+      "url": "https://www.blogarama.com/",
+      "country": "INTL",
+      "group": "general",
+      "category": "blogs",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Um dos diretórios de blogs mais antigos ainda ativos. Listagem grátis por categoria.",
+        "en": "One of the oldest blog directories still active. Free listing by category.",
+        "es": "Uno de los directorios de blogs más antiguos aún activos. Alta gratis por categoría."
+      }
+    },
+    {
+      "id": "google-publisher-center",
+      "name": "Google Publisher Center",
+      "url": "https://publishercenter.google.com/",
+      "country": "INTL",
+      "group": "general",
+      "category": "blogs",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 2,
+      "notes": {
+        "pt": "Para blogs de notícias: gerencia como a publicação aparece no Google News. Não garante inclusão.",
+        "en": "For news blogs: manages how the publication appears in Google News. Does not guarantee inclusion.",
+        "es": "Para blogs de noticias: gestiona cómo aparece la publicación en Google News. No garantiza la inclusión."
+      }
+    },
+    {
+      "id": "flipboard",
+      "name": "Flipboard",
+      "url": "https://flipboard.com/",
+      "country": "INTL",
+      "group": "general",
+      "category": "blogs",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Agregador que aceita o feed RSS do blog como fonte.",
+        "en": "Aggregator that accepts the blog's RSS feed as a source.",
+        "es": "Agregador que acepta el feed RSS del blog como fuente."
+      }
+    },
+    {
+      "id": "ontoplist",
+      "name": "OnTopList",
+      "url": "https://www.ontoplist.com/",
+      "country": "INTL",
+      "group": "general",
+      "category": "blogs",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Diretório de blogs e de empresas locais.",
+        "en": "Blog and local business directory.",
+        "es": "Directorio de blogs y de empresas locales."
+      }
+    },
+    {
+      "id": "blogging-fusion",
+      "name": "Blogging Fusion",
+      "url": "https://www.bloggingfusion.com/",
+      "country": "INTL",
+      "group": "general",
+      "category": "blogs",
+      "pricing": "freemium",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Diretório de blogs e empresas.",
+        "en": "Blog and business directory.",
+        "es": "Directorio de blogs y empresas."
+      }
+    },
+    {
+      "id": "blog-flux",
+      "name": "Blog Flux",
+      "url": "https://www.blogflux.com/",
+      "country": "INTL",
+      "group": "general",
+      "category": "blogs",
+      "pricing": "free",
+      "listing": "manual",
+      "priority": 3,
+      "notes": {
+        "pt": "Diretório de blogs antigo, ainda no ar.",
+        "en": "Old blog directory, still online.",
+        "es": "Directorio de blogs antiguo, todavía en línea."
+      }
     }
   ],
   "excluded": [
@@ -2153,6 +3786,54 @@
         "pt": "Bookmarks, diretórios de links ou listas pequenas sem audiência própria, ou que não cobrem os EUA de verdade. Não somam como citação local.",
         "en": "Bookmarking sites, link directories or small lists with no real audience, or no real US coverage. They do not count as local citations.",
         "es": "Marcadores, directorios de enlaces o listas pequeñas sin audiencia propia, o sin cobertura real de EE. UU. No suman como cita local."
+      }
+    },
+    {
+      "name": "Metroo.es, 11811.es",
+      "reason": {
+        "pt": "Metroo mostra página padrão de servidor; 11811.es não resolve. Os dois estão no top 15 antigo do Whitespark para a Espanha.",
+        "en": "Metroo shows a default server page; 11811.es does not resolve. Both are in Whitespark's older top 15 for Spain.",
+        "es": "Metroo muestra una página por defecto del servidor; 11811.es no resuelve. Los dos están en el top 15 antiguo de Whitespark para España."
+      }
+    },
+    {
+      "name": "Doctoralia Portugal, Doctoralia Argentina",
+      "reason": {
+        "pt": "Não responderam na conferência, nem no navegador.",
+        "en": "Did not respond when checked, not even in a browser.",
+        "es": "No respondieron en la verificación, ni siquiera en el navegador."
+      }
+    },
+    {
+      "name": "Scoot, ThePhoneBook (BT), Central Index, Tipped, Touch Local, Wampit, CityVisitor, iBegin",
+      "reason": {
+        "pt": "Fontes do Reino Unido no Whitespark que não resolvem, não conectam ou têm certificado inválido.",
+        "en": "UK sources in Whitespark that do not resolve, do not connect or have an invalid certificate.",
+        "es": "Fuentes del Reino Unido en Whitespark que no resuelven, no conectan o tienen certificado inválido."
+      }
+    },
+    {
+      "name": "Cédula Profesional (SEP, México), RNPI (Superintendencia de Salud, Chile)",
+      "reason": {
+        "pt": "Registros oficiais que não conectaram a partir do Brasil. Podem bloquear acesso de fora do país; confira de lá.",
+        "en": "Official registers that did not connect from Brazil. They may block access from abroad; check from inside the country.",
+        "es": "Registros oficiales que no conectaron desde Brasil. Pueden bloquear el acceso desde el exterior; revísalos desde el país."
+      }
+    },
+    {
+      "name": "Bloglovin, Technorati, BlogCatalog, Blog Directory (blogdirectory.ws), Alltop",
+      "reason": {
+        "pt": "Bloglovin está em \"coming soon\", Technorati não é mais diretório de blogs, BlogCatalog tem certificado inválido, blogdirectory.ws dá erro 500 e o Alltop virou curadoria de notícias por IA.",
+        "en": "Bloglovin shows \"coming soon\", Technorati is no longer a blog directory, BlogCatalog has an invalid certificate, blogdirectory.ws returns 500 and Alltop became AI news curation.",
+        "es": "Bloglovin está en \"coming soon\", Technorati ya no es directorio de blogs, BlogCatalog tiene certificado inválido, blogdirectory.ws da error 500 y Alltop pasó a curaduría de noticias con IA."
+      }
+    },
+    {
+      "name": "Achei no Brasil, Blogs Brasil, TopBlog, blogs.com.br, Blogs.pt, Bitácoras, Blogs Mexicanos",
+      "reason": {
+        "pt": "Diretórios de blogs em português e espanhol fora do ar, com domínio à venda, sem conteúdo ou que viraram outro site.",
+        "en": "Portuguese and Spanish blog directories that are offline, for sale, empty or now another site.",
+        "es": "Directorios de blogs en portugués y español caídos, en venta, vacíos o convertidos en otro sitio."
       }
     }
   ]

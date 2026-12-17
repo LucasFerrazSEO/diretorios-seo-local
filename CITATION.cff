@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
 type: dataset
 title: "diretorios-seo-local: diretórios brasileiros para SEO local, NAP, AEO e GEO"
-abstract: "Brazilian business directories for local SEO and NAP citations, split into general and niche (law, health, accounting, real estate, restaurants and more), with pricing, listing type, priority and a US section. Curated by Lucas Ferraz."
-version: 1.1.0
+abstract: "Brazilian business directories for local SEO and NAP citations, split into general and niche (law, health, accounting, real estate, restaurants and more), with pricing, listing type, priority, sections for the US, UK, Spain, Portugal, Mexico, Argentina and Chile, and blog directories. Curated by Lucas Ferraz."
+version: 1.2.0
 date-released: 2026-12-17
 authors:
   - family-names: Ferraz
@@ -26,3 +26,8 @@ keywords:
   - aeo
   - google-business-profile
   - awesome-list
+  - blog-directories
+  - portugal
+  - spain
+  - mexico
+  - united-kingdom

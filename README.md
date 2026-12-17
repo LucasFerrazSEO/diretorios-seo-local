@@ -11,8 +11,10 @@ and **niche** (law, health, accounting, agencies, real estate, restaurants,
 home services and more). Each one has a link, pricing model (free,
 freemium, paid, commission), listing type (manual, claim, automatic,
 official record, editorial), a priority from 1 to 3 and a short note. There
-is also a **United States** section for Brazilians with a business there,
-and a list of the sites that were evaluated and left out, with the reason.
+are also sections for the **United States, United Kingdom, Spain, Portugal,
+Mexico, Argentina and Chile**, for Brazilians with a business there, one for
+**blog directories**, and a list of the sites that were evaluated and left
+out, with the reason.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
@@ -20,10 +22,10 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 
 | | |
 |---|---|
-| What it is | Curated list of directories for local citations (NAP) of businesses in Brazil, with a US section |
+| What it is | Curated list of directories for local citations (NAP) of businesses in Brazil, with US, UK, Spain, Portugal, Mexico, Argentina and Chile sections, plus blog directories |
 | Who it is for | Local SEO professionals, agencies and business owners who need to list a business in the right places |
 | Problem it solves | Knowing which directories are worth a listing, where to start, what they cost and which ones went offline or became something else |
-| What it includes | 122 directories (93 in Brazil, 29 in the US) in tables by category, with the same content in CSV and JSON |
+| What it includes | 220 directories in tables by category: 93 in Brazil, 29 in the US, 29 in the UK, 18 in Spain, 15 in Portugal, 11 in Mexico, 9 in Argentina, 9 in Chile and 7 for blogs, with the same content in CSV and JSON |
 | Content language | Brazilian Portuguese, with English and Spanish versions |
 | Related surfaces | Google Maps, Google Business Profile, Bing Places, Apple Maps, AI Overviews, AI Mode, ChatGPT, Gemini, Copilot |
 | Limitations | Pricing changes, and a URL that answered when checked does not prove sign-up is open. See [Limitations](#limitations) |
@@ -52,6 +54,14 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
   - [Home services and renovation](#home-services-and-renovation)
   - [Events, beauty, education, cars and pets](#events-beauty-education-cars-and-pets)
 - [United States](#united-states)
+- [Other countries](#other-countries)
+  - [Spain](#spain)
+  - [Portugal](#portugal)
+  - [Mexico](#mexico)
+  - [Argentina](#argentina)
+  - [Chile](#chile)
+  - [United Kingdom](#united-kingdom)
+- [Blog directories](#blog-directories)
 - [Evaluated and left out](#evaluated-and-left-out)
 - [Consistent NAP](#consistent-nap)
 - [Directories and AI search (GEO and AEO)](#directories-and-ai-search-geo-and-aeo)
@@ -84,7 +94,20 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Events, beauty, education, cars and pets | 8 |
 | United States: general | 25 |
 | United States: niche | 4 |
-| **Total** | **122** |
+| Spain: general | 8 |
+| Spain: niche | 10 |
+| Portugal: general | 7 |
+| Portugal: niche | 8 |
+| Mexico: general | 6 |
+| Mexico: niche | 5 |
+| Argentina: general | 3 |
+| Argentina: niche | 6 |
+| Chile: general | 4 |
+| Chile: niche | 5 |
+| United Kingdom: general | 16 |
+| United Kingdom: niche | 13 |
+| Blog directories | 7 |
+| **Total** | **220** |
 <!-- END:summary -->
 
 ## How to read the tables
@@ -362,6 +385,213 @@ too, and Yelp becomes priority 1.
 | [Parkbench](https://www.parkbench.com/) | Freemium | Manual | 3 | Local expert profiles by neighborhood. |
 <!-- END:us-niche -->
 
+## Other countries
+
+For Brazilian businesses that serve or have a branch in these countries. The general platforms (Google, Bing, Apple, Facebook, LinkedIn, Foursquare) apply in all of them and are not repeated here. Network directories (Cylex, Hotfrog, Tripadvisor, Doctoralia) appear in each country because the listing is made on that country's site.
+
+### Spain
+
+#### General (Spain)
+
+<!-- BEGIN:es-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Páginas Amarillas (Espanha)](https://www.paginasamarillas.es/) | Freemium | Manual | 1 | Spain's best-known business guide. Top 4 in Whitespark. |
+| [eInforma](https://www.einforma.com/) | Freemium | Automatic | 2 | Spanish company registry data. Automatic listing; check the data. |
+| [Europages](https://www.europages.es/) | Freemium | Manual | 2 | European B2B directory of suppliers and manufacturers. |
+| [Yelp España](https://www.yelp.es/) | Freemium | Claim | 2 | Local Yelp site. Free profile, paid ads. |
+| [Cylex España](https://www.cylex.es/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [Hotfrog España](https://www.hotfrog.es/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+| [Informa D&B](https://www.informa.es/) | Paid | Automatic | 3 | Business information database. Whitespark top 15. |
+| [Opendi España](https://www.opendi.es/) | Freemium | Manual | 3 | In Whitespark's top 15 for the country. |
+<!-- END:es-general -->
+
+#### Niche (Spain)
+
+<!-- BEGIN:es-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Censo de Letrados (Consejo General de la Abogacía)](https://www.abogacia.es/servicios/ciudadanos/censo-de-letrados/) | Free (official) | Official record | 1 | Official register of lawyers in Spain. |
+| [Doctoralia España](https://www.doctoralia.es/) | Freemium | Claim | 1 | Free profile, paid booking and promotion. Same company as Doctoralia Brazil. |
+| [idealista](https://www.idealista.com/) | Paid | Manual | 1 | Spain's main property portal. |
+| [Tripadvisor España](https://www.tripadvisor.es/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [Bodas.net](https://www.bodas.net/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+| [Cronoshare](https://www.cronoshare.com/) | Paid | Manual | 2 | Service pros pay to answer requests. |
+| [Fotocasa](https://www.fotocasa.es/) | Paid | Manual | 2 | Property portal with agency page. |
+| [Habitissimo España](https://www.habitissimo.es/) | Freemium | Manual | 2 | Renovation and home services. Still active in Spain. |
+| [TheFork España](https://www.thefork.es/) | Commission | Manual | 2 | Restaurant bookings. |
+| [Top Doctors España](https://www.topdoctors.es/) | Paid | Editorial | 2 | Selected doctors, with profile and booking. |
+<!-- END:es-niche -->
+
+### Portugal
+
+#### General (Portugal)
+
+<!-- BEGIN:pt-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [PAI (Páginas Amarelas)](https://www.pai.pt/) | Freemium | Manual | 1 | Portugal's Yellow Pages. |
+| [Portal da Queixa](https://portaldaqueixa.com/) | Freemium | Claim | 1 | Portugal's equivalent of Reclame Aqui. |
+| [Livro de Reclamações](https://www.livroreclamacoes.pt/) | Free (official) | Official record | 2 | Official electronic complaints book, mandatory for many businesses. |
+| [Racius](https://www.racius.com/) | Free | Automatic | 2 | Portuguese public business data. Automatic listing. |
+| [Cylex Portugal](https://www.cylex.pt/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [eInforma Portugal](https://www.einforma.pt/) | Freemium | Automatic | 3 | Business data. Automatic listing. |
+| [Hotfrog Portugal](https://www.hotfrog.pt/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+<!-- END:pt-general -->
+
+#### Niche (Portugal)
+
+<!-- BEGIN:pt-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [idealista Portugal](https://www.idealista.pt/) | Paid | Manual | 1 | Portugal's main property portal. |
+| [Ordem dos Advogados](https://portal.oa.pt/) | Free (official) | Official record | 1 | Official register of lawyers in Portugal. |
+| [Tripadvisor Portugal](https://www.tripadvisor.pt/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [Casamentos.pt](https://www.casamentos.pt/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+| [Fixando](https://www.fixando.pt/) | Paid | Manual | 2 | Home and professional services. Pay per request. |
+| [Imovirtual](https://www.imovirtual.com/) | Paid | Manual | 2 | Portuguese property portal. |
+| [TheFork Portugal](https://www.thefork.pt/) | Commission | Manual | 2 | Restaurant bookings. |
+| [Zaask](https://www.zaask.pt/) | Paid | Manual | 2 | Home and professional services. Pay per request. |
+<!-- END:pt-niche -->
+
+### Mexico
+
+#### General (Mexico)
+
+<!-- BEGIN:mx-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [EntityMark (México)](https://entitymark.com/) | Freemium | Claim | 1 | Same directory as in the Brazil and US sections: indexable profile, followed link and facts with official sources. |
+| [Sección Amarilla](https://www.seccionamarilla.com.mx/) | Freemium | Manual | 1 | Mexico's traditional business guide. |
+| [Buró Comercial (PROFECO)](https://burocomercial.profeco.gob.mx/) | Free (official) | Automatic | 2 | Official record of consumer complaints against businesses. |
+| [Cylex México](https://www.cylex.mx/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [Hotfrog México](https://www.hotfrog.com.mx/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+| [Yelp México](https://www.yelp.com.mx/) | Freemium | Claim | 3 | Local Yelp site. Free profile, paid ads. |
+<!-- END:mx-general -->
+
+#### Niche (Mexico)
+
+<!-- BEGIN:mx-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Doctoralia México](https://www.doctoralia.com.mx/) | Freemium | Claim | 1 | Free profile, paid booking and promotion. Same company as Doctoralia Brazil. |
+| [Inmuebles24](https://www.inmuebles24.com/) | Paid | Manual | 1 | Mexico's main property portal. |
+| [Tripadvisor México](https://www.tripadvisor.com.mx/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [Bodas.com.mx](https://www.bodas.com.mx/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+| [Vivanuncios](https://www.vivanuncios.com.mx/) | Freemium | Manual | 3 | Property and service classifieds. |
+<!-- END:mx-niche -->
+
+### Argentina
+
+#### General (Argentina)
+
+<!-- BEGIN:ar-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Páginas Amarillas (Argentina)](https://www.paginasamarillas.com.ar/) | Freemium | Manual | 1 | Argentina's business directory. |
+| [Cylex Argentina](https://www.cylex.com.ar/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [Hotfrog Argentina](https://www.hotfrog.com.ar/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+<!-- END:ar-general -->
+
+#### Niche (Argentina)
+
+<!-- BEGIN:ar-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [CPACF (Colegio Público de la Abogacía de la Capital Federal)](https://www.cpacf.org.ar/) | Free (official) | Official record | 1 | Bar register for Buenos Aires. In the provinces, each one's bar. |
+| [Guía Oleo](https://guiaoleo.com/) | Freemium | Claim | 1 | Buenos Aires restaurant guide. |
+| [Tripadvisor Argentina](https://www.tripadvisor.com.ar/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [Zonaprop](https://www.zonaprop.com.ar/) | Paid | Manual | 1 | Argentina's main property portal. |
+| [Argenprop](https://www.argenprop.com/) | Paid | Manual | 2 | Argentine property portal. |
+| [Casamientos.com.ar](https://www.casamientos.com.ar/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+<!-- END:ar-niche -->
+
+### Chile
+
+#### General (Chile)
+
+<!-- BEGIN:cl-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Páginas Amarillas (Chile)](https://www.amarillas.cl/) | Freemium | Manual | 1 | Chile's business directory. |
+| [Reclamos.cl](https://www.reclamos.cl/) | Free | Automatic | 2 | Consumer complaints site. Monitor and reply. |
+| [Cylex Chile](https://www.cylex.cl/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [Hotfrog Chile](https://www.hotfrog.cl/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+<!-- END:cl-general -->
+
+#### Niche (Chile)
+
+<!-- BEGIN:cl-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Doctoralia Chile](https://www.doctoralia.cl/) | Freemium | Claim | 1 | Free profile, paid booking and promotion. Same company as Doctoralia Brazil. |
+| [Portal Inmobiliario](https://www.portalinmobiliario.com/) | Paid | Manual | 1 | Chile's main property portal, part of Mercado Libre. |
+| [Tripadvisor Chile](https://www.tripadvisor.cl/) | Freemium | Claim | 1 | Restaurants, hotels and tours. Claim the listing. |
+| [Matrimonios.cl](https://www.matrimonios.cl/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+| [Yapo.cl](https://www.yapo.cl/) | Freemium | Manual | 3 | Classifieds for property, vehicles and services. |
+<!-- END:cl-niche -->
+
+### United Kingdom
+
+#### General (United Kingdom)
+
+<!-- BEGIN:uk-general -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Companies House](https://find-and-update.company-information.service.gov.uk/) | Free (official) | Official record | 1 | Official company register. Registered name and address should match your NAP. |
+| [Trustpilot](https://www.trustpilot.com/) | Freemium | Claim | 1 | Business reviews, widely used in the UK. |
+| [Yell](https://www.yell.com/) | Freemium | Manual | 1 | The UK's leading business directory. |
+| [Yelp UK](https://www.yelp.co.uk/) | Freemium | Claim | 1 | Local Yelp site. Free profile, paid ads. |
+| [118 Information](https://www.118information.co.uk/) | Free | Manual | 2 | Database that feeds directory enquiry services. |
+| [192.com](https://www.192.com/) | Freemium | Manual | 2 | People and business search. |
+| [FreeIndex](https://www.freeindex.co.uk/) | Freemium | Manual | 2 | Business directory with reviews. |
+| [Thomson Local](https://www.thomsonlocal.com/) | Freemium | Manual | 2 | Traditional local guide. Whitespark top 15. |
+| [CityLocal](https://www.citylocal.co.uk/) | Free | Manual | 3 | Free listing by town. |
+| [Cylex UK](https://www.cylex-uk.co.uk/) | Free | Manual | 3 | Same network as Cylex Brazil. Free listing. |
+| [Fyple UK](https://www.fyple.co.uk/) | Free | Manual | 3 | Free listing. |
+| [Hotfrog UK](https://www.hotfrog.co.uk/) | Free | Manual | 3 | Same network as Hotfrog Brazil. Free listing. |
+| [MisterWhat UK](https://www.misterwhat.co.uk/) | Free | Automatic | 3 | Automatic listing. Check the data. |
+| [My Local Services](https://www.mylocalservices.co.uk/) | Free | Manual | 3 | Free listing. |
+| [Thebestof](https://www.thebestof.co.uk/) | Paid | Manual | 3 | Local network by town, paid membership. |
+| [Tupalo](https://www.tupalo.net/) | Free | Manual | 3 | Social guide to places. |
+<!-- END:uk-general -->
+
+#### Niche (United Kingdom)
+
+<!-- BEGIN:uk-niche -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Checkatrade](https://www.checkatrade.com/) | Paid | Manual | 1 | Home services with vetting and reviews. Paid membership. |
+| [Find a Solicitor (The Law Society)](https://solicitors.lawsociety.org.uk/) | Free (official) | Official record | 1 | Register of solicitors in England and Wales. |
+| [GMC, Medical Register](https://www.gmc-uk.org/registration-and-licensing/our-registers) | Free (official) | Official record | 1 | Official UK register of doctors. |
+| [Rightmove](https://www.rightmove.co.uk/) | Paid | Manual | 1 | The UK's main property portal. |
+| [Bark](https://www.bark.com/) | Paid | Manual | 2 | Pros pay credits to answer requests. |
+| [Doctify](https://www.doctify.com/uk) | Freemium | Claim | 2 | Doctors and clinics with verified reviews. |
+| [Hitched](https://www.hitched.co.uk/) | Freemium | Manual | 2 | Wedding and event vendors. Same group as Casamentos.com.br. |
+| [MyBuilder](https://www.mybuilder.com/) | Paid | Manual | 2 | Building and trades, pay per lead. |
+| [OpenTable UK](https://www.opentable.co.uk/) | Paid | Manual | 2 | Restaurant bookings. |
+| [Rated People](https://www.ratedpeople.com/) | Paid | Manual | 2 | Home services, pay per lead. |
+| [Treatwell](https://www.treatwell.co.uk/) | Commission | Manual | 2 | Salon and beauty booking. |
+| [TrustATrader](https://www.trustatrader.com/) | Paid | Manual | 2 | Home services with vetting. Paid membership. |
+| [Zoopla](https://www.zoopla.co.uk/) | Paid | Manual | 2 | UK property portal. |
+<!-- END:uk-niche -->
+
+## Blog directories
+
+For blogs, NAP citations matter little: what counts is being found by readers and by people who build reference lists. The research found no blog directory in Portuguese or Spanish that is still active; the ones that existed are in [Evaluated and left out](#evaluated-and-left-out). Avoid sites that sell hundreds of "blog submissions": Google may read that as a link scheme.
+
+<!-- BEGIN:blogs -->
+| Directory | Pricing | Listing | Priority | Notes |
+|---|---|---|---|---|
+| [Feedspot](https://bloggers.feedspot.com/) | Freemium | Editorial | 1 | Best-blog lists by topic and country, Brazil included. Inclusion is editorial; you can suggest your blog. |
+| [Blogarama](https://www.blogarama.com/) | Freemium | Manual | 2 | One of the oldest blog directories still active. Free listing by category. |
+| [Google Publisher Center](https://publishercenter.google.com/) | Free | Manual | 2 | For news blogs: manages how the publication appears in Google News. Does not guarantee inclusion. |
+| [Blog Flux](https://www.blogflux.com/) | Free | Manual | 3 | Old blog directory, still online. |
+| [Blogging Fusion](https://www.bloggingfusion.com/) | Freemium | Manual | 3 | Blog and business directory. |
+| [Flipboard](https://flipboard.com/) | Free | Manual | 3 | Aggregator that accepts the blog's RSS feed as a source. |
+| [OnTopList](https://www.ontoplist.com/) | Freemium | Manual | 3 | Blog and local business directory. |
+<!-- END:blogs -->
+
 ## Evaluated and left out
 
 Sites that were suggested or found during research but did not make the
@@ -386,6 +616,12 @@ list, with the reason. Use it to avoid wasting time on them.
 | Medium, Quora, Issuu, Evernote, JustPaste.it, Rentry, Penzu, Pearltrees, Speaker Deck, Behance, 500px, Unsplash, Blurb, 4shared, ZeeMaps | Publishing, file or image platforms. Not directories and carry no structured NAP. |
 | USAStorefronts, USAFeatured, USAPromoted, USACategories, AnnounceAmerica, usnetads, hot-web-ads, freeads24, bizlistusa e businesslistus (subdomínios por cidade) | Classified-ad networks and mass-produced city pages. Little value and a link-scheme look. |
 | 4mark.net, AniBookmark, Postingzz, LinkCentre, Dreevoo, Zumvu, Flokii, StartUs, Trueen, Travelful, Teleadreson, WebForCompany, TopGoogle, TopSEOBrands, SEMFirms, 40Billion, Elbida, EarthMom, BizBangBoom, PeepLocal, CGMimm, Directory2020, BizMaker, BizMakersAmerica, NextBizThing, NextBizMaker, DennisDemo, FixerHub, Dyrectory, CargoDirectory, gocommercially, 1BusinessWorld, BusinessListingPlus, CompanyListingNYC, A-Z Business Finder, BubbleLife, Bunity, WhoDoYou, AskMap, YPlocal, Zipleaf, Webwiki, Tradeford, AddonBiz | Bookmarking sites, link directories or small lists with no real audience, or no real US coverage. They do not count as local citations. |
+| Metroo.es, 11811.es | Metroo shows a default server page; 11811.es does not resolve. Both are in Whitespark's older top 15 for Spain. |
+| Doctoralia Portugal, Doctoralia Argentina | Did not respond when checked, not even in a browser. |
+| Scoot, ThePhoneBook (BT), Central Index, Tipped, Touch Local, Wampit, CityVisitor, iBegin | UK sources in Whitespark that do not resolve, do not connect or have an invalid certificate. |
+| Cédula Profesional (SEP, México), RNPI (Superintendencia de Salud, Chile) | Official registers that did not connect from Brazil. They may block access from abroad; check from inside the country. |
+| Bloglovin, Technorati, BlogCatalog, Blog Directory (blogdirectory.ws), Alltop | Bloglovin shows "coming soon", Technorati is no longer a blog directory, BlogCatalog has an invalid certificate, blogdirectory.ws returns 500 and Alltop became AI news curation. |
+| Achei no Brasil, Blogs Brasil, TopBlog, blogs.com.br, Blogs.pt, Bitácoras, Blogs Mexicanos | Portuguese and Spanish blog directories that are offline, for sale, empty or now another site. |
 <!-- END:excluded -->
 
 ## Consistent NAP
@@ -473,7 +709,7 @@ A directory enters the list only if all of this is true:
    businesses, it feeds data to other services or it confirms a
    professional registration.
 
-The starting sources were Whitespark's citation list for Brazil, research
+The starting sources were Whitespark's citation lists for Brazil, Spain and the UK (Portugal, Mexico, Argentina and Chile have no list there), research
 by niche and two lists sent by the author, one for Brazil and one for the
 US. Each URL was opened by script on 2026-12-17, following redirects, to
 check that it answers and where it leads. That is how the research found,

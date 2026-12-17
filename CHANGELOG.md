@@ -6,6 +6,22 @@ All notable changes to this project are documented here. The format follows
 fixes, minor for new directories or categories, major for changed ids or
 file formats.
 
+## [1.2.0] - 2026-12-17
+
+### Added
+
+- Sections for Spain (18), Portugal (15), Mexico (11), Argentina (9),
+  Chile (9) and the United Kingdom (29), each split into general and niche,
+  and a blog directories section (7), for 220 directories.
+- EntityMark in the Mexico section.
+- Six more groups of sites evaluated and left out, including the Whitespark
+  sources for Spain and the UK that no longer answer.
+
+### Changed
+
+- EntityMark moved to priority 1 in the Brazil and US sections: indexable
+  profile with JSON-LD, followed link to the website and sourced facts.
+
 ## [1.1.0] - 2026-12-17
 
 ### Added
