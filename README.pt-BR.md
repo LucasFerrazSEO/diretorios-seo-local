@@ -16,7 +16,7 @@ Portugal, México, Argentina, Chile, Alemanha, França, Itália, Canadá, Japão
 países, uma de **diretórios para blogs** e a lista dos sites avaliados e
 deixados de fora, com o motivo.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -30,7 +30,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Google Maps, Perfil da Empresa no Google, Bing Places, Apple Maps, AI Overviews, AI Mode, ChatGPT, Gemini, Copilot |
 | Limitações | Modelos de cobrança mudam, e uma URL que respondeu na conferência não garante que o cadastro está aberto. Veja [Limitações](#limitações) |
 | Licença | Conteúdo CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`), ids estáveis como `apontador` ou `jusbrasil` |
 
 ## Sumário
@@ -965,17 +965,13 @@ request e falha se o CSV ou os READMEs estiverem desatualizados.
 
 ## Saiba mais
 
-- [O que é SEO local](https://lucasferrazseo.com/glossario/seo-local/) (verbete do glossário da Lucas Ferraz SEO): o que é SEO local e a diferença para o SEO tradicional.
 - [NAP no SEO local](https://lucasferrazseo.com/glossario/nap/) (verbete do glossário da Lucas Ferraz SEO): o que é NAP e o que o Google confere no Maps.
-- [O que é o Google Perfil da Empresa](https://lucasferrazseo.com/glossario/google-perfil-da-empresa/) (verbete do glossário da Lucas Ferraz SEO): o que é o Perfil da Empresa no Google e o que mudou.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (verbete do glossário da Lucas Ferraz SEO): o que é GEO, a diferença para o SEO e como medir a citação em IA.
 
 ## Repositórios relacionados
 
 Outros repositórios de código aberto do mesmo autor:
 
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): modelos de JSON-LD para empresas brasileiras, com endereço e telefone no formato do Brasil.
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): categorias do Perfil da Empresa no Google em português, inglês e espanhol.
 - [entity-sameas-check](https://github.com/LucasFerrazSEO/entity-sameas-check): confere os perfis do `sameAs` no JSON-LD da organização.
 - [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): protocolo aberto para medir a citação de marcas por IA.
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): registra rodadas de citação em IA e calcula o share of voice.

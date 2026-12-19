@@ -16,7 +16,7 @@ Portugal, México, Argentina, Chile, Alemania, Francia, Italia, Canadá, Japón 
 de **directorios para blogs** y la lista de sitios evaluados y descartados,
 con el motivo.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -30,7 +30,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Google Maps, Perfil de Empresa de Google, Bing Places, Apple Maps, AI Overviews, AI Mode, ChatGPT, Gemini, Copilot |
 | Limitaciones | Los modelos de cobro cambian, y una URL que respondió no garantiza que el alta esté abierta. Ver [Limitaciones](#limitaciones) |
 | Licencia | Contenido CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), una agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ids estables como `apontador` o `jusbrasil` |
 
 ## Contenido
@@ -968,19 +968,15 @@ request, y falla si el CSV o los README están desactualizados.
 
 ## Más información
 
-Estas páginas están escritas en portugués de Brasil.
+Esta página está escrita en portugués de Brasil.
 
-- [O que é SEO local](https://lucasferrazseo.com/glossario/seo-local/) (entrada del glosario de Lucas Ferraz SEO): qué es el SEO local y en qué se diferencia del SEO tradicional.
 - [NAP no SEO local](https://lucasferrazseo.com/glossario/nap/) (entrada del glosario de Lucas Ferraz SEO): qué es el NAP y qué revisa Google en Maps.
-- [O que é o Google Perfil da Empresa](https://lucasferrazseo.com/glossario/google-perfil-da-empresa/) (entrada del glosario de Lucas Ferraz SEO): qué es el Perfil de Empresa de Google y qué cambió.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (entrada del glosario de Lucas Ferraz SEO): qué es GEO, en qué se diferencia del SEO y cómo se mide la citación por IA.
 
 ## Repositorios relacionados
 
 Otros repositorios de código abierto del mismo autor:
 
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): plantillas de JSON-LD para empresas brasileñas, con dirección y teléfono en formato de Brasil.
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): categorías del Perfil de Empresa de Google en inglés, portugués y español.
 - [entity-sameas-check](https://github.com/LucasFerrazSEO/entity-sameas-check): audita los perfiles del `sameAs` en el JSON-LD de la organización.
 - [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): protocolo abierto para medir la citación de marcas por IA.
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): registra rondas de citación en IA y calcula el share of voice.
